@@ -1,0 +1,409 @@
+\documentclass[11pt,a4paper]{article}
+
+% ==================================================
+% PAQUETES
+% ==================================================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage[a4paper,margin=2.3cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{array,tabularx,booktabs}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{float}
+\usepackage{hyperref}
+
+% ==================================================
+% PALETA DE COLORES
+% ==================================================
+\definecolor{verdeoscuro}{HTML}{164638}
+\definecolor{verdemedio}{HTML}{527B68}
+\definecolor{verdeclaro}{HTML}{EDF3EF}
+\definecolor{verdeacento}{HTML}{9BBBA5}
+\definecolor{gristexto}{HTML}{303A36}
+\definecolor{grissuave}{HTML}{F5F7F6}
+
+% ==================================================
+% CONFIGURACIÓN GENERAL
+% ==================================================
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\headheight}{24pt}
+\renewcommand{\arraystretch}{1.4}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=verdeoscuro,
+    urlcolor=verdemedio
+}
+
+\titleformat{\section}
+{\large\bfseries\color{verdeoscuro}}
+{\thesection.}{0.5em}{}
+
+\titleformat{\subsection}
+{\normalsize\bfseries\color{verdemedio}}
+{\thesubsection.}{0.5em}{}
+
+% ==================================================
+% ENCABEZADO Y PIE DE PÁGINA
+% ==================================================
+\pagestyle{fancy}
+\fancyhf{}
+
+\fancyhead[C]{%
+    \colorbox{verdeoscuro}{%
+        \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+            \color{white}\small\bfseries
+            ISR-401 | GA-PE-02
+            \hfill Equipo CHR
+        }
+    }
+}
+
+\fancyfoot[L]{%
+    \small\color{verdemedio}
+    Ingeniería de Requerimientos
+}
+
+\fancyfoot[R]{%
+    \small\bfseries\color{verdeoscuro}
+    \thepage
+}
+
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% ==================================================
+% COMANDOS PARA TABLAS
+% ==================================================
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\newcommand{\thd}[1]{%
+    \textcolor{white}{\textbf{#1}}
+}
+
+\newcommand{\encabezadotabla}{%
+    \rowcolor{verdeoscuro}
+}
+
+% ==================================================
+% INICIO DEL DOCUMENTO
+% ==================================================
+\begin{document}
+
+\begin{center}
+
+{\large\bfseries\color{verdeoscuro}
+UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO}
+
+{\small Facultad de Ciencias de la Computación}
+
+{\small Carrera de Software}
+
+\vspace{0.4cm}
+
+{\color{verdeacento}\rule{\textwidth}{1.5pt}}
+
+\vspace{0.3cm}
+
+{\LARGE\bfseries\color{verdeoscuro}
+Guion de entrevista semiestructurada}
+
+\vspace{0.2cm}
+
+{\large\color{verdemedio}
+PI-03 --- Encargado de mantenimiento}
+
+\vspace{0.3cm}
+
+{\small\bfseries
+GA-PE-02 -- SUM | Práctica experimental}
+
+{\small Elicitación y análisis de requisitos}
+
+\vspace{0.3cm}
+
+\end{center}
+
+% ==================================================
+% DATOS GENERALES
+% ==================================================
+\section{Datos generales}
+
+\begin{tabularx}{\linewidth}{
+    >{\bfseries\raggedright\arraybackslash}p{3.8cm}
+    Y
+}
+
+\rowcolor{verdeclaro}
+Asignatura &
+Ingeniería de Requerimientos (ISR-401)\\
+
+Docente &
+Dr. Gleiston Guerrero\\
+
+\rowcolor{verdeclaro}
+Curso &
+4to Software ``A''\\
+
+Equipo &
+CHR\\
+
+\rowcolor{verdeclaro}
+Entrevistador &
+Rivas Bodero Jordy Fabián\\
+
+Participante &
+PI-03 --- Encargado de mantenimiento\\
+
+\rowcolor{verdeclaro}
+Técnica &
+Entrevista semiestructurada\\
+
+Duración estimada &
+15--25 minutos\\
+
+\rowcolor{verdeclaro}
+Caso de estudio &
+Sistema de Gestión de Arriendos y
+Residencias Estudiantiles en los
+alrededores de la UTEQ\\
+
+\end{tabularx}
+
+% ==================================================
+% OBJETIVO
+% ==================================================
+\section{Objetivo}
+
+Identificar los procesos, necesidades, dificultades
+y expectativas del encargado de mantenimiento
+relacionados con la recepción, coordinación,
+ejecución y seguimiento de las reparaciones en
+habitaciones y residencias estudiantiles, con la
+finalidad de obtener información que permita
+formular requisitos candidatos sustentados en
+las necesidades reales del dominio.
+
+% ==================================================
+% APERTURA
+% ==================================================
+\section{Apertura de la entrevista}
+
+Buen día. Soy estudiante de cuarto semestre de la
+carrera de Software de la Universidad Técnica Estatal
+de Quevedo. Estamos realizando una investigación
+académica sobre la gestión de arriendos y residencias
+estudiantiles.
+
+El propósito de esta entrevista es conocer su
+experiencia en las actividades de mantenimiento,
+los procedimientos que realiza actualmente y las
+dificultades que encuentra durante la atención de
+solicitudes de reparación.
+
+No existen respuestas correctas o incorrectas;
+nos interesa conocer su experiencia.
+
+La información recopilada será utilizada exclusivamente
+con fines académicos y su identidad será protegida
+mediante la anonimización de los datos.
+
+¿Está de acuerdo en participar voluntariamente en
+esta entrevista?
+
+¿Autoriza la grabación de la entrevista para facilitar
+el procesamiento de la información con fines académicos?
+
+% ==================================================
+% PREGUNTAS
+% ==================================================
+\section{Preguntas de la entrevista}
+
+% --------------------------------------------------
+% BLOQUE 1
+% --------------------------------------------------
+\subsection{Bloque 1. Contexto y actividades}
+
+\begin{tabularx}{\linewidth}{p{1.2cm} Y}
+
+\encabezadotabla
+\thd{ID} & \thd{Pregunta}\\
+
+\rowcolor{verdeclaro}
+P01 &
+¿Desde hace cuánto tiempo realiza actividades
+de mantenimiento en habitaciones o viviendas
+arrendadas?\\
+
+P02 &
+¿Qué tipos de actividades de mantenimiento
+realiza habitualmente?\\
+
+\rowcolor{verdeclaro}
+P03 &
+¿Cómo organiza actualmente sus actividades
+de mantenimiento?\\
+
+\bottomrule
+\end{tabularx}
+
+% --------------------------------------------------
+% BLOQUE 2
+% --------------------------------------------------
+\subsection{Bloque 2. Recepción de solicitudes}
+
+\begin{tabularx}{\linewidth}{p{1.2cm} Y}
+
+\encabezadotabla
+\thd{ID} & \thd{Pregunta}\\
+
+\rowcolor{verdeclaro}
+P04 &
+¿Cómo recibe las solicitudes de mantenimiento
+o reparación?\\
+
+P05 &
+¿Qué información necesita conocer antes de
+atender una solicitud de mantenimiento?\\
+
+\rowcolor{verdeclaro}
+P06 &
+¿Cómo determina qué solicitudes deben
+atenderse primero?\\
+
+\bottomrule
+\end{tabularx}
+
+% --------------------------------------------------
+% BLOQUE 3
+% --------------------------------------------------
+\subsection{Bloque 3. Ejecución y recursos}
+
+\begin{tabularx}{\linewidth}{p{1.2cm} Y}
+
+\encabezadotabla
+\thd{ID} & \thd{Pregunta}\\
+
+\rowcolor{verdeclaro}
+P07 &
+¿Qué procedimiento sigue desde que recibe
+una solicitud hasta que realiza la reparación?\\
+
+P08 &
+¿Cómo coordina los materiales, herramientas
+y recursos necesarios para realizar una reparación?\\
+
+\rowcolor{verdeclaro}
+P09 &
+¿Cómo se gestionan los costos y las autorizaciones
+necesarias para realizar los trabajos de mantenimiento?\\
+
+\bottomrule
+\end{tabularx}
+
+% --------------------------------------------------
+% BLOQUE 4
+% --------------------------------------------------
+\subsection{Bloque 4. Comunicación y seguimiento}
+
+\begin{tabularx}{\linewidth}{p{1.2cm} Y}
+
+\encabezadotabla
+\thd{ID} & \thd{Pregunta}\\
+
+\rowcolor{verdeclaro}
+P10 &
+¿Cómo se comunica con el propietario y los
+arrendatarios durante la atención de una solicitud?\\
+
+P11 &
+¿Cómo lleva el control de los trabajos pendientes,
+en ejecución y finalizados?\\
+
+\rowcolor{verdeclaro}
+P12 &
+¿Qué procedimiento sigue cuando finaliza una
+reparación o cuando no puede completarla?\\
+
+\bottomrule
+\end{tabularx}
+
+% --------------------------------------------------
+% BLOQUE 5
+% --------------------------------------------------
+\subsection{Bloque 5. Necesidades y expectativas}
+
+\begin{tabularx}{\linewidth}{p{1.2cm} Y}
+
+\encabezadotabla
+\thd{ID} & \thd{Pregunta}\\
+
+\rowcolor{verdeclaro}
+P13 &
+¿Qué dificultades encuentra con mayor frecuencia
+durante la atención de solicitudes de mantenimiento?\\
+
+P14 &
+¿Qué aspectos considera que deberían mejorar
+en la organización de las actividades de mantenimiento?\\
+
+\rowcolor{verdeclaro}
+P15 &
+¿Qué información necesita consultar con mayor
+frecuencia para realizar y organizar su trabajo?\\
+
+\bottomrule
+\end{tabularx}
+
+% ==================================================
+% PREGUNTAS COMPLEMENTARIAS
+% ==================================================
+\section{Preguntas complementarias}
+
+Durante la entrevista se podrán formular preguntas
+de profundización de acuerdo con las respuestas
+proporcionadas por el participante.
+
+\begin{itemize}[leftmargin=1.5em,itemsep=3pt]
+
+    \item ¿Podría explicarme un poco más?
+
+    \item ¿Podría darme un ejemplo?
+
+    \item ¿Cómo resuelve actualmente esa situación?
+
+    \item ¿Con qué frecuencia ocurre esa situación?
+
+    \item ¿Qué dificultades se presentan durante
+    ese proceso?
+
+\end{itemize}
+
+% ==================================================
+% CIERRE
+% ==================================================
+\section{Cierre de la entrevista}
+
+Hemos finalizado las preguntas principales.
+¿Existe alguna situación o necesidad relacionada
+con las actividades de mantenimiento que no
+hayamos mencionado y que considere importante?
+
+Muchas gracias por su tiempo y colaboración.
+La información proporcionada será de utilidad
+para comprender las necesidades reales del
+dominio y desarrollar nuestra investigación
+académica.
+
+% ==================================================
+% FIN DEL DOCUMENTO
+% ==================================================
+\end{document}
