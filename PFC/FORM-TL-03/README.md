@@ -1,51 +1,51 @@
 # FORM-TL-03 — Taller de casos de uso del PFC en herramienta CASE
 
-**Asignatura:** Ingeniería de Requerimientos (ISR-401)  
-**Curso:** 4to Software «A»  
-**Docente:** Dr. Gleiston Guerrero  
-**Equipo:** CHR  
-**Modalidad:** Grupal, formativa  
-**Actividad vinculada:** TA-PFC-E2
+| Dato | Información |
+|---|---|
+| Asignatura | Ingeniería de Requerimientos (ISR-401) |
+| Curso | 4to Software «A» |
+| Docente | Dr. Gleiston Guerrero |
+| Equipo | CHR |
+| Modalidad | Grupal, formativa |
+| Actividad vinculada | TA-PFC-E2 |
 
 El docente autorizó realizar el último commit hasta el **lunes 7 de diciembre de 2026 a las 23:59**, hora de Ecuador.
 
 ## Objetivo
 
-Modelar los casos de uso del PFC a partir de los requisitos elicitados y especificar los flujos de tres casos para su revisión antes de TA-PFC-E2.
+Modelar los casos de uso del PFC a partir de los requisitos elicitados y especificar tres de ellos para su revisión antes de TA-PFC-E2.
 
 ## Distribución del trabajo
 
-| Integrante | Responsabilidad | Aporte al repositorio |
+| Integrante | Especificación individual | Responsabilidad adicional |
 |---|---|---|
-| Mayra Lucila Córdova Carreño | Redactar una especificación de caso de uso e integrar el informe del equipo en LaTeX. | `main.tex` y `main.pdf` |
-| Gilmar Javier Herrera Morán | Elaborar el diagrama en la herramienta CASE y redactar una especificación de caso de uso. Justificar las relaciones `«include»` y `«extend»` que se utilicen. | Modelo editable, figura del diagrama y su especificación |
-| Jordy Fabián Rivas Bodero | Redactar una especificación de caso de uso y las dos historias de usuario equivalentes. Verificar la compilación desde una copia del repositorio y preparar la carátula para el SGA. | Su especificación, las dos historias y la carátula para el SGA |
+| Mayra Lucila Córdova Carreño | Redactar uno de los tres casos de uso seleccionados. | Integrar las tres especificaciones, el diagrama y las historias de usuario en `main.tex`. Compilar y publicar `main.pdf`. |
+| Gilmar Javier Herrera Morán | Redactar uno de los tres casos de uso seleccionados. | Construir el diagrama en la herramienta CASE a partir de lo acordado por el equipo. Subir el modelo editable y la figura para el informe. |
+| Jordy Fabián Rivas Bodero | Redactar uno de los tres casos de uso seleccionados. | Redactar las dos historias de usuario. Verificar la compilación desde una copia del repositorio, documentar los pasos y preparar la carátula para el SGA. |
 
-El equipo acuerda los actores, el límite del sistema, los casos del diagrama y los tres casos que se especificarán. Cada integrante registra sus aportes con sus propios commits.
+Los tres integrantes revisan los requisitos del PFC, definen los actores y el límite del sistema, acuerdan los casos del diagrama y justifican las relaciones `«include»` y `«extend»`. También eligen cuáles tres casos se especificarán, quién redactará cada uno y a cuáles dos corresponderán las historias de usuario. Cada integrante registra sus aportes mediante sus propios commits.
 
-## Entregables
+## Entregables en GitHub
 
-- Modelo editable con al menos seis casos de uso, actores, límite del sistema y relaciones de inclusión y extensión justificadas.
-- `main.tex` con tres especificaciones completas y dos historias de usuario vinculadas a dos de esos casos.
-- `main.pdf` compilado y los archivos fuente necesarios para regenerarlo.
+- Modelo editable del diagrama UML con al menos seis casos de uso, actores, límite del sistema y relaciones de inclusión y extensión justificadas.
+- `main.tex` con tres especificaciones completas y dos historias de usuario vinculadas a dos de los casos especificados.
+- `main.pdf` compilado y los archivos fuente necesarios para reproducirlo.
 
 Cada especificación incluye el nombre del caso, los actores, las precondiciones, el flujo principal, los flujos alternativos, las excepciones y las postcondiciones. Los pasos se redactan con sujeto y verbo, sin detalles de interfaz.
 
 ## Compilación del informe
 
-**Configuración prevista:** pdfLaTeX mediante `latexmk`, con una distribución TeX Live o MiKTeX.
-
-Desde la raíz del repositorio clonado:
+La configuración prevista usa pdfLaTeX mediante `latexmk`, con una distribución TeX Live o MiKTeX. Desde la raíz del repositorio clonado:
 
 ```bash
 cd PFC/FORM-TL-03
 latexmk -pdf main.tex
 ```
 
-El comando genera `main.pdf`. Antes de la entrega, se verificará la compilación y se registrarán aquí las dependencias que use la versión final de `main.tex`.
+El comando genera `main.pdf`. Antes de la entrega, se verificarán estos pasos y se registrarán aquí las dependencias de la versión final del informe.
 
 ## Entrega en el SGA
 
-Subir un único PDF de una página con los nombres de los integrantes, el código y nombre de la actividad, la fecha límite y la URL completa del repositorio en una sola línea:
+Subir un único PDF de una página con los nombres de los integrantes, el código y nombre de la actividad, la fecha límite y la URL completa del repositorio en una sola línea.
 
 https://github.com/mcordovac2/ISR-401-CHR
