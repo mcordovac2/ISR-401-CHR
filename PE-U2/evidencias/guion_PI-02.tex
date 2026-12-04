@@ -1,0 +1,408 @@
+\documentclass[11pt,a4paper]{article}
+
+% ==================================================
+% PAQUETES
+% ==================================================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage[a4paper,margin=2.3cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{array,tabularx,booktabs}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{float}
+\usepackage{hyperref}
+
+% ==================================================
+% PALETA DE COLORES
+% ==================================================
+\definecolor{verdeoscuro}{HTML}{164638}
+\definecolor{verdemedio}{HTML}{527B68}
+\definecolor{verdeclaro}{HTML}{EDF3EF}
+\definecolor{verdeacento}{HTML}{9BBBA5}
+\definecolor{gristexto}{HTML}{303A36}
+\definecolor{grissuave}{HTML}{F5F7F6}
+
+% ==================================================
+% CONFIGURACIÓN GENERAL
+% ==================================================
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\headheight}{24pt}
+\renewcommand{\arraystretch}{1.4}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=verdeoscuro,
+    urlcolor=verdemedio
+}
+
+\titleformat{\section}
+{\large\bfseries\color{verdeoscuro}}
+{\thesection.}{0.5em}{}
+
+\titleformat{\subsection}
+{\normalsize\bfseries\color{verdemedio}}
+{\thesubsection.}{0.5em}{}
+
+% ==================================================
+% ENCABEZADO Y PIE DE PÁGINA
+% ==================================================
+\pagestyle{fancy}
+\fancyhf{}
+
+\fancyhead[C]{%
+    \colorbox{verdeoscuro}{%
+        \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+            \color{white}\small\bfseries
+            ISR-401 | GA-PE-02
+            \hfill Equipo CHR
+        }
+    }
+}
+
+\fancyfoot[L]{%
+    \small\color{verdemedio}
+    Ingeniería de Requerimientos
+}
+
+\fancyfoot[R]{%
+    \small\bfseries\color{verdeoscuro}
+    \thepage
+}
+
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% ==================================================
+% COMANDOS PARA TABLAS
+% ==================================================
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\newcommand{\thd}[1]{%
+    \textcolor{white}{\textbf{#1}}
+}
+
+\newcommand{\encabezadotabla}{%
+    \rowcolor{verdeoscuro}
+}
+
+% ==================================================
+% INICIO DEL DOCUMENTO
+% ==================================================
+\begin{document}
+
+\begin{center}
+
+{\large\bfseries\color{verdeoscuro}
+UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO}
+
+{\small Facultad de Ciencias de la Computación}
+
+{\small Carrera de Software}
+
+\vspace{0.4cm}
+
+{\color{verdeacento}\rule{\textwidth}{1.5pt}}
+
+\vspace{0.3cm}
+
+{\LARGE\bfseries\color{verdeoscuro}
+Guion de entrevista semiestructurada}
+
+\vspace{0.2cm}
+
+{\large\color{verdemedio}
+PI-02 --- Estudiante arrendatario}
+
+\vspace{0.3cm}
+
+{\small\bfseries
+GA-PE-02 -- SUM | Práctica experimental}
+
+{\small Elicitación y análisis de requisitos}
+
+\vspace{0.3cm}
+
+\end{center}
+
+% ==================================================
+% DATOS GENERALES
+% ==================================================
+\section{Datos generales}
+
+\begin{tabularx}{\linewidth}{
+    >{\bfseries\raggedright\arraybackslash}p{3.8cm}
+    Y
+}
+
+\rowcolor{verdeclaro}
+Asignatura &
+Ingeniería de Requerimientos (ISR-401)\\
+
+Docente &
+Dr. Gleiston Guerrero\\
+
+\rowcolor{verdeclaro}
+Curso &
+4to Software ``A''\\
+
+Equipo &
+CHR\\
+
+\rowcolor{verdeclaro}
+Entrevistador &
+Herrera Morán Gilmar Javier\\
+
+Participante &
+PI-02 --- Estudiante arrendatario\\
+
+\rowcolor{verdeclaro}
+Técnica &
+Entrevista semiestructurada\\
+
+Duración estimada &
+15--25 minutos\\
+
+\rowcolor{verdeclaro}
+Caso de estudio &
+Sistema de Gestión de Arriendos y
+Residencias Estudiantiles en los
+alrededores de la UTEQ\\
+
+\end{tabularx}
+
+% ==================================================
+% OBJETIVO
+% ==================================================
+\section{Objetivo}
+
+Identificar las experiencias, necesidades, dificultades
+y expectativas del estudiante arrendatario durante
+la búsqueda, contratación y uso de habitaciones
+o residencias estudiantiles, con la finalidad de
+obtener información que permita formular requisitos
+candidatos sustentados en las necesidades reales
+del dominio.
+
+% ==================================================
+% APERTURA
+% ==================================================
+\section{Apertura de la entrevista}
+
+Buen día. Soy estudiante de cuarto semestre de la
+carrera de Software de la Universidad Técnica Estatal
+de Quevedo. Estamos realizando una investigación
+académica sobre la gestión de arriendos y residencias
+estudiantiles.
+
+El propósito de esta entrevista es conocer su
+experiencia como estudiante arrendatario, las
+dificultades que ha encontrado y las necesidades
+relacionadas con el alojamiento estudiantil.
+
+No existen respuestas correctas o incorrectas;
+nos interesa conocer su experiencia.
+
+La información recopilada será utilizada exclusivamente
+con fines académicos y su identidad será protegida
+mediante la anonimización de los datos.
+
+¿Está de acuerdo en participar voluntariamente en
+esta entrevista?
+
+¿Autoriza la grabación de la entrevista para facilitar
+el procesamiento de la información con fines académicos?
+
+% ==================================================
+% PREGUNTAS
+% ==================================================
+\section{Preguntas de la entrevista}
+
+% --------------------------------------------------
+% BLOQUE 1
+% --------------------------------------------------
+\subsection{Bloque 1. Contexto y experiencia}
+
+\begin{tabularx}{\linewidth}{p{1.2cm} Y}
+
+\encabezadotabla
+\thd{ID} & \thd{Pregunta}\\
+
+\rowcolor{verdeclaro}
+P01 &
+¿Desde hace cuánto tiempo reside en una habitación
+o vivienda arrendada por motivos de estudio?\\
+
+P02 &
+¿Qué factores consideró al momento de elegir
+su alojamiento actual?\\
+
+\rowcolor{verdeclaro}
+P03 &
+¿Cómo describiría su experiencia como estudiante
+arrendatario?\\
+
+\bottomrule
+\end{tabularx}
+
+% --------------------------------------------------
+% BLOQUE 2
+% --------------------------------------------------
+\subsection{Bloque 2. Búsqueda y arrendamiento}
+
+\begin{tabularx}{\linewidth}{p{1.2cm} Y}
+
+\encabezadotabla
+\thd{ID} & \thd{Pregunta}\\
+
+\rowcolor{verdeclaro}
+P04 &
+¿Cómo encontró la habitación o residencia
+que arrienda actualmente?\\
+
+P05 &
+¿Qué información necesitó conocer antes de
+tomar la decisión de arrendar?\\
+
+\rowcolor{verdeclaro}
+P06 &
+¿Cómo fue el proceso para establecer el acuerdo
+o contrato de arrendamiento con el propietario?\\
+
+\bottomrule
+\end{tabularx}
+
+% --------------------------------------------------
+% BLOQUE 3
+% --------------------------------------------------
+\subsection{Bloque 3. Pagos y servicios básicos}
+
+\begin{tabularx}{\linewidth}{p{1.2cm} Y}
+
+\encabezadotabla
+\thd{ID} & \thd{Pregunta}\\
+
+\rowcolor{verdeclaro}
+P07 &
+¿Cómo realiza y lleva el control de sus pagos
+de arrendamiento?\\
+
+P08 &
+¿Cómo conoce las fechas y los valores que debe
+pagar por su alojamiento?\\
+
+\rowcolor{verdeclaro}
+P09 &
+¿Cómo se gestionan los pagos de servicios básicos
+en su alojamiento y qué dificultades ha encontrado,
+si las hubiera?\\
+
+\bottomrule
+\end{tabularx}
+
+% --------------------------------------------------
+% BLOQUE 4
+% --------------------------------------------------
+\subsection{Bloque 4. Comunicación y mantenimiento}
+
+\begin{tabularx}{\linewidth}{p{1.2cm} Y}
+
+\encabezadotabla
+\thd{ID} & \thd{Pregunta}\\
+
+\rowcolor{verdeclaro}
+P10 &
+¿Cómo se comunica habitualmente con el propietario
+cuando necesita realizar alguna consulta?\\
+
+P11 &
+¿Qué procedimiento sigue cuando identifica
+un daño o problema en su alojamiento?\\
+
+\rowcolor{verdeclaro}
+P12 &
+Si ha reportado algún problema de mantenimiento,
+¿cómo ha sido su experiencia desde el reporte
+hasta su resolución?\\
+
+\bottomrule
+\end{tabularx}
+
+% --------------------------------------------------
+% BLOQUE 5
+% --------------------------------------------------
+\subsection{Bloque 5. Necesidades y expectativas}
+
+\begin{tabularx}{\linewidth}{p{1.2cm} Y}
+
+\encabezadotabla
+\thd{ID} & \thd{Pregunta}\\
+
+\rowcolor{verdeclaro}
+P13 &
+¿Qué dificultades ha experimentado durante
+la búsqueda o el uso de su alojamiento estudiantil?\\
+
+P14 &
+¿Qué aspectos considera que deberían mejorar
+en la gestión de los arriendos estudiantiles?\\
+
+\rowcolor{verdeclaro}
+P15 &
+¿Qué información relacionada con su alojamiento
+necesita consultar con mayor frecuencia?\\
+
+\bottomrule
+\end{tabularx}
+
+% ==================================================
+% PREGUNTAS COMPLEMENTARIAS
+% ==================================================
+\section{Preguntas complementarias}
+
+Durante la entrevista se podrán formular preguntas
+de profundización de acuerdo con las respuestas
+proporcionadas por el participante.
+
+\begin{itemize}[leftmargin=1.5em,itemsep=3pt]
+
+    \item ¿Podría explicarme un poco más?
+
+    \item ¿Podría darme un ejemplo?
+
+    \item ¿Cómo resuelve actualmente esa situación?
+
+    \item ¿Con qué frecuencia ocurre esa situación?
+
+    \item ¿Qué dificultades se presentan durante
+    ese proceso?
+
+\end{itemize}
+
+% ==================================================
+% CIERRE
+% ==================================================
+\section{Cierre de la entrevista}
+
+Hemos finalizado las preguntas principales.
+¿Existe alguna situación o necesidad relacionada
+con su experiencia como estudiante arrendatario
+que no hayamos mencionado y que considere importante?
+
+Muchas gracias por su tiempo y colaboración.
+La información proporcionada será de utilidad
+para comprender las necesidades reales del
+dominio y desarrollar nuestra investigación
+académica.
+
+% ==================================================
+% FIN DEL DOCUMENTO
+% ==================================================
+\end{document}
