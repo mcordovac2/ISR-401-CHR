@@ -41,6 +41,94 @@ Aplicar técnicas de elicitación y análisis de requisitos mediante la particip
 7. Identificación, clasificación y resolución de conflictos entre partes interesadas.
 8. Elaboración de conclusiones sobre la información obtenida y los aspectos pendientes de elicitar.
 
+## Distribución de responsabilidades
+
+### Córdova Carreño Mayra Lucila
+
+**Responsable de planificación, consolidación y análisis de requisitos.**
+
+- Ajustar el plan de elicitación a partir de FORM-TL-02.
+- Identificar las partes interesadas, técnicas, instrumentos y cronograma.
+- Realizar una entrevista a una persona real del dominio.
+- Obtener el consentimiento informado correspondiente.
+- Transcribir y anonimizar la entrevista.
+- Extraer los requisitos candidatos de la entrevista realizada.
+- Consolidar al menos 25 requisitos obtenidos por el equipo.
+- Clasificar los requisitos y elaborar la tabla de trazabilidad hacia las fuentes.
+- Aplicar y justificar la priorización mediante MoSCoW.
+- Comparar los resultados de MoSCoW y Kano.
+- Documentar las instrucciones de compilación en el README.md.
+
+### Herrera Morán Gilmar Javier
+
+**Responsable de la segunda técnica de elicitación y aplicación de Kano.**
+
+- Realizar una entrevista a una persona real del dominio.
+- Obtener el consentimiento informado correspondiente.
+- Transcribir y anonimizar la entrevista.
+- Diseñar y aplicar un cuestionario con al menos 15 respuestas reales.
+- Documentar el instrumento, los resultados y las evidencias del cuestionario.
+- Extraer los requisitos candidatos de las técnicas aplicadas.
+- Diseñar el cuestionario funcional-disfuncional de Kano.
+- Aplicar Kano a un mínimo de cinco características.
+- Procesar los resultados y elaborar la tabla de evaluación de Kano.
+- Generar los archivos CSV con las respuestas crudas anonimizadas.
+- Documentar los resultados obtenidos en el informe principal.
+
+### Rivas Bodero Jordy Fabián
+
+**Responsable del modelado conceptual, negociación y conclusiones.**
+
+- Realizar una entrevista a una persona real del dominio.
+- Obtener el consentimiento informado correspondiente.
+- Transcribir y anonimizar la entrevista.
+- Extraer los requisitos candidatos de la entrevista realizada.
+- Elaborar el diagrama conceptual del dominio con al menos ocho clases.
+- Definir los atributos clave, asociaciones y multiplicidades, sin incluir métodos.
+- Incorporar el archivo fuente editable del modelo conceptual.
+- Identificar al menos dos conflictos reales entre partes interesadas.
+- Clasificar los conflictos y documentar las estrategias de resolución aplicadas.
+- Elaborar las conclusiones sobre la calidad de la información obtenida y los aspectos pendientes de elicitar.
+- Consolidar el MANIFIESTO.md con el registro de las evidencias y sus huellas SHA-256.
+
+### Responsabilidades compartidas
+
+- Participar en la obtención y validación de los requisitos.
+- Garantizar que las tres entrevistas correspondan a roles distintos del dominio.
+- Fundamentar los apartados desarrollados mediante referencias bibliográficas verificables.
+- Incorporar las contribuciones individuales en el archivo main.tex.
+- Mantener la coherencia entre los requisitos, las evidencias y el modelo conceptual.
+- Proteger los datos personales de los participantes.
+- Registrar los aportes individuales mediante commits sustantivos.
+- Revisar la redacción, ortografía y presentación del informe.
+- Verificar la compilación y reproducibilidad del documento final.
+- Comprobar el cumplimiento de los criterios de piso y las dimensiones de evaluación.
+
+### Matriz de responsabilidades
+
+| Actividad | Mayra | Gilmar | Jordy |
+|---|:---:|:---:|:---:|
+| Plan de elicitación | X | | |
+| Entrevistas | X | X | X |
+| Consentimientos informados | X | X | X |
+| Transcripciones anonimizadas | X | X | X |
+| Segunda técnica de elicitación | | X | |
+| Extracción de requisitos | X | X | X |
+| Consolidación de requisitos | X | | |
+| Clasificación y trazabilidad | X | | |
+| Priorización MoSCoW | X | | |
+| Aplicación de Kano | | X | |
+| Comparación MoSCoW y Kano | X | | |
+| Datos crudos CSV | | X | |
+| Modelo conceptual | | | X |
+| Negociación de conflictos | | | X |
+| Conclusiones | | | X |
+| Manifiesto de evidencias | | | X |
+| README.md | X | | |
+| Referencias bibliográficas | X | X | X |
+| Desarrollo del informe LaTeX | X | X | X |
+| Revisión y compilación final | X | X | X |
+
 ## Productos entregables
 
 | Producto | Requisito mínimo |
