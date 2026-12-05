@@ -1,3 +1,4 @@
+
 \documentclass[11pt,a4paper]{article}
 
 % ==================================================
@@ -153,16 +154,16 @@
 % PORTADA
 % ==================================================
 
-\begin{titlepage}
-
-\thispagestyle{empty}
-
 \newgeometry{
     top=1.8cm,
     bottom=1.8cm,
     left=2.3cm,
     right=2.3cm
 }
+
+\begin{titlepage}
+
+\thispagestyle{empty}
 
 \noindent
 \begingroup
@@ -176,20 +177,18 @@
 
         \vspace{0.25cm}
 
-        {\fontsize{34}{38}\selectfont
+        {\fontsize{30}{34}\selectfont
         \bfseries UTEQ\par}
 
-        \vspace{0.35cm}
+        \vspace{0.25cm}
 
         {\large\bfseries
         UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO\par}
 
-        \vspace{0.3cm}
+        \vspace{0.2cm}
 
         {\normalsize
         Facultad de Ciencias de la Computación\par}
-
-        \vspace{0.1cm}
 
         {\normalsize
         Carrera de Software\par}
@@ -205,12 +204,12 @@
 
 {\color{verdeacento}\rule{\linewidth}{3pt}\par}
 
-\vspace{1.1cm}
+\vspace{0.8cm}
 
 {\large\bfseries\color{verdemedio}
 GA-PE-02 -- SUM \enspace | \enspace UNIDAD II\par}
 
-\vspace{0.4cm}
+\vspace{0.3cm}
 
 {\fontsize{28}{33}\selectfont
 \bfseries\color{verdeoscuro}
@@ -221,11 +220,11 @@ Práctica experimental\par}
 {\LARGE
 Elicitación y análisis de requisitos\par}
 
-\vspace{0.45cm}
+\vspace{0.35cm}
 
 {\color{verdeacento}\rule{\linewidth}{1.2pt}\par}
 
-\vspace{0.4cm}
+\vspace{0.3cm}
 
 {\small\bfseries\color{verdemedio}
 CASO DE ESTUDIO\par}
@@ -240,7 +239,7 @@ Residencias Estudiantiles\par}
 
 {\large En los alrededores de la UTEQ\par}
 
-\vspace{0.8cm}
+\vspace{0.6cm}
 
 \noindent
 \begingroup
@@ -258,7 +257,6 @@ Residencias Estudiantiles\par}
 
         Córdova Carreño Mayra Lucila\par
         Herrera Morán Gilmar Javier\par
-        Rivas Bodero Jordy Fabián\par
         Naranjo Flores Anderson Jeampiere\par
 
         \vspace{0.3cm}
@@ -286,7 +284,7 @@ Residencias Estudiantiles\par}
 \textbf{Quevedo, Ecuador}\par
 Diciembre de 2026\par}
 
-\vspace{0.4cm}
+\vspace{0.3cm}
 
 {\color{verdeoscuro}\rule{\linewidth}{4pt}\par}
 
@@ -373,28 +371,29 @@ registro de la información obtenida.
 \rowcolor{verdeclaro}
 Participantes &
 Simulación de roles del dominio. &
-Personas reales con tres roles distintos.\\
+Entrevista a una propietaria real de arriendos
+estudiantiles.\\
 
 Respuestas &
 Respuestas preparadas para el ensayo. &
-Respuestas espontáneas de los participantes.\\
+Respuestas espontáneas de la participante.\\
 
 \rowcolor{verdeclaro}
 Instrumento &
 Guion inicial de entrevista. &
-Guiones ajustados mediante preguntas
+Guion semiestructurado con preguntas
 claras y neutrales.\\
 
 Registro &
 Documentación del ensayo. &
-Transcripción posterior a la ejecución
-de cada entrevista.\\
+Grabación y transcripción anonimizada
+de la entrevista PI-01.\\
 
 \rowcolor{verdeclaro}
 Técnica complementaria &
 Actividades de Design Thinking. &
-Cuestionario con un mínimo de
-15 respuestas reales.\\
+Cuestionario con una participación
+mínima prevista de 15 personas.\\
 
 Protección de datos &
 Acceso institucional mediante enlace. &
@@ -419,10 +418,11 @@ candidatos.
 
 \subsection{Identificación de partes interesadas}
 
-La selección de las partes interesadas considera
-tres perspectivas del dominio: la administración
-de los arriendos, el uso de las residencias y la
-atención de necesidades de mantenimiento.
+La identificación de las partes interesadas
+considera tres perspectivas del dominio:
+la administración de los arriendos, el uso de
+las residencias y la atención de necesidades
+de mantenimiento.
 
 \begin{table}[H]
 \centering
@@ -442,44 +442,45 @@ atención de necesidades de mantenimiento.
 \thd{ID} &
 \thd{Rol} &
 \thd{Interés preliminar} &
-\thd{Responsable}\\
+\thd{Cobertura}\\
 
 \rowcolor{verdeclaro}
 PI-01 &
-Propietario &
+Propietaria &
 Administración de habitaciones, contratos,
 pagos y servicios básicos. &
-Córdova y Naranjo\\
+Entrevistada\\
 
 PI-02 &
 Estudiante arrendatario &
 Condiciones de arrendamiento, pagos,
 disponibilidad y comunicación. &
-Herrera\\
+No entrevistado\\
 
 \rowcolor{verdeclaro}
 PI-03 &
 Encargado de mantenimiento &
 Coordinación de reparaciones y atención
 de incidencias. &
-Rivas\\
+No entrevistado\\
 
 \bottomrule
 
 \end{tabularx}
 \end{table}
 
-Los intereses identificados constituyen una
-caracterización preliminar que será contrastada
-mediante la aplicación de los instrumentos
-de elicitación.
+Aunque únicamente se realizó la entrevista
+correspondiente a PI-01, los demás roles se
+mantienen dentro del análisis del dominio
+debido a su relación con los procesos del
+sistema propuesto.
 
-La participación de estos tres roles permitirá
-examinar las necesidades del dominio desde
-diferentes perspectivas, identificar posibles
-dependencias entre sus actividades y reconocer
-intereses que puedan generar conflictos durante
-el análisis de requisitos.
+Los intereses de PI-02 y PI-03 constituyen
+una caracterización preliminar pendiente de
+validación directa. La información de PI-01
+aporta la perspectiva de la propietaria,
+pero no sustituye la consulta directa a
+los demás actores.
 
 % --------------------------------------------------
 % Técnicas e instrumentos
@@ -512,8 +513,7 @@ los instrumentos de recolección.
 
 \rowcolor{verdeclaro}
 Entrevista semiestructurada &
-Guiones diferenciados según el rol
-del participante. &
+Guion semiestructurado PI-01. &
 Identificar procesos, dificultades
 y necesidades del dominio.\\
 
@@ -522,7 +522,7 @@ Formulario dirigido a personas
 relacionadas con el arrendamiento
 estudiantil. &
 Contrastar y ampliar la información
-obtenida mediante las entrevistas.\\
+obtenida mediante la entrevista PI-01.\\
 
 \rowcolor{verdeclaro}
 Modelo Kano &
@@ -536,56 +536,88 @@ características propuestas.\\
 \end{tabularx}
 \end{table}
 
-\subsubsection{Entrevistas semiestructuradas}
+% --------------------------------------------------
+% Entrevista semiestructurada
+% --------------------------------------------------
 
-Se contempla la realización de tres entrevistas
-a personas reales que desempeñen distintos
-roles dentro del dominio de estudio: propietario,
-estudiante arrendatario y encargado de
-mantenimiento.
+\subsubsection{Entrevista semiestructurada}
 
-Cada entrevista contará con un guion adaptado
-al rol del participante y un consentimiento
-informado. Las preguntas serán abiertas y
-neutrales, permitiendo profundizar en las
-respuestas mediante preguntas complementarias.
+El 5 de diciembre de 2026 se realizó la entrevista
+PI-01 a una propietaria de arriendos estudiantiles.
 
-La entrevista PI-01 será realizada conjuntamente por
-Córdova y Naranjo. Herrera realizará la entrevista PI-02
-y Rivas la entrevista PI-03. El procesamiento, la
-anonimización y la extracción de requisitos de PI-01
-corresponderán a Naranjo; Herrera y Rivas serán
-responsables del procesamiento de sus respectivas entrevistas.
+La entrevista fue desarrollada conjuntamente por
+Córdova Carreño Mayra Lucila y Naranjo Flores
+Anderson Jeampiere, utilizando el guion
+semiestructurado elaborado durante la etapa
+de planificación.
+
+La participación fue voluntaria y se obtuvo
+el consentimiento informado firmado.
+
+La entrevista tuvo una duración de 18 minutos
+y 45 segundos. Su grabación se conserva como
+evidencia original bajo acceso restringido.
+
+Naranjo Flores Anderson Jeampiere realizó
+el procesamiento y la anonimización de la
+transcripción, cuya revisión se efectuó
+conjuntamente con Córdova Carreño Mayra Lucila.
+
+Los guiones y formatos de consentimiento
+elaborados para otros perfiles se conservan
+como instrumentos de planificación que no
+fueron aplicados.
+
+% --------------------------------------------------
+% Cuestionario complementario
+% --------------------------------------------------
 
 \subsubsection{Cuestionario complementario}
 
-Se selecciona el cuestionario como segunda
+Se seleccionó el cuestionario como segunda
 técnica de elicitación, con una participación
 mínima prevista de quince personas relacionadas
 con el dominio de los arriendos estudiantiles.
 
-Su aplicación permitirá contrastar las
-necesidades identificadas en las entrevistas
-y reconocer dificultades comunes entre los
-participantes. Las respuestas serán registradas
-de manera anonimizada y conservadas en formato CSV.
+Su propósito es contrastar las necesidades
+identificadas en la entrevista y reconocer
+dificultades comunes entre los participantes.
+
+Las respuestas obtenidas deberán registrarse
+de manera anonimizada y conservarse en formato CSV,
+permitiendo su posterior análisis y la trazabilidad
+de los requisitos candidatos.
+
+El responsable de la aplicación y procesamiento
+del cuestionario complementario es Herrera Morán
+Gilmar Javier.
+
+% --------------------------------------------------
+% Modelo Kano
+% --------------------------------------------------
 
 \subsubsection{Aplicación del modelo Kano}
 
 El modelo Kano se utilizará como instrumento
 complementario de análisis y priorización.
-Se evaluarán al menos cinco características
+
+Se prevé evaluar al menos cinco características
 mediante pares de preguntas funcionales y
 disfuncionales.
 
 Las características evaluadas se seleccionarán
 a partir de los requisitos candidatos obtenidos
-durante la elicitación. Los resultados servirán
-como fundamento para complementar y contrastar
-la priorización mediante MoSCoW.
+durante la elicitación.
+
+Los resultados servirán como fundamento para
+complementar y contrastar la priorización
+mediante MoSCoW.
+
+La aplicación y procesamiento de este instrumento
+corresponde a Herrera Morán Gilmar Javier.
 
 % --------------------------------------------------
-% Cronograma de elicitación y análisis
+% Cronograma
 % --------------------------------------------------
 
 \subsection{Cronograma de elicitación y análisis}
@@ -594,31 +626,48 @@ El cronograma organiza las actividades de
 preparación, aplicación de instrumentos,
 procesamiento de evidencias y análisis de
 requisitos, considerando la distribución
-de responsabilidades entre los integrantes
-del equipo CHR.
+actualizada de responsabilidades entre los
+integrantes del equipo CHR.
 
-El 5 de diciembre de 2026 se incorpora Naranjo Flores
-Anderson Jeampiere al equipo. Se redistribuyen las
-actividades pendientes sin modificar la autoría de los
-aportes anteriores. El cronograma actualizado conserva
-las fechas de planificación inicial y reprograma las
-actividades pendientes de PI-01 y su análisis.
+El 5 de diciembre de 2026 se incorporó
+Naranjo Flores Anderson Jeampiere al equipo,
+debido al retiro de la asignatura de los
+dos integrantes de su grupo anterior.
+
+Tras la actualización de la conformación
+del equipo CHR, las actividades pendientes
+se redistribuyeron entre Córdova, Herrera
+y Naranjo, conservando la autoría de los
+aportes efectuados con anterioridad.
+
+El cronograma distingue las actividades
+realizadas de aquellas previstas para el
+cierre de la práctica experimental.
 
 \begingroup
 \small
+
 \begin{longtable}{
-    >{\raggedright\arraybackslash}p{2.4cm}
-    >{\raggedright\arraybackslash}p{9.1cm}
-    >{\raggedright\arraybackslash}p{2.8cm}
+    >{\raggedright\arraybackslash}p{2.2cm}
+    >{\raggedright\arraybackslash}p{8.5cm}
+    >{\raggedright\arraybackslash}p{3.2cm}
 }
-\caption{Cronograma actualizado de actividades}\label{tab:cronograma}\\
+
+\caption{Cronograma actualizado de actividades}
+\label{tab:cronograma}\\
+
 \encabezadotabla
 \thd{Fecha} &
 \thd{Actividad} &
 \thd{Responsable}\\
+
 \endfirsthead
+
 \encabezadotabla
-\thd{Fecha} & \thd{Actividad} & \thd{Responsable}\\
+\thd{Fecha} &
+\thd{Actividad} &
+\thd{Responsable}\\
+
 \endhead
 
 \rowcolor{verdeclaro}
@@ -633,84 +682,478 @@ Córdova\\
 
 \rowcolor{verdeclaro}
 03/12/2026 &
-Diseño y configuración del cuestionario complementario. &
+Diseño y configuración inicial del
+cuestionario complementario. &
 Córdova\\
 
-04/12/2026 &
-Aplicación prevista de entrevistas PI-02 y PI-03. &
-Herrera y Rivas\\
-
-\rowcolor{verdeclaro}
 05/12/2026 &
-Aplicación de la entrevista PI-01 y obtención del consentimiento. &
+Aplicación de la entrevista PI-01 y
+obtención del consentimiento informado.
+Actividad realizada. &
 Córdova y Naranjo\\
 
 \rowcolor{verdeclaro}
-04/12/2026 &
-Aplicación del cuestionario complementario. &
-Herrera\\
+05/12/2026 &
+Transcripción y anonimización de la
+entrevista PI-01. Actividad realizada. &
+Naranjo\\
 
-04--05/12/2026 &
-Transcripción, anonimización y organización
-de las evidencias de cada entrevista. &
-Herrera, Rivas y Naranjo\\
+05/12/2026 &
+Verificación de la transcripción.
+Actividad realizada. &
+Córdova y Naranjo\\
 
 \rowcolor{verdeclaro}
-04--05/12/2026 &
-Extracción de requisitos candidatos. &
-Herrera, Rivas y Naranjo\\
+05/12/2026 &
+Organización de evidencias originales,
+generación de SHA-256 y actualización
+del manifiesto. Actividad realizada. &
+Córdova\\
+
+05/12/2026 &
+Aplicación y análisis del cuestionario
+complementario. Actividad prevista. &
+Herrera\\
+
+\rowcolor{verdeclaro}
+05/12/2026 &
+Extracción de requisitos candidatos
+a partir de las evidencias.
+Actividad prevista. &
+Naranjo y Herrera\\
 
 05/12/2026 &
 Consolidación, clasificación y trazabilidad
-de los requisitos candidatos. &
+de requisitos candidatos.
+Actividad prevista. &
 Naranjo\\
 
 \rowcolor{verdeclaro}
 05/12/2026 &
-Aplicación y procesamiento del modelo Kano. &
+Actualización del análisis de partes
+interesadas. Actividad prevista. &
+Córdova\\
+
+05/12/2026 &
+Priorización de requisitos mediante
+MoSCoW. Actividad prevista. &
+Naranjo\\
+
+\rowcolor{verdeclaro}
+05/12/2026 &
+Aplicación y procesamiento del modelo
+Kano. Actividad prevista. &
 Herrera\\
 
 05/12/2026 &
-Priorización mediante MoSCoW y comparación
-con los resultados de Kano. &
+Comparación entre los resultados de
+MoSCoW y Kano. Actividad prevista. &
 Naranjo\\
 
 \rowcolor{verdeclaro}
 05/12/2026 &
 Elaboración del modelo conceptual
-del dominio. &
-Rivas\\
+del dominio. Actividad prevista. &
+Herrera\\
 
 05/12/2026 &
-Identificación y negociación de conflictos
-entre partes interesadas. &
-Rivas\\
+Identificación de conflictos entre
+requisitos y estrategias de resolución.
+Actividad prevista. &
+Naranjo\\
 
 \rowcolor{verdeclaro}
 05/12/2026 &
-Elaboración de conclusiones y consolidación
-del manifiesto de evidencias. &
-Rivas\\
+Integración del informe, conclusiones
+y referencias bibliográficas.
+Actividad prevista. &
+Córdova\\
 
 05/12/2026 &
-Integración, revisión y compilación
-del informe final. &
+Revisión, compilación y validación
+del entregable final.
+Actividad prevista. &
 Equipo CHR\\
 
 \bottomrule
 
 \end{longtable}
+
 \endgroup
 
-La distribución de actividades permite organizar
-el trabajo colaborativo y establecer las
-dependencias entre las etapas de elicitación,
-análisis, priorización y modelado. La obtención
-de evidencias constituye la base para el
-desarrollo de las actividades posteriores.
+La distribución de actividades permite
+organizar el trabajo colaborativo y establecer
+las dependencias entre las etapas de
+elicitación, análisis, priorización y modelado.
+
+Las contribuciones individuales se documentan
+mediante los registros de commits realizados
+por los integrantes en el repositorio GitHub.
 
 % ==================================================
-% FIN DEL DOCUMENTO
+% 2. EVIDENCIAS DE ELICITACIÓN
+% ==================================================
+
+\section{Evidencias de elicitación}
+
+\subsection{Entrevista PI-01: propietaria}
+
+La entrevista semiestructurada constituye
+la evidencia principal de la aplicación
+de las técnicas de elicitación en el
+caso de estudio.
+
+Su propósito fue conocer la experiencia
+de una propietaria relacionada con la
+administración de habitaciones y residencias
+estudiantiles, identificando los procesos
+actuales y las necesidades existentes
+desde su perspectiva.
+
+Para su ejecución se utilizó el guion
+PI-01 y se obtuvo el consentimiento
+informado firmado de la participante.
+
+\begin{table}[H]
+\centering
+\caption{Registro general de la entrevista PI-01}
+\label{tab:registroPI01}
+
+\small
+
+\begin{tabularx}{\linewidth}{
+    >{\bfseries\raggedright\arraybackslash}p{4cm}
+    Y
+}
+
+\rowcolor{verdeclaro}
+Código &
+PI-01\\
+
+Participante &
+Propietaria de arriendos estudiantiles\\
+
+\rowcolor{verdeclaro}
+Fecha &
+5 de diciembre de 2026\\
+
+Técnica &
+Entrevista semiestructurada\\
+
+\rowcolor{verdeclaro}
+Duración &
+18 minutos y 45 segundos\\
+
+Entrevistadores &
+Córdova Carreño Mayra Lucila;
+Naranjo Flores Anderson Jeampiere\\
+
+\rowcolor{verdeclaro}
+Responsable del procesamiento &
+Naranjo Flores Anderson Jeampiere\\
+
+Consentimiento &
+Firmado y conservado bajo acceso restringido\\
+
+\rowcolor{verdeclaro}
+Registro &
+Grabación de la entrevista\\
+
+Transcripción &
+Anonimizada y revisada\\
+
+\rowcolor{verdeclaro}
+Estado &
+Entrevista realizada\\
+
+\bottomrule
+
+\end{tabularx}
+\end{table}
+
+% --------------------------------------------------
+% Procesamiento de información
+% --------------------------------------------------
+
+\subsection{Procesamiento de la entrevista}
+
+El procesamiento de la información obtenida
+mediante la entrevista PI-01 comprende
+la revisión de la grabación original,
+la transcripción de las respuestas y la
+anonimización de los datos personales
+de la participante.
+
+La transcripción fue incorporada al
+repositorio GitHub en formato LaTeX
+y en su correspondiente versión
+compilada en PDF.
+
+Posteriormente se efectuó una revisión
+conjunta del contenido con el propósito
+de conservar la correspondencia entre
+las respuestas registradas y la información
+proporcionada durante la entrevista.
+
+La transcripción servirá como fuente
+para la identificación, clasificación
+y trazabilidad de los requisitos candidatos.
+
+% --------------------------------------------------
+% Registro y custodia
+% --------------------------------------------------
+
+\subsection{Registro y custodia de evidencias}
+
+Las evidencias originales que contienen
+información personal se conservan en una
+carpeta institucional privada de Google Drive,
+denominada:
+
+\begin{center}
+    {\color{verdeoscuro}\bfseries
+    GA-PE-02-SUM-CHR}
+\end{center}
+
+Dentro de esta carpeta se encuentra el
+directorio correspondiente a la entrevista
+realizada:
+
+\begin{center}
+    \texttt{01-PI-01-PROPIETARIA}
+\end{center}
+
+El acceso a las evidencias originales
+se mantiene restringido a los integrantes
+autorizados del equipo y al docente
+responsable de la asignatura.
+
+\begin{table}[H]
+\centering
+\caption{Evidencias originales de PI-01}
+\label{tab:evidenciasPI01}
+
+\small
+
+\begin{tabularx}{\linewidth}{
+    >{\raggedright\arraybackslash}p{1.5cm}
+    Y
+    >{\raggedright\arraybackslash}p{3cm}
+}
+
+\encabezadotabla
+\thd{ID} &
+\thd{Archivo} &
+\thd{Acceso}\\
+
+\rowcolor{verdeclaro}
+EV-01 &
+\texttt{PI-01\_Entrevista\_Propietaria\_}
+\newline
+\texttt{2026-12-05.mp4} &
+Restringido\\
+
+EV-02 &
+\texttt{PI-01\_Consentimiento\_Firmado.pdf} &
+Restringido\\
+
+\bottomrule
+
+\end{tabularx}
+\end{table}
+
+% --------------------------------------------------
+% Integridad de las evidencias
+% --------------------------------------------------
+
+\subsection{Verificación de integridad}
+
+Con la finalidad de disponer de un mecanismo
+de comprobación de integridad de los archivos
+originales, se generaron códigos SHA-256
+mediante Windows PowerShell.
+
+El procedimiento se realizó utilizando el
+comando \texttt{Get-FileHash} con el algoritmo
+SHA256.
+
+Los códigos obtenidos fueron incorporados
+al manifiesto de evidencias del repositorio,
+junto con los nombres de los archivos,
+las fechas y la duración correspondiente.
+
+Estos registros permiten comprobar si
+los archivos conservados han sufrido
+modificaciones respecto de las copias
+utilizadas para generar los códigos.
+
+% --------------------------------------------------
+% Documentación disponible
+% --------------------------------------------------
+
+\subsection{Documentación disponible en GitHub}
+
+Los instrumentos empleados y los documentos
+anonimizados se encuentran disponibles en
+el directorio \texttt{PE-U2/evidencias/}
+del repositorio académico ISR-401-CHR.
+
+\begin{table}[H]
+\centering
+\caption{Documentación asociada a la entrevista PI-01}
+\label{tab:documentacionPI01}
+
+\small
+
+\begin{tabularx}{\linewidth}{
+    >{\raggedright\arraybackslash}p{1.5cm}
+    Y
+    >{\raggedright\arraybackslash}p{2.5cm}
+}
+
+\encabezadotabla
+\thd{ID} &
+\thd{Documento} &
+\thd{Formato}\\
+
+\rowcolor{verdeclaro}
+DOC-01 &
+\href{https://github.com/mcordovac2/ISR-401-CHR/blob/main/PE-U2/evidencias/guion_PI-01.tex}
+{Guion de entrevista PI-01} &
+LaTeX\\
+
+DOC-02 &
+\href{https://github.com/mcordovac2/ISR-401-CHR/blob/main/PE-U2/evidencias/guion_PI_01.pdf}
+{Guion de entrevista compilado} &
+PDF\\
+
+\rowcolor{verdeclaro}
+DOC-03 &
+\href{https://github.com/mcordovac2/ISR-401-CHR/blob/main/PE-U2/evidencias/consentimiento_PI_01.pdf}
+{Formato de consentimiento informado} &
+PDF\\
+
+DOC-04 &
+\href{https://github.com/mcordovac2/ISR-401-CHR/blob/main/PE-U2/evidencias/transcripcion_PI-01.tex}
+{Transcripción anonimizada PI-01} &
+LaTeX\\
+
+\rowcolor{verdeclaro}
+DOC-05 &
+\href{https://github.com/mcordovac2/ISR-401-CHR/blob/main/PE-U2/evidencias/transcripcion_PI_01.pdf}
+{Transcripción anonimizada compilada} &
+PDF\\
+
+DOC-06 &
+\href{https://github.com/mcordovac2/ISR-401-CHR/blob/main/PE-U2/evidencias/MANIFIESTO.md}
+{Manifiesto de evidencias} &
+Markdown\\
+
+\bottomrule
+
+\end{tabularx}
+\end{table}
+
+La documentación publicada no incluye
+los consentimientos firmados ni las
+grabaciones originales, debido a que
+estos archivos contienen información
+de acceso restringido.
+
+% --------------------------------------------------
+% Protección de datos
+% --------------------------------------------------
+
+\subsection{Protección de datos y confidencialidad}
+
+La identidad de la participante se protege
+mediante el código PI-01 en los documentos
+académicos y en la transcripción incorporada
+al repositorio.
+
+El consentimiento informado firmado y la
+grabación original se conservan únicamente
+en el espacio institucional de acceso
+restringido.
+
+Esta separación permite mantener la
+disponibilidad de las evidencias para
+su revisión académica sin exponer
+innecesariamente los datos personales
+de la participante.
+
+% --------------------------------------------------
+% Limitaciones
+% --------------------------------------------------
+
+\subsection{Limitaciones de la elicitación}
+
+La cobertura obtenida mediante entrevistas
+se limita a la participación directa de
+una propietaria de arriendos estudiantiles.
+
+Durante la práctica experimental no se
+realizaron las entrevistas inicialmente
+previstas para el estudiante arrendatario
+y el encargado de mantenimiento.
+
+Por consiguiente, no se alcanzó el mínimo
+de tres entrevistas con roles distintos
+establecido en la rúbrica de evaluación.
+
+Los instrumentos preparados para estos
+perfiles se conservan como parte de la
+planificación, pero no se consideran
+evidencias de entrevistas ejecutadas.
+
+El cuestionario complementario permitirá
+ampliar la cobertura de la investigación
+según las respuestas efectivamente obtenidas.
+
+Los hallazgos derivados de PI-01 deberán
+interpretarse considerando la perspectiva
+de la participante y no generalizarse
+a todos los actores del dominio sin
+evidencia adicional.
+
+% ==================================================
+% 3. ANÁLISIS DE PARTES INTERESADAS
+% Pendiente de incorporación
+% ==================================================
+
+% ==================================================
+% 4. REQUISITOS CANDIDATOS
+% Pendiente de incorporación
+% ==================================================
+
+% ==================================================
+% 5. PRIORIZACIÓN MOSCOW
+% Pendiente de incorporación
+% ==================================================
+
+% ==================================================
+% 6. MODELO KANO
+% Pendiente de incorporación
+% ==================================================
+
+% ==================================================
+% 7. MODELO CONCEPTUAL DEL DOMINIO
+% Pendiente de incorporación
+% ==================================================
+
+% ==================================================
+% 8. CONFLICTOS ENTRE REQUISITOS
+% Pendiente de incorporación
+% ==================================================
+
+% ==================================================
+% 9. CONCLUSIONES
+% Pendiente de incorporación
+% ==================================================
+
+% ==================================================
+% 10. REFERENCIAS BIBLIOGRÁFICAS
+% Pendiente de incorporación
 % ==================================================
 
 \end{document}
