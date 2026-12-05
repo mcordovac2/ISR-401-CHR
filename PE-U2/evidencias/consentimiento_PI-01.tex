@@ -1,3 +1,4 @@
+
 \documentclass[11pt,a4paper]{article}
 
 % ==================================================
@@ -82,7 +83,9 @@
 % ==================================================
 \begin{document}
 
+% ==================================================
 % IDENTIFICACIÓN INSTITUCIONAL
+% ==================================================
 
 {\centering
 
@@ -114,7 +117,7 @@ Entrevista semiestructurada --- PI-01\par}
 % DATOS GENERALES
 % ==================================================
 \begin{tabularx}{\linewidth}{
-    >{\bfseries}p{3.3cm} X
+    >{\bfseries\raggedright\arraybackslash}p{3.3cm} X
 }
 
 \rowcolor{verdeclaro}
@@ -128,8 +131,9 @@ Dr. Gleiston Guerrero\\
 Curso &
 4to Software ``A''\\
 
-Entrevistadora &
-Córdova Carreño Mayra Lucila\\
+Entrevistadores &
+Córdova Carreño Mayra Lucila \newline
+Naranjo Flores Anderson Jeampiere\\
 
 \rowcolor{verdeclaro}
 Participante &
@@ -167,8 +171,10 @@ el código PI-01. Las transcripciones y los resultados
 académicos serán anonimizados.
 
 Las grabaciones y los consentimientos originales se
-conservarán en almacenamiento de acceso restringido
-al equipo responsable y al docente.
+conservarán en una carpeta institucional privada,
+con acceso restringido a los integrantes autorizados
+del equipo y al docente. Las evidencias que contengan
+datos personales no serán publicadas en el repositorio.
 
 % ==================================================
 % DECLARACIÓN
@@ -207,39 +213,66 @@ $\square$ No autorizo la grabación.
 }
 
 % ==================================================
-% DATOS Y FIRMAS
+% DATOS DEL PARTICIPANTE
 % ==================================================
-\vspace{0.4cm}
+\vspace{0.3cm}
 
 \textbf{Nombre del participante:}
 \hrulefill
 
-\vspace{0.3cm}
+\vspace{0.25cm}
 
 \textbf{Fecha:}
 \rule{5cm}{0.4pt}
 
 \vfill
 
-\noindent
+% ==================================================
+% FIRMA DEL PARTICIPANTE
+% ==================================================
+{\centering
+
 \begin{minipage}[t]{0.46\textwidth}
     \centering
+
     \rule{\linewidth}{0.5pt}
 
     \small\textbf{Firma del participante}
 
     \footnotesize Propietario
 \end{minipage}
-\hfill
+
+\par}
+
+\vspace{0.7cm}
+
+% ==================================================
+% FIRMAS DE LOS ENTREVISTADORES
+% ==================================================
+\noindent
 \begin{minipage}[t]{0.46\textwidth}
     \centering
+
     \rule{\linewidth}{0.5pt}
 
     \small\textbf{Firma de la entrevistadora}
 
     \footnotesize Córdova Carreño Mayra Lucila
 \end{minipage}
+\hfill
+\begin{minipage}[t]{0.46\textwidth}
+    \centering
 
-\vspace{0.3cm}
+    \rule{\linewidth}{0.5pt}
 
+    \small\textbf{Firma del entrevistador}
+
+    \footnotesize Naranjo Flores Anderson Jeampiere
+\end{minipage}
+
+\vspace{0.2cm}
+
+% ==================================================
+% FIN DEL DOCUMENTO
+% ==================================================
 \end{document}
