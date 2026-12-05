@@ -1,4 +1,3 @@
-
 # GA-PE-02 - SUM
 
 ## PE-U2 — Práctica experimental: Elicitación y análisis de requisitos
@@ -36,7 +35,7 @@ Con fecha 5 de diciembre de 2026, se incorpora al equipo el estudiante Anderson 
 
 Como consecuencia de esta incorporación, se actualiza la distribución de responsabilidades de la práctica experimental, respetando las actividades previamente desarrolladas y registradas en el repositorio.
 
-Las actividades pendientes se redistribuyen entre Herrera Morán Gilmar Javier, Rivas Bodero Jordy Fabián y Naranjo Flores Anderson Jeampiere, con el propósito de mantener una participación equitativa y garantizar la continuidad del trabajo colaborativo.
+Las actividades pendientes se redistribuyen entre Herrera Morán Gilmar Javier, Rivas Bodero Jordy Fabián y Naranjo Flores Anderson Jeampiere, con el propósito de mantener una participación equitativa y garantizar la continuidad del trabajo colaborativo. La entrevista PI-01 y la obtención del consentimiento correspondiente serán realizadas conjuntamente por Córdova Carreño Mayra Lucila y Naranjo Flores Anderson Jeampiere.
 
 La incorporación del nuevo integrante no modifica la autoría de los aportes realizados con anterioridad.
 
@@ -82,12 +81,18 @@ Aplicar técnicas de elicitación y análisis de requisitos mediante la particip
 - Elaboración del guion de entrevista PI-02, dirigido al estudiante arrendatario.
 - Elaboración del guion de entrevista PI-03, dirigido al encargado de mantenimiento.
 - Elaboración de los tres formatos de consentimiento informado.
+- Actualización del guion y del formato de consentimiento PI-01 para incorporar a ambos entrevistadores.
 - Diseño y configuración del cuestionario complementario en Google Forms.
 - Configuración del acceso de edición del cuestionario para el integrante responsable de su aplicación.
 - Creación de la estructura inicial del MANIFIESTO.md.
 - Elaboración y actualización del README.md.
 - Documentación de las instrucciones de compilación.
 - Compilación de los documentos desarrollados y registro de los aportes en GitHub.
+
+#### Actividades pendientes
+
+- Realizar conjuntamente con Anderson la entrevista PI-01 al propietario.
+- Obtener conjuntamente el consentimiento informado del participante.
 
 #### Participación en el cierre de la actividad
 
@@ -138,11 +143,11 @@ Aplicar técnicas de elicitación y análisis de requisitos mediante la particip
 
 ### Naranjo Flores Anderson Jeampiere
 
-**Responsable de la entrevista PI-01, consolidación, clasificación y priorización de requisitos.**
+**Corresponsable de la entrevista PI-01 y responsable de su procesamiento, consolidación, clasificación y priorización de requisitos.**
 
 - Identificar y contactar a un propietario o arrendador perteneciente al dominio del proyecto.
-- Realizar la entrevista PI-01 utilizando el guion previamente elaborado.
-- Obtener el consentimiento informado correspondiente.
+- Realizar la entrevista PI-01 conjuntamente con Mayra, utilizando el guion previamente elaborado.
+- Obtener conjuntamente con Mayra el consentimiento informado correspondiente.
 - Transcribir y anonimizar la entrevista realizada.
 - Extraer los requisitos candidatos de la entrevista.
 - Recopilar los requisitos candidatos obtenidos mediante las tres entrevistas y el cuestionario complementario.
@@ -183,10 +188,12 @@ Aplicar técnicas de elicitación y análisis de requisitos mediante la particip
 | Elaboración de los tres guiones | X | | | |
 | Elaboración de formatos de consentimiento | X | | | |
 | Diseño y configuración de Google Forms | X | | | |
-| Entrevista PI-01: propietario | | | | X |
+| Actualización del guion y consentimiento PI-01 | X | | | |
+| Entrevista PI-01: propietario | X | | | X |
 | Entrevista PI-02: estudiante | | X | | |
 | Entrevista PI-03: mantenimiento | | | X | |
-| Obtención de consentimientos firmados | | X | X | X |
+| Obtención del consentimiento firmado PI-01 | X | | | X |
+| Obtención de consentimientos firmados PI-02 y PI-03 | | X | X | |
 | Transcripciones anonimizadas | | X | X | X |
 | Extracción de requisitos de entrevistas | | X | X | X |
 | Documentación del cuestionario | | X | | |
@@ -212,8 +219,8 @@ Aplicar técnicas de elicitación y análisis de requisitos mediante la particip
 
 | Actividad | Responsable inicial | Responsable actualizado |
 |---|---|---|
-| Entrevista PI-01 | Córdova Carreño Mayra Lucila | Naranjo Flores Anderson Jeampiere |
-| Consentimiento firmado PI-01 | Córdova Carreño Mayra Lucila | Naranjo Flores Anderson Jeampiere |
+| Entrevista PI-01 | Córdova Carreño Mayra Lucila | Córdova Carreño Mayra Lucila y Naranjo Flores Anderson Jeampiere |
+| Consentimiento firmado PI-01 | Córdova Carreño Mayra Lucila | Córdova Carreño Mayra Lucila y Naranjo Flores Anderson Jeampiere |
 | Transcripción PI-01 | Córdova Carreño Mayra Lucila | Naranjo Flores Anderson Jeampiere |
 | Extracción de requisitos PI-01 | Córdova Carreño Mayra Lucila | Naranjo Flores Anderson Jeampiere |
 | Consolidación de requisitos | Córdova Carreño Mayra Lucila | Naranjo Flores Anderson Jeampiere |
@@ -375,4 +382,4 @@ En desarrollo.
 
 **Última actualización:** 5 de diciembre de 2026.
 
-**Motivo de actualización:** incorporación de un nuevo integrante y redistribución de las actividades pendientes.
+**Motivo de actualización:** incorporación de un nuevo integrante, redistribución de las actividades pendientes y asignación conjunta de la entrevista PI-01.
