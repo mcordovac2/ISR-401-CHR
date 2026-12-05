@@ -1116,10 +1116,567 @@ de la participante y no generalizarse
 a todos los actores del dominio sin
 evidencia adicional.
 
+
 % ==================================================
 % 3. ANÁLISIS DE PARTES INTERESADAS
-% Pendiente de incorporación
 % ==================================================
+
+\section{Análisis actualizado de partes interesadas}
+
+\subsection{Identificación y caracterización}
+
+A partir de la entrevista PI-01 se actualizó la
+identificación de las partes interesadas del
+Sistema de Gestión de Arriendos y Residencias
+Estudiantiles.
+
+El análisis considera la participación de cada
+actor en los procesos del dominio, su capacidad
+de decisión, sus necesidades y su relación
+con el sistema propuesto.
+
+\subsubsection{PI-01 --- Propietaria}
+
+La participante cuenta con aproximadamente
+ocho años de experiencia en el arrendamiento
+de habitaciones. Actualmente administra dos
+propiedades que suman alrededor de diez
+habitaciones, ocupadas principalmente por
+estudiantes universitarios.
+
+La administración se realiza mediante
+cuadernos, contratos físicos, fotografías
+y conversaciones de WhatsApp, lo que ocasiona
+una dispersión de la información.
+
+Entre sus principales necesidades se identificaron:
+
+\begin{itemize}[leftmargin=1.5em,itemsep=3pt]
+    \item Centralización de la información
+    de propiedades, habitaciones y arrendatarios.
+
+    \item Control de pagos realizados y pendientes.
+
+    \item Actualización de la disponibilidad
+    de habitaciones.
+
+    \item Seguimiento de las fechas de
+    vencimiento de contratos.
+
+    \item Registro y seguimiento de reportes
+    de daños.
+
+    \item Automatización de recordatorios de pago.
+
+    \item Consulta del historial de arrendatarios.
+
+    \item Organización de la comunicación
+    y de los incidentes de convivencia.
+\end{itemize}
+
+La propietaria constituye una fuente directa
+de información y posee un alto nivel de
+influencia sobre las decisiones relacionadas
+con la administración de los arriendos.
+
+\textbf{Fuente:} Entrevista PI-01,
+minutos 01:03--04:38 y 15:00--18:29.
+
+\subsubsection{PI-02 --- Estudiante arrendatario}
+
+El estudiante arrendatario representa al
+usuario que contrata y utiliza los servicios
+de alojamiento estudiantil.
+
+De acuerdo con la información proporcionada
+por PI-01, los estudiantes participan en
+la búsqueda de habitaciones, coordinación
+de visitas, acuerdos de arrendamiento,
+realización de pagos y comunicación de
+incidencias.
+
+Se identifican preliminarmente las siguientes
+necesidades:
+
+\begin{itemize}[leftmargin=1.5em,itemsep=3pt]
+    \item Consultar habitaciones disponibles
+    y sus condiciones de arrendamiento.
+
+    \item Conocer los valores correspondientes
+    al arriendo y los servicios básicos.
+
+    \item Disponer de información confiable
+    sobre los pagos realizados.
+
+    \item Reportar daños y consultar el
+    avance de su atención.
+
+    \item Coordinar visitas y reparaciones
+    considerando sus horarios académicos.
+
+    \item Recibir comunicaciones relacionadas
+    con su alojamiento.
+\end{itemize}
+
+Estas necesidades se identificaron de manera
+indirecta a partir del testimonio de la
+propietaria y requieren contrastarse con
+información proporcionada directamente por
+los estudiantes.
+
+\textbf{Fuente indirecta:} Entrevista PI-01,
+minutos 01:49--02:15, 05:06--07:16,
+09:11--11:35 y 12:35--14:19.
+
+\subsubsection{PI-03 --- Personal de mantenimiento}
+
+El personal de mantenimiento comprende a
+las personas encargadas de realizar
+reparaciones y atender problemas relacionados
+con las condiciones físicas de las
+habitaciones y propiedades.
+
+La entrevista permitió identificar que las
+reparaciones pueden ser realizadas por la
+propietaria, personas de confianza o
+técnicos externos, dependiendo de la
+complejidad del daño.
+
+Sus necesidades preliminares comprenden:
+
+\begin{itemize}[leftmargin=1.5em,itemsep=3pt]
+    \item Conocer la descripción y ubicación
+    de los daños reportados.
+
+    \item Identificar las reparaciones
+    pendientes y su nivel de urgencia.
+
+    \item Coordinar horarios de atención.
+
+    \item Registrar las reparaciones realizadas.
+
+    \item Consultar antecedentes de
+    mantenimiento cuando corresponda.
+\end{itemize}
+
+La caracterización de este actor se realiza
+de manera indirecta, debido a que no se
+ejecutó la entrevista correspondiente
+al personal de mantenimiento.
+
+\textbf{Fuente indirecta:} Entrevista PI-01,
+minutos 12:35--14:52.
+
+% --------------------------------------------------
+% Matriz de poder e interés
+% --------------------------------------------------
+
+\subsection{Matriz de poder e interés}
+
+La clasificación de las partes interesadas
+considera dos dimensiones: el poder, entendido
+como la capacidad de influir en las decisiones
+del proyecto, y el interés, relacionado con
+el grado de afectación y participación en
+los procesos del sistema.
+
+\begin{table}[H]
+\centering
+\caption{Matriz de poder e interés}
+\label{tab:poderinteres}
+
+\small
+
+\begin{tabularx}{\linewidth}{
+    p{1.2cm}
+    Y
+    p{1.5cm}
+    p{1.5cm}
+    Y
+}
+
+\encabezadotabla
+\thd{ID} &
+\thd{Actor} &
+\thd{Poder} &
+\thd{Interés} &
+\thd{Estrategia}\\
+
+\rowcolor{verdeclaro}
+PI-01 &
+Propietaria &
+Alto &
+Alto &
+Gestionar de cerca.\\
+
+PI-02 &
+Estudiante arrendatario &
+Bajo &
+Alto &
+Mantener informado y consultar.\\
+
+\rowcolor{verdeclaro}
+PI-03 &
+Personal de mantenimiento &
+Bajo &
+Medio &
+Informar y consultar según
+los procesos de reparación.\\
+
+\bottomrule
+
+\end{tabularx}
+\end{table}
+
+\subsubsection{Representación de la matriz}
+
+\begin{figure}[H]
+\centering
+
+\setlength{\tabcolsep}{8pt}
+\renewcommand{\arraystretch}{1.3}
+
+\begin{tabularx}{\linewidth}{
+    >{\centering\arraybackslash}p{1.6cm}
+    Y
+    Y
+}
+
+\rowcolor{verdeoscuro}
+\thd{Poder} &
+\thd{Interés bajo} &
+\thd{Interés alto}\\
+
+\cellcolor{verdeclaro}
+\textbf{Alto} &
+
+\cellcolor{grissuave}
+\textbf{Mantener satisfecho}
+
+Sin actores identificados. &
+
+\cellcolor{verdeacento!40}
+\textbf{Gestionar de cerca}
+
+PI-01 --- Propietaria.\\[15pt]
+
+\cellcolor{verdeclaro}
+\textbf{Bajo} &
+
+\cellcolor{grissuave}
+\textbf{Supervisar}
+
+PI-03 --- Personal de mantenimiento.
+
+Interés medio, próximo al límite
+entre cuadrantes. &
+
+\cellcolor{verdeclaro}
+\textbf{Mantener informado}
+
+PI-02 --- Estudiante arrendatario.\\[15pt]
+
+\end{tabularx}
+
+\caption{Representación de la matriz
+de poder e interés}
+
+\label{fig:matrizinteres}
+
+\end{figure}
+
+La clasificación corresponde a una valoración
+preliminar realizada por el equipo a partir
+de las funciones de cada actor y la información
+obtenida durante la elicitación.
+
+Los niveles asignados a PI-02 y PI-03
+deberán revisarse cuando se disponga
+de evidencia directa de dichos actores.
+
+% --------------------------------------------------
+% Justificación de la clasificación
+% --------------------------------------------------
+
+\subsection{Justificación de la clasificación}
+
+\begin{table}[H]
+\centering
+\caption{Justificación del poder e interés}
+\label{tab:justificacioninteres}
+
+\small
+
+\begin{tabularx}{\linewidth}{
+    p{1.3cm}
+    Y
+    Y
+}
+
+\encabezadotabla
+\thd{ID} &
+\thd{Justificación del poder} &
+\thd{Justificación del interés}\\
+
+\rowcolor{verdeclaro}
+PI-01 &
+Administra las propiedades, establece
+las condiciones de arrendamiento
+y coordina pagos y reparaciones. &
+El sistema afecta directamente
+sus actividades administrativas
+cotidianas.\\
+
+PI-02 &
+No controla las decisiones generales
+de administración de las propiedades. &
+Utiliza los servicios de alojamiento
+y participa en los procesos de pago,
+comunicación y reporte de daños.\\
+
+\rowcolor{verdeclaro}
+PI-03 &
+Su participación se concentra en
+la ejecución de trabajos de
+mantenimiento. &
+Se beneficia de una coordinación
+adecuada de reparaciones, aunque
+no interviene en todos los procesos
+del sistema.\\
+
+\bottomrule
+
+\end{tabularx}
+\end{table}
+
+% --------------------------------------------------
+% Cambios después de la elicitación
+% --------------------------------------------------
+
+\subsection{Cambios identificados después
+de la elicitación}
+
+La entrevista PI-01 permitió ampliar y
+precisar la caracterización inicial de
+las partes interesadas realizada durante
+FORM-TL-02.
+
+\begingroup
+\small
+
+\begin{longtable}{
+    >{\raggedright\arraybackslash}p{2.6cm}
+    >{\raggedright\arraybackslash}p{4cm}
+    >{\raggedright\arraybackslash}p{5cm}
+    >{\raggedright\arraybackslash}p{2.4cm}
+}
+
+\caption{Cambios identificados después
+de la entrevista PI-01}
+\label{tab:cambiosinteresados}\\
+
+\encabezadotabla
+\thd{Aspecto} &
+\thd{Enfoque inicial} &
+\thd{Hallazgo de campo} &
+\thd{Fuente}\\
+
+\endfirsthead
+
+\encabezadotabla
+\thd{Aspecto} &
+\thd{Enfoque inicial} &
+\thd{Hallazgo de campo} &
+\thd{Fuente}\\
+
+\endhead
+
+\rowcolor{verdeclaro}
+Información &
+Administración de habitaciones
+y arrendatarios. &
+La información se encuentra dispersa
+entre cuadernos, contratos físicos,
+fotografías y WhatsApp. &
+PI-01
+
+02:21--04:38\\
+
+Pagos &
+Registro de pagos de arriendo. &
+Se producen omisiones y errores
+de identificación, lo que genera
+la necesidad de centralizar
+y verificar los pagos. &
+PI-01
+
+08:34--09:31\\
+
+\rowcolor{verdeclaro}
+Disponibilidad &
+Consulta de habitaciones libres. &
+Las publicaciones desactualizadas
+generan consultas sobre habitaciones
+que ya están ocupadas. &
+PI-01
+
+05:06--06:13\\
+
+Contratos &
+Registro de acuerdos de arriendo. &
+Se identificó la necesidad de
+controlar las fechas de vencimiento
+y renovación de contratos. &
+PI-01
+
+07:23--08:18\\
+
+\rowcolor{verdeclaro}
+Servicios básicos &
+Control de valores adicionales
+al arriendo. &
+Existen diferentes modalidades
+de cobro y desacuerdos relacionados
+con el consumo compartido. &
+PI-01
+
+10:32--11:35\\
+
+Mantenimiento &
+Atención de daños reportados. &
+Se requiere mejorar el seguimiento
+de reportes, la coordinación
+de horarios y el historial
+de reparaciones. &
+PI-01
+
+12:35--14:52\\
+
+\rowcolor{verdeclaro}
+Comunicación &
+Interacción entre propietarios
+y estudiantes. &
+Los mensajes importantes pueden
+perderse en las conversaciones
+y grupos de WhatsApp. &
+PI-01
+
+11:43--12:27\\
+
+Convivencia &
+Aspecto complementario
+del alojamiento. &
+Se identificó el interés de
+registrar incidentes relacionados
+con ruido, limpieza y espacios
+comunes. &
+PI-01
+
+17:53--18:29\\
+
+\bottomrule
+
+\end{longtable}
+
+\endgroup
+
+Los hallazgos permiten reconocer necesidades
+que requieren mayor detalle durante la
+especificación de requisitos, especialmente
+aquellas relacionadas con el control de pagos,
+la disponibilidad de habitaciones y el
+seguimiento de solicitudes de mantenimiento.
+
+% --------------------------------------------------
+% Estrategias de involucramiento
+% --------------------------------------------------
+
+\subsection{Estrategias de involucramiento}
+
+\begin{table}[H]
+\centering
+\caption{Estrategias de participación
+de las partes interesadas}
+
+\small
+
+\begin{tabularx}{\linewidth}{
+    p{1.2cm}
+    Y
+    Y
+}
+
+\encabezadotabla
+\thd{ID} &
+\thd{Estrategia} &
+\thd{Propósito}\\
+
+\rowcolor{verdeclaro}
+PI-01 &
+Entrevistas, revisión de requisitos
+y validación de prototipos. &
+Confirmar las necesidades
+administrativas y las prioridades
+del sistema.\\
+
+PI-02 &
+Cuestionarios, consultas y
+validación de interfaces
+del usuario. &
+Identificar las expectativas
+de los estudiantes y contrastar
+las necesidades obtenidas
+indirectamente.\\
+
+\rowcolor{verdeclaro}
+PI-03 &
+Consultas específicas y
+revisión de los procesos
+de mantenimiento. &
+Validar el flujo de atención
+de incidencias y la información
+necesaria para realizar
+reparaciones.\\
+
+\bottomrule
+
+\end{tabularx}
+
+\end{table}
+
+Las estrategias descritas constituyen
+propuestas de participación para las
+siguientes etapas del proyecto.
+
+% --------------------------------------------------
+% Alcance de la validación
+% --------------------------------------------------
+
+\subsection{Alcance y limitaciones
+del análisis}
+
+La actualización de las partes interesadas
+se sustenta principalmente en la entrevista
+realizada a PI-01.
+
+La perspectiva de la propietaria permitió
+identificar necesidades relacionadas con
+los tres actores del dominio. Sin embargo,
+los hallazgos indirectos no sustituyen
+la participación directa de los estudiantes
+arrendatarios y del personal de mantenimiento.
+
+Por esta razón, la caracterización de PI-02
+y PI-03 se considera preliminar y sujeta
+a posteriores actividades de validación.
+
+La documentación mantiene una distinción
+entre información obtenida directamente,
+necesidades inferidas y propuestas de
+involucramiento futuro, con el propósito
+de preservar la trazabilidad y la
+fiabilidad del análisis.
+
 
 % ==================================================
 % 4. REQUISITOS CANDIDATOS
