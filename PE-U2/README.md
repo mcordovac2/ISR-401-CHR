@@ -1,3 +1,4 @@
+
 # GA-PE-02 - SUM
 
 ## PE-U2 — Práctica experimental: Elicitación y análisis de requisitos
@@ -21,10 +22,31 @@
 | 1 | Córdova Carreño Mayra Lucila |
 | 2 | Herrera Morán Gilmar Javier |
 | 3 | Rivas Bodero Jordy Fabián |
+| 4 | Naranjo Flores Anderson Jeampiere |
+
+### Actualización de la conformación del equipo
+
+Con fecha 5 de diciembre de 2026, se incorpora al equipo el estudiante Anderson Jeampiere Naranjo Flores, debido a que los otros dos integrantes de su grupo de trabajo original se retiraron de la asignatura de Ingeniería de Requerimientos.
+
+**Datos del nuevo integrante:**
+
+- **Apellidos y nombres:** Naranjo Flores Anderson Jeampiere.
+- **Correo institucional asociado a GitHub:** anaranjof2@uteq.edu.ec.
+- **Fecha de incorporación:** 5 de diciembre de 2026.
+
+Como consecuencia de esta incorporación, se actualiza la distribución de responsabilidades de la práctica experimental, respetando las actividades previamente desarrolladas y registradas en el repositorio.
+
+Las actividades pendientes se redistribuyen entre Herrera Morán Gilmar Javier, Rivas Bodero Jordy Fabián y Naranjo Flores Anderson Jeampiere, con el propósito de mantener una participación equitativa y garantizar la continuidad del trabajo colaborativo.
+
+La incorporación del nuevo integrante no modifica la autoría de los aportes realizados con anterioridad.
 
 ## Descripción
 
 Este directorio reúne los archivos correspondientes a la práctica experimental de la Unidad II de la asignatura Ingeniería de Requerimientos, orientada a la aplicación de técnicas de elicitación y análisis de requisitos sobre el Proyecto Formativo de Curso (PFC).
+
+### Proyecto Formativo de Curso
+
+Sistema de Gestión de Arriendos y Residencias Estudiantiles en los alrededores de la Universidad Técnica Estatal de Quevedo.
 
 ## Objetivo
 
@@ -45,89 +67,161 @@ Aplicar técnicas de elicitación y análisis de requisitos mediante la particip
 
 ### Córdova Carreño Mayra Lucila
 
-**Responsable de planificación, consolidación y análisis de requisitos.**
+**Responsable de la planificación, preparación de instrumentos y organización inicial de la práctica.**
 
-- Ajustar el plan de elicitación a partir de FORM-TL-02.
-- Identificar las partes interesadas, técnicas, instrumentos y cronograma.
-- Realizar una entrevista a una persona real del dominio.
-- Obtener el consentimiento informado correspondiente.
-- Transcribir y anonimizar la entrevista.
-- Extraer los requisitos candidatos de la entrevista realizada.
-- Consolidar al menos 25 requisitos obtenidos por el equipo.
-- Clasificar los requisitos y elaborar la tabla de trazabilidad hacia las fuentes.
-- Aplicar y justificar la priorización mediante MoSCoW.
-- Comparar los resultados de MoSCoW y Kano.
-- Documentar las instrucciones de compilación en el README.md.
+#### Actividades desarrolladas
+
+- Creación y organización del directorio PE-U2 en el repositorio.
+- Elaboración de la estructura inicial del informe en LaTeX.
+- Diseño del formato y presentación del documento principal.
+- Ajuste del plan de elicitación a partir de FORM-TL-02.
+- Identificación y caracterización de las partes interesadas.
+- Definición de las técnicas e instrumentos de elicitación.
+- Elaboración del cronograma de actividades.
+- Elaboración del guion de entrevista PI-01, dirigido al propietario.
+- Elaboración del guion de entrevista PI-02, dirigido al estudiante arrendatario.
+- Elaboración del guion de entrevista PI-03, dirigido al encargado de mantenimiento.
+- Elaboración de los tres formatos de consentimiento informado.
+- Diseño y configuración del cuestionario complementario en Google Forms.
+- Configuración del acceso de edición del cuestionario para el integrante responsable de su aplicación.
+- Creación de la estructura inicial del MANIFIESTO.md.
+- Elaboración y actualización del README.md.
+- Documentación de las instrucciones de compilación.
+- Compilación de los documentos desarrollados y registro de los aportes en GitHub.
+
+#### Participación en el cierre de la actividad
+
+- Participar en la revisión general del informe.
+- Verificar la coherencia entre los apartados desarrollados por los integrantes.
+- Participar en la comprobación del cumplimiento de la rúbrica.
+- Colaborar en la revisión y compilación final del documento.
 
 ### Herrera Morán Gilmar Javier
 
-**Responsable de la segunda técnica de elicitación y aplicación de Kano.**
+**Responsable de la entrevista PI-02, segunda técnica de elicitación y aplicación de Kano.**
 
-- Realizar una entrevista a una persona real del dominio.
+- Realizar la entrevista PI-02 a un estudiante arrendatario.
 - Obtener el consentimiento informado correspondiente.
-- Transcribir y anonimizar la entrevista.
-- Diseñar y aplicar un cuestionario con al menos 15 respuestas reales.
-- Documentar el instrumento, los resultados y las evidencias del cuestionario.
-- Extraer los requisitos candidatos de las técnicas aplicadas.
+- Transcribir y anonimizar la entrevista realizada.
+- Extraer los requisitos candidatos de la entrevista.
+- Documentar en LaTeX el cuestionario complementario previamente elaborado.
+- Aplicar el cuestionario complementario y obtener al menos 15 respuestas reales y válidas.
+- Procesar y analizar las respuestas obtenidas.
+- Documentar los resultados y las evidencias del cuestionario.
+- Extraer los requisitos candidatos de la segunda técnica de elicitación.
 - Diseñar el cuestionario funcional-disfuncional de Kano.
 - Aplicar Kano a un mínimo de cinco características.
 - Procesar los resultados y elaborar la tabla de evaluación de Kano.
 - Generar los archivos CSV con las respuestas crudas anonimizadas.
-- Documentar los resultados obtenidos en el informe principal.
+- Entregar los requisitos candidatos y sus fuentes al responsable de la consolidación.
+- Incorporar los apartados correspondientes en el informe principal.
+- Registrar sus contribuciones mediante commits individuales.
 
 ### Rivas Bodero Jordy Fabián
 
-**Responsable del modelado conceptual, negociación y conclusiones.**
+**Responsable de la entrevista PI-03, modelado conceptual, negociación y conclusiones.**
 
-- Realizar una entrevista a una persona real del dominio.
+- Realizar la entrevista PI-03 a un encargado de mantenimiento.
 - Obtener el consentimiento informado correspondiente.
-- Transcribir y anonimizar la entrevista.
-- Extraer los requisitos candidatos de la entrevista realizada.
+- Transcribir y anonimizar la entrevista realizada.
+- Extraer los requisitos candidatos de la entrevista.
+- Entregar los requisitos candidatos y sus fuentes al responsable de la consolidación.
 - Elaborar el diagrama conceptual del dominio con al menos ocho clases.
 - Definir los atributos clave, asociaciones y multiplicidades, sin incluir métodos.
 - Incorporar el archivo fuente editable del modelo conceptual.
 - Identificar al menos dos conflictos reales entre partes interesadas.
 - Clasificar los conflictos y documentar las estrategias de resolución aplicadas.
 - Elaborar las conclusiones sobre la calidad de la información obtenida y los aspectos pendientes de elicitar.
-- Consolidar el MANIFIESTO.md con el registro de las evidencias y sus huellas SHA-256.
+- Completar el MANIFIESTO.md con el registro de las evidencias y sus huellas SHA-256.
+- Incorporar los apartados correspondientes en el informe principal.
+- Registrar sus contribuciones mediante commits individuales.
+
+### Naranjo Flores Anderson Jeampiere
+
+**Responsable de la entrevista PI-01, consolidación, clasificación y priorización de requisitos.**
+
+- Identificar y contactar a un propietario o arrendador perteneciente al dominio del proyecto.
+- Realizar la entrevista PI-01 utilizando el guion previamente elaborado.
+- Obtener el consentimiento informado correspondiente.
+- Transcribir y anonimizar la entrevista realizada.
+- Extraer los requisitos candidatos de la entrevista.
+- Recopilar los requisitos candidatos obtenidos mediante las tres entrevistas y el cuestionario complementario.
+- Consolidar al menos 25 requisitos obtenidos por el equipo.
+- Identificar y depurar requisitos duplicados, ambiguos o inconsistentes.
+- Clasificar los requisitos consolidados.
+- Elaborar la tabla de trazabilidad de los requisitos hacia sus respectivas fuentes.
+- Aplicar y justificar la priorización mediante MoSCoW.
+- Comparar los resultados de MoSCoW y Kano.
+- Coordinar con el responsable de Kano la recepción de los resultados necesarios para la comparación.
+- Coordinar con el responsable del modelo conceptual y la negociación la entrega de los requisitos consolidados.
+- Incorporar los apartados correspondientes en el informe principal.
+- Registrar sus contribuciones mediante commits individuales.
 
 ### Responsabilidades compartidas
 
-- Participar en la obtención y validación de los requisitos.
+- Participar en la validación de los requisitos.
 - Garantizar que las tres entrevistas correspondan a roles distintos del dominio.
 - Fundamentar los apartados desarrollados mediante referencias bibliográficas verificables.
 - Incorporar las contribuciones individuales en el archivo main.tex.
 - Mantener la coherencia entre los requisitos, las evidencias y el modelo conceptual.
 - Proteger los datos personales de los participantes.
 - Registrar los aportes individuales mediante commits sustantivos.
+- Respetar la autoría de las contribuciones previamente realizadas.
 - Revisar la redacción, ortografía y presentación del informe.
 - Verificar la compilación y reproducibilidad del documento final.
 - Comprobar el cumplimiento de los criterios de piso y las dimensiones de evaluación.
 
 ### Matriz de responsabilidades
 
-| Actividad | Mayra | Gilmar | Jordy |
-|---|:---:|:---:|:---:|
-| Plan de elicitación | X | | |
-| Entrevistas | X | X | X |
-| Consentimientos informados | X | X | X |
-| Transcripciones anonimizadas | X | X | X |
-| Segunda técnica de elicitación | | X | |
-| Extracción de requisitos | X | X | X |
-| Consolidación de requisitos | X | | |
-| Clasificación y trazabilidad | X | | |
-| Priorización MoSCoW | X | | |
-| Aplicación de Kano | | X | |
-| Comparación MoSCoW y Kano | X | | |
-| Datos crudos CSV | | X | |
-| Modelo conceptual | | | X |
-| Negociación de conflictos | | | X |
-| Conclusiones | | | X |
-| Manifiesto de evidencias | | | X |
-| README.md | X | | |
-| Referencias bibliográficas | X | X | X |
-| Desarrollo del informe LaTeX | X | X | X |
-| Revisión y compilación final | X | X | X |
+| Actividad | Mayra | Gilmar | Jordy | Anderson |
+|---|:---:|:---:|:---:|:---:|
+| Organización inicial del repositorio | X | | | |
+| Estructura y formato del informe LaTeX | X | | | |
+| Plan de elicitación | X | | | |
+| Identificación de partes interesadas | X | | | |
+| Definición de técnicas y cronograma | X | | | |
+| Elaboración de los tres guiones | X | | | |
+| Elaboración de formatos de consentimiento | X | | | |
+| Diseño y configuración de Google Forms | X | | | |
+| Entrevista PI-01: propietario | | | | X |
+| Entrevista PI-02: estudiante | | X | | |
+| Entrevista PI-03: mantenimiento | | | X | |
+| Obtención de consentimientos firmados | | X | X | X |
+| Transcripciones anonimizadas | | X | X | X |
+| Extracción de requisitos de entrevistas | | X | X | X |
+| Documentación del cuestionario | | X | | |
+| Aplicación de la segunda técnica | | X | | |
+| Análisis del cuestionario | | X | | |
+| Consolidación de requisitos | | | | X |
+| Clasificación y trazabilidad | | | | X |
+| Priorización MoSCoW | | | | X |
+| Aplicación y análisis de Kano | | X | | |
+| Comparación MoSCoW y Kano | | | | X |
+| Datos crudos CSV | | X | | |
+| Modelo conceptual | | | X | |
+| Negociación de conflictos | | | X | |
+| Conclusiones | | | X | |
+| Estructura inicial del manifiesto | X | | | |
+| Consolidación del manifiesto y SHA-256 | | | X | |
+| README.md | X | | | |
+| Referencias bibliográficas | X | X | X | X |
+| Desarrollo del informe LaTeX | X | X | X | X |
+| Revisión y compilación final | X | X | X | X |
+
+## Registro de la redistribución de actividades
+
+| Actividad | Responsable inicial | Responsable actualizado |
+|---|---|---|
+| Entrevista PI-01 | Córdova Carreño Mayra Lucila | Naranjo Flores Anderson Jeampiere |
+| Consentimiento firmado PI-01 | Córdova Carreño Mayra Lucila | Naranjo Flores Anderson Jeampiere |
+| Transcripción PI-01 | Córdova Carreño Mayra Lucila | Naranjo Flores Anderson Jeampiere |
+| Extracción de requisitos PI-01 | Córdova Carreño Mayra Lucila | Naranjo Flores Anderson Jeampiere |
+| Consolidación de requisitos | Córdova Carreño Mayra Lucila | Naranjo Flores Anderson Jeampiere |
+| Clasificación y trazabilidad | Córdova Carreño Mayra Lucila | Naranjo Flores Anderson Jeampiere |
+| Priorización MoSCoW | Córdova Carreño Mayra Lucila | Naranjo Flores Anderson Jeampiere |
+| Comparación MoSCoW y Kano | Córdova Carreño Mayra Lucila | Naranjo Flores Anderson Jeampiere |
+
+Las actividades desarrolladas antes de la incorporación del nuevo integrante mantienen su autoría original. La redistribución corresponde únicamente a las actividades pendientes de ejecución.
 
 ## Productos entregables
 
@@ -146,7 +240,7 @@ Aplicar técnicas de elicitación y análisis de requisitos mediante la particip
 | Datos crudos | Mínimo 1 archivo CSV |
 | Documento final | PDF compilado desde LaTeX |
 
-## Estructura del directorio
+## Estructura prevista del directorio
 
 ```text
 PE-U2/
@@ -155,29 +249,58 @@ PE-U2/
 ├── main.pdf
 ├── referencias.bib
 ├── evidencias/
-│   └── MANIFIESTO.md
+│   ├── MANIFIESTO.md
+│   ├── guion_PI-01.tex
+│   ├── guion_PI-01.pdf
+│   ├── guion_PI-02.tex
+│   ├── guion_PI-02.pdf
+│   ├── guion_PI-03.tex
+│   ├── guion_PI-03.pdf
+│   ├── consentimiento_PI-01.tex
+│   ├── consentimiento_PI-01.pdf
+│   ├── consentimiento_PI-02.tex
+│   ├── consentimiento_PI-02.pdf
+│   ├── consentimiento_PI-03.tex
+│   ├── consentimiento_PI-03.pdf
+│   ├── transcripcion_PI-01.pdf
+│   ├── transcripcion_PI-02.pdf
+│   ├── transcripcion_PI-03.pdf
+│   ├── cuestionario.tex
+│   ├── cuestionario.pdf
+│   ├── resultados_cuestionario.pdf
+│   ├── cuestionario_kano.tex
+│   ├── cuestionario_kano.pdf
+│   └── resultados_kano.pdf
 ├── modelos/
+│   ├── modelo_conceptual.drawio
+│   └── modelo_conceptual.png
 └── datos/
+    ├── respuestas_cuestionario.csv
+    └── respuestas_kano.csv
 ```
+
+La estructura representa la organización prevista de los productos de la práctica. Los archivos pendientes serán incorporados conforme se desarrollen las actividades asignadas.
 
 ## Descripción de los archivos y directorios
 
 | Archivo o directorio | Descripción |
 |---|---|
 | `main.tex` | Código fuente principal del informe elaborado en LaTeX. |
-| `main.pdf` | Documento final compilado. |
+| `main.pdf` | Documento compilado desde el código fuente principal. |
 | `referencias.bib` | Referencias bibliográficas utilizadas en el informe. |
-| `README.md` | Descripción de la actividad e instrucciones de compilación. |
-| `evidencias/` | Transcripciones anonimizadas y resultados de las técnicas de elicitación. |
-| `evidencias/MANIFIESTO.md` | Registro de las evidencias originales. |
-| `modelos/` | Archivo fuente editable del modelo conceptual del dominio. |
+| `README.md` | Descripción de la actividad, distribución de responsabilidades e instrucciones de compilación. |
+| `evidencias/` | Instrumentos de elicitación, formatos de consentimiento, transcripciones anonimizadas y resultados de las técnicas aplicadas. |
+| `evidencias/MANIFIESTO.md` | Registro de las evidencias originales y sus huellas digitales. |
+| `modelos/` | Archivo fuente editable y representación gráfica del modelo conceptual del dominio. |
 | `datos/` | Archivos CSV con las respuestas crudas anonimizadas. |
 
 ## Protección de datos personales
 
-Las evidencias originales que contienen datos personales de terceros, incluyendo consentimientos informados firmados, grabaciones de audio y video, se conservan en una carpeta institucional privada compartida con el docente.
+Las evidencias originales que contienen datos personales de terceros, incluyendo consentimientos informados firmados, grabaciones de audio y video, deberán conservarse en una carpeta institucional privada con acceso restringido a los integrantes autorizados del equipo y al docente.
 
-El repositorio público contiene únicamente evidencias anonimizadas y el manifiesto correspondiente, en el cual se registra el nombre del archivo, fecha, duración y huella SHA-256.
+El repositorio público contendrá únicamente instrumentos, formatos de consentimiento sin firmar, evidencias anonimizadas y el manifiesto correspondiente, en el cual se registrará el nombre del archivo, fecha, duración y huella SHA-256, según corresponda.
+
+No se publicarán grabaciones originales, consentimientos firmados ni información que permita identificar a los participantes.
 
 ## Compilación del documento
 
@@ -215,7 +338,7 @@ Acceder al directorio de la actividad:
 cd ISR-401-CHR/PE-U2
 ```
 
-Ejecutar los siguientes comandos en el orden indicado:
+Una vez incorporados los recursos bibliográficos y demás archivos necesarios, ejecutar los siguientes comandos en el orden indicado:
 
 ```bash
 pdflatex main.tex
@@ -234,14 +357,22 @@ Las referencias utilizadas en el informe se registrarán en el archivo `referenc
 
 El informe y los artefactos desarrollados deberán corresponder a los aportes de los integrantes del equipo y estar respaldados por evidencias reales y verificables.
 
+Cada integrante será responsable de registrar sus contribuciones mediante commits individuales que permitan identificar su participación en el desarrollo de la práctica.
+
+La incorporación de un nuevo integrante no implica la atribución de actividades realizadas antes de su ingreso al equipo.
+
 La declaración de uso o no uso de herramientas de inteligencia artificial se incluirá en el informe principal, conforme a las disposiciones de la guía de evaluación.
 
 ## Entrega
 
-El repositorio contiene los archivos fuente, las evidencias anonimizadas, los datos, el modelo conceptual y el informe compilado.
+El repositorio deberá contener los archivos fuente, las evidencias anonimizadas, los datos, el modelo conceptual y el informe compilado.
 
 La entrega en el Sistema de Gestión Académica (SGA) se realizará mediante un único documento PDF de una página, con los datos informativos de la actividad y la URL completa del repositorio escrita en una sola línea.
 
 ## Estado de la actividad
 
 En desarrollo.
+
+**Última actualización:** 5 de diciembre de 2026.
+
+**Motivo de actualización:** incorporación de un nuevo integrante y redistribución de las actividades pendientes.
