@@ -1,0 +1,221 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[a4paper,margin=2.3cm]{geometry}
+\usepackage[table]{xcolor}
+\usepackage{tabularx,fancyhdr,titlesec,microtype}
+\definecolor{verdeoscuro}{HTML}{164638}
+\definecolor{verdemedio}{HTML}{527B68}
+\definecolor{verdeclaro}{HTML}{EDF3EF}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\headheight}{24pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{\colorbox{verdeoscuro}{\parbox{\dimexpr\textwidth-2\fboxsep\relax}{\color{white}\small\bfseries ISR-401 | GA-PE-02 \hfill Equipo CHR}}}
+\fancyfoot[L]{\small\color{verdemedio} Ingeniería de Requerimientos}
+\fancyfoot[R]{\small\color{verdeoscuro}\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\titleformat{\section}{\large\bfseries\color{verdeoscuro}}{}{0pt}{}
+\newcommand{\turno}[2]{\par\textbf{\textcolor{verdemedio}{#1:}} #2\par}
+\newcommand{\marca}[1]{\textcolor{verdemedio}{\footnotesize[#1]}}
+\begin{document}
+\begin{center}
+{\large\bfseries\color{verdeoscuro} UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO\par}
+{\small Facultad de Ciencias de la Computación\par Carrera de Software\par}
+\vspace{0.3cm}
+{\LARGE\bfseries\color{verdeoscuro} Transcripción anonimizada de entrevista\par}
+{\large\color{verdemedio} PI-01 --- Propietaria\par}
+{\small GA-PE-02 -- SUM | Práctica experimental\par}
+\end{center}
+\section*{Datos generales}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\linewidth}{>{\bfseries}p{3.8cm} X}
+\rowcolor{verdeclaro} Asignatura & Ingeniería de Requerimientos (ISR-401)\\
+Docente & Dr. Gleiston Guerrero\\
+\rowcolor{verdeclaro} Curso & 4to Software «A»\\
+Equipo & CHR\\
+\rowcolor{verdeclaro} Entrevistadores & Córdova Carreño Mayra Lucila; Naranjo Flores Anderson Jeampiere\\
+Participante & PI-01 --- Propietaria\\
+\rowcolor{verdeclaro} Fecha & 5 de diciembre de 2026\\
+Duración & 18 minutos y 45 segundos\\
+\rowcolor{verdeclaro} Técnica & Entrevista semiestructurada\\
+\end{tabularx}
+\section*{Nota de transcripción}
+Versión organizada a partir de la transcripción automática. Se conservan las marcas temporales y el contenido verbal; las expresiones dudosas y la atribución de voces deben cotejarse con el audio original antes de la entrega. La participante se identifica mediante PI-01. El audio y el consentimiento firmado deben conservarse en acceso restringido.
+\section*{Apertura}
+
+
+\turno{Mayra}{\marca{00:00} Buen día, somos estudiantes del cuarto semestre de la carrera de software de la \marca{00:05} Universidad Técnica Estatal de Quevedo. Estamos realizando una investigación \marca{00:09} académica sobre la gestión de arriendos y residencias estudiantiles. El propósito \marca{00:14} de esta entrevista es conocer cómo realiza actualmente sus actividades, qué \marca{00:18} dificultades encuentra y cuáles son sus necesidades. No existen respuestas \marca{00:22} correctas o incorrectas, nos interesa conocer su experiencia. La información \marca{00:26} recopilada será utilizada exclusivamente con fines académicos y su identidad será \marca{00:31} protegida mediante la anonimización de los datos. ¿Está de acuerdo en participar \marca{00:36} voluntariamente en esta entrevista?}
+
+\turno{PI-01}{Buen día, claro que sí estoy de acuerdo \marca{00:40} en participar voluntariamente.}
+
+\turno{Mayra}{¿Autoriza la grabación de la entrevista para facilitar \marca{00:45} el procedimiento de la información con fines académicos?}
+
+\turno{PI-01}{Por supuesto que autoriza la \marca{00:50} grabación, entiendo que es con fines académicos y que mis datos van a ser \marca{00:54} anonimizados, así que no hay problema, con gusto les colaboro.}
+
+\section*{P01 --- Experiencia en arrendamiento}
+
+\turno{Mayra}{¿Desde hace cuánto \marca{01:03} tiempo se dedica al arrendamiento de habitaciones o residencias estudiantiles?}
+
+\turno{PI-01}{\marca{01:08} Bueno, ya lleva aproximadamente ocho años en esto, empecé casi por casualidad porque \marca{01:13} tenía una casa pequeña con tres habitaciones cerca de la que buscaban dónde quedarse. Bueno, \marca{01:19} al principio la alquilaba solo a conocidos o a recomendados, pero con el tiempo la demanda fue \marca{01:24} creciendo y decidí ampliarlo. Hoy administro dos propiedades, entre las dos suman unas diez \marca{01:31} habitaciones y la mayoría de mis inquilinos son estudiantes de la UTQ. Ha sido un aprendizaje \marca{01:36} bastante empírico, digámoslo así, porque no tengo formación en administración ni nada por \marca{01:42} el parecido. Todo lo que he ido aprendiendo sobre la marcha ha sido con aciertos y con errores.}
+
+\turno{Mayra}{\marca{01:49} ¿Y en ese tiempo ha notado cambios en la forma en la que los estudiantes buscan habitación?}
+
+\turno{PI-01}{\marca{01:55} Sí, bastante. Antes venían más personas, tocaban la puerta o preguntaban a los vecinos. Ahora casi \marca{02:03} todo llega por whatsapp o por las redes sociales, incluso muchos me escriben antes de venir a \marca{02:08} Quevedo desde sus ciudades y quieren ver fotos o vídeos antes de viajar. Eso también me ha obligado \marca{02:15} a cambiar un poco la forma de mostrar las habitaciones.}
+
+\section*{P02 --- Organización de información}
+
+\turno{Mayra}{¿Cómo organiza actualmente la \marca{02:21} información de las habitaciones que administra?}
+
+\turno{PI-01}{La verdad, de forma bastante manual. Tengo un \marca{02:26} cuaderno grande donde anoto los datos de cada arrendatario, nombre, cédula, número de teléfono, \marca{02:34} la habitación que ocupa, la fecha en que ingresó y los pagos que va haciendo. También guardo los \marca{02:43} contratos físicos en una carpeta, aunque algunos los tengo escaneados o fotografiados en el celular. \marca{02:50} El problema es que la información está dispersa, parte en el cuaderno, parte en la carpeta y partes \marca{02:55} en el whatsapp o también partes en fotos. A veces cuando necesito un dato tengo que buscar en varios \marca{03:01} lugares antes de encontrarlo. No tengo un sistema formal ni una plantilla. Cada año voy anotando \marca{03:07} como puedo.}
+
+\turno{Mayra}{¿Podría darme un ejemplo de una situación en la que esa dispersión le haya \marca{03:13} causado un problema?}
+
+\turno{PI-01}{La principal dificultad es la dispersión de información. Como le decía, \marca{03:19} eso hace que a veces no recuerde con exactitud quién pagó o quién está pendiente o que se \marca{03:25} me cruce en la fecha de los contratos. Otra dificultad es cuando tengo varias habitaciones \marca{03:30} ocupadas y hay cambios de inquilinos. Se vuelve complicado mantener actualizado el registro \marca{03:35} porque en un mes va uno, al siguiente entra otro y tengo que estar actualizando el cuaderno. Y cuando \marca{03:42} una tercera dificultad puede ser que es el seguimiento de los daños o reportes que hacen \marca{03:47} los estudiantes, porque no siempre los anoto en el momento y después se me olvida que se arregló \marca{03:54} y quedó pendiente.}
+
+\section*{P03 --- Dificultades administrativas}
+
+\turno{Mayra}{¿Cuáles son las principales dificultades que encuentra al administrar sus \marca{04:00} arriendos?}
+
+\turno{PI-01}{La principal dificultad es la dispersión de información. Como le decía, eso hace que a \marca{04:06} veces no recuerde con exactitud quién pagó o quién está pendiente o que se me cruce en la fecha de \marca{04:12} los contratos. Otra dificultad es cuando tengo varias habitaciones ocupadas o hay cambios de \marca{04:16} inquilinos. Se vuelve complicado mantener actualizado el registro porque en un mes va uno, al siguiente \marca{04:23} entra otro y que tengo que estar actualizando el cuaderno. Y una tercera dificultad es el \marca{04:27} seguimiento de daños o reportes que hacen los estudiantes, porque no siempre las anota en el \marca{04:32} momento y después se me olvida que se arregló o que quedó pendiente.}
+
+\turno{Mayra}{¿Con qué frecuencia se le \marca{04:38} presentan esas dificultades?}
+
+\turno{PI-01}{La de la información dispersa es casi permanente. La vivo cada mes \marca{04:45} cuando hago el control de pagos, la de cambios de inquilinos es más exacto, sobre todo al \marca{04:53} inicio del semestre, que es cuando hay más movimiento y la de daños depende. Hay meses en \marca{05:00} que no pasa nada y otros en que se acumulan tres o cuatro reportes.}
+
+\section*{P04 --- Disponibilidad}
+
+\turno{Mayra}{¿Cómo informa a los estudiantes \marca{05:06} sobre las habitaciones disponibles?}
+
+\turno{PI-01}{Principalmente por whatsapp. Público en mis estados, en grupos \marca{05:12} de la universidad y también paso la voz entre los mismos arrendatarios, que muchas veces recomiendan \marca{05:20} a sus compañeros de estas. A veces pongo un cartel pequeño en la fachada, pero la verdad es \marca{05:26} que la mayoría de los interesados llegan por redes o por recomendaciones. También he usado facebook en \marca{05:33} grupos de arriendos de quevedo y ahí he tenido bastante respuesta.}
+
+\turno{Mayra}{¿Y cómo hace para mantener \marca{05:39} actualizada la información de que habitaciones están disponibles?}
+
+\turno{PI-01}{Ahí está el problema, porque no \marca{05:47} tengo un lugar único donde diga esta habitación está libre. Lo que hago es acordarme o revisar el \marca{05:53} cuaderno o a veces hasta pregunto a los mismos inquilinos si saben de alguien que se va. Cuando \marca{06:01} publico en whatsapp trato de borrar o actualizar los estados, pero no siempre lo hago a tiempo y a \marca{06:07} veces me escriben por habitaciones que ya están ocupadas. Esto me hace perder lo que es el tiempo \marca{06:13} respondiendo lo mismo.}
+
+\section*{P05 --- Procedimiento de arrendamiento}
+
+\turno{Mayra}{¿Qué procedimiento sigue cuando un estudiante está interesado en arrendar \marca{06:19} una habitación?}
+
+\turno{PI-01}{Cuando un estudiante se interesa, primero me escribe o me llama. Coordinamos una \marca{06:25} visita para que se vea la habitación y la casa en general y si le gusta pues conversamos \marca{06:32} las condiciones, el valor del arriendo, qué servicios incluye, las reglas de la convivencia. Luego le \marca{06:39} pido una copia de la cédula, llenamos un contrato sencillo y listo. A veces por confianza o por \marca{06:46} apuro sólo hacemos un acuerdo verbal, aunque yo trato de dejar todo por escrito porque después \marca{06:51} evitamos malentendidos.}
+
+\turno{Mayra}{¿Qué dificultades se presentan durante ese proceso?}
+
+\turno{PI-01}{La principal es la \marca{06:59} coordinación de horario, porque los estudiantes tienen clases y yo también tengo otras ocupaciones. \marca{07:04} A veces agendamos una visita y se cancelan a última hora o llegan varios interesados al \marca{07:11} mismo tiempo y no puedo atenderlos a todos. Otra dificultad es cuando algunos quieren reservar la \marca{07:16} habitación sin haber visto nada, sólo por foto y ahí uno tiene que decidir si confía o no.}
+
+\section*{P06 --- Contratos}
+
+\turno{Mayra}{\marca{07:23} ¿Cómo registra y controla los acuerdos o contratos de arrendamiento?}
+
+\turno{PI-01}{Bueno, los contratos los guardo \marca{07:29} en físico en una carpeta y algunos los tengo escaneados o fotografiados en el celular. No tengo \marca{07:35} un registro digital organizado, a veces anoto en el cuaderno la fecha de inicio y fin del contrato, \marca{07:42} pero no siempre actualizo bien. Cuando un contrato vence a veces me doy cuenta tarde \marca{07:48} o el estudiante sigue ahí y no hemos renovado formalmente. Es algo que debería mejorar porque \marca{07:54} el contrato es la garantía tanto como para él como para mí.}
+
+\turno{Mayra}{¿Le ha pasado que se vence a un \marca{08:01} contrato sin darse cuenta?}
+
+\turno{PI-01}{Sí me ha pasado, sobre todo con estudiantes que llevan varios años y uno \marca{08:06} ya los considera de confianza, pero igual es un riesgo porque si hay un problema o no hay un \marca{08:12} contrato vigente es más difícil de resolverlo, porque eso ahora trato de anotar fechas en el \marca{08:18} cuaderno y revisar cada cierto tiempo, aunque no siempre lo logro.}
+
+\turno{Mayra}{Listo, a continuación los \marca{08:25} siguientes bloques los va a tratar mi compañero Anderson Naranjo.}
+
+\section*{P07 --- Control de pagos}
+
+\turno{Anderson}{Bueno, listo, ahora pues me \marca{08:34} gustaría saber cómo llevo el control de los pagos realizados por los arrendatarios.}
+
+\turno{PI-01}{Bueno, llevo el \marca{08:39} control en el cuaderno anotando la fecha de pago y el valor recibido. Algunos estudiantes me pagan \marca{08:44} en efectivo, otros por transferencia. Cuando son transferencias obviamente reviso el celular y luego \marca{08:50} anoto, pero a veces se me pasa a anotar y después tengo que revisar el historial del banco. No tengo \marca{08:57} un formato estándar, cada mes voy anotando como puedo y eso se me hace que el control no sea del \marca{09:04} todo confiable.}
+
+\turno{Anderson}{Entiendo, entonces ¿podría darme un ejemplo de un caso en el que se le cruzaron los \marca{09:11} pagos?}
+
+\turno{PI-01}{Sí, el mes pasado me pasó con dos estudiantes que se llaman parecidos. Uno pagó y el \marca{09:18} otro no, pero cuando anoté puse el nombre del que no había pagado y después el que sí pagó me \marca{09:24} reclamó y tuve que revisar los comprobantes uno por uno. Fue un mal rato, aunque se aclaró, pero \marca{09:31} por eso digo que necesito algo más ordenado.}
+
+\section*{P08 --- Retrasos de pago}
+
+\turno{Anderson}{Entiendo, ¿cómo actúa cuando un arrendatario se \marca{09:39} retrasa en el pago?}
+
+\turno{PI-01}{Cuando alguien se retrasa, primero le escribo por whatsapp para recordarle \marca{09:44} de buena manera si pasa más tiempo. Converso personalmente con él o con ella para ver qué \marca{09:51} está pasando y acordar una fecha. Bueno, trato de ser más flexible porque entiendo que a veces los \marca{09:57} estudiantes tienen problemas económicos, pero sí procuro dejar claro que el pago debe hacerse. En \marca{10:03} casos extremos he tenido que pedir la desocupación de éste, pero es raro, sólo cuando ya es \marca{10:10} reincidente.}
+
+\turno{Anderson}{¿Y con qué frecuencia ocurrente que un estudiante se retrasa?}
+
+\turno{PI-01}{No es tan frecuente, \marca{10:19} pero pasa tal vez dos o tres veces por semestre, sobre todo al inicio del mes o cuando hay \marca{10:25} exámenes. La mayoría paga a tiempo, pero siempre hay uno que otro que se atrasa unos días.}
+
+\section*{P09 --- Servicios básicos}
+
+\turno{Anderson}{\marca{10:32} ¿Y cómo determinaría el valor que debe pagar cada arrendatario por los servicios básicos?}
+
+\turno{PI-01}{\marca{10:38} Generalmente el valor de los servicios básicos lo divido entre arrendatarios de forma equitativa, \marca{10:43} obvio, o a veces incluyo un valor fijo dentro del arriendo. Depende de la propiedad o en una \marca{10:49} de las casas el arriendo ya incluye agua y luz hasta cierto monto, pero si se pasa o se reparte \marca{10:56} entre todos. No tengo una fórmula exacta, lo hago más por costumbre. Sé que no es lo más justo, \marca{11:03} porque hay estudiantes que consumen más que otros, pero hasta ahora me ha funcionado.}
+
+\turno{Anderson}{\marca{11:11} ¿Y ha tenido reclamos por esa forma de repartir los servicios?}
+
+\turno{PI-01}{\marca{11:15} Sí, algunas veces, sobre todo cuando en una casa hay alguien que usa aire acondicionado o que se \marca{11:22} queda todo el día, los demás sienten que pagan por lo que no consumen. Yo trato de medir y explicar \marca{11:28} cómo medir el consumo individual. Sería ideal tener medidores separados, pero eso implica una \marca{11:35} inversión y por ahora no lo he hecho.}
+
+\section*{P10 --- Comunicación}
+
+\turno{Anderson}{¿Y cómo se comunica habitualmente con los estudiantes \marca{11:43} arrendatarios?}
+
+\turno{PI-01}{Bueno, casi siempre por WhatsApp. Ahí mismo recibo los reportes, coordinamos los pagos \marca{11:49} y aviso. También llamadas si es algo urgente. Algunos estudiantes prefieren hablar en persona, \marca{11:54} sobre todo tengo para temas de convivencia y esos casos los atiendo cuando paso por la propiedad, \marca{12:01} pero al canal principal es el WhatsApp, sin duda.}
+
+\turno{Anderson}{¿Y cómo manejan la comunicación cuando son varios \marca{12:09} estudiantes en una misma casa?}
+
+\turno{PI-01}{Bueno, ahí tengo grupos de WhatsApp por casa. Uno por cada propiedad \marca{12:16} y ahí mando avisos generales para temas individuales. Hablo por privado, a veces \marca{12:20} a los grupos, porque los grupos se llenan de mensajes y se pierden la importancia, pero es \marca{12:27} la forma que he encontrado para mantenerlos informados.}
+
+\section*{P11 --- Registro de daños}
+
+\turno{Anderson}{¿Y cómo recibe y registra los \marca{12:35} problemas o daños reportados por los estudiantes?}
+
+\turno{PI-01}{Bueno, los problemas o daños que los reportan por \marca{12:41} WhatsApp o me avisan en persona. Yo los anoto en el cuaderno o si es algo urgente los atiendo de \marca{12:47} inmediato. A veces se me olvida registrar algún detalle, sobre todo cuando son varios reportes \marca{12:52} seguidos y después no recuerdo si ya lo arreglé o no. Bueno, también me pasa que el estudiante me \marca{12:59} manda una foto del daño y yo la veo, pero no la guardo en un lugar específico.}
+
+\turno{Anderson}{Entiendo. Entonces \marca{13:08} podría decirme, digo, ¿podría darme un ejemplo de un daño que se le haya complicado registrar o \marca{13:14} dar seguimiento?}
+
+\turno{PI-01}{Sí, hace unos meses se dañó una ducha y el estudiante me avisó por WhatsApp. Yo lo \marca{13:22} vi, pero estaba en otra cosa y no lo anoté. Pasaron unos días y el estudiante volvió a reclamar y yo \marca{13:30} ya no recordaba bien qué era. Bueno, al final lo resolvimos, pero perdí el tiempo y el estudiante \marca{13:36} se molestó un poco. Desde entonces trato de anotar de inmediato, aunque no siempre lo logro.}
+
+\section*{P12 --- Coordinación de reparaciones}
+
+\turno{Anderson}{\marca{13:42} ¿Y qué sucede desde que se reporta un daño hasta que se coordina y realiza su reparación?}
+
+\turno{PI-01}{\marca{13:48} Cuando se reporta un daño, primero verifico qué es y qué tan urgente es. Si es algo simple como \marca{13:55} un foco o una llave, lo arreglo yo mismo o coordino con alguien de confianza. Si es más complicado, \marca{14:02} busco un técnico o coordino con los estudiantes el horario para que puedan estar presentes. Bueno, \marca{14:07} en el proceso puede demorar según la disponibilidad del técnico y el costo de la \marca{14:12} reparación. A veces el estudiante no está cuando llega el técnico y hay que reprogramar, lo cual \marca{14:19} alarga todo.}
+
+\turno{Anderson}{¿Qué dificultades se presentan durante este proceso?}
+
+\turno{PI-01}{Bueno, yo diría que la \marca{14:28} coordinación de horarios es la principal, porque el técnico tiene su agenda y el estudiante tiene \marca{14:33} clases. También el costo, porque a veces la reparación es más cara de lo que pensaba y hay \marca{14:40} que decidir si se hace o se posterga. Bueno, y otra dificultad diría que es que no tengo un \marca{14:46} historial de reparaciones, entonces a veces repito trabajos que ya se habían hecho o no sé \marca{14:52} cuándo fue la última vez que se realizó algo.}
+
+\section*{P13 --- Actividades que consumen tiempo}
+
+\turno{Anderson}{Ahora me gustaría saber qué actividades relacionadas \marca{15:00} con la administración de los arriendos le generan mayor dificultad o le consumen más tiempo.}
+
+\turno{PI-01}{Bueno, \marca{15:07} lo que más tiempo me consume es el control de pagos y el seguimiento de los reportes de daño. \marca{15:13} También mantener actualizada la información de quién está ocupando cada habitación y las fechas \marca{15:19} de contrato. A veces siento que pierdo el tiempo buscando datos en el cuaderno o en el celular y \marca{15:25} eso me quita tiempo para otras cosas. Podría decir que un buen porcentaje de mi tiempo se va \marca{15:31} en tareas administrativas que deberían ser más simples.}
+
+\turno{Anderson}{Entonces, aproximadamente cuánto tiempo \marca{15:40} le dedica a la semana esas tareas?}
+
+\turno{PI-01}{Yo calculo que unas cuatro o cinco horas a la semana, sobre todo \marca{15:47} cuando es inicio de mes o cuando hay movimiento de inquilinos. Bueno, no parece mucho, pero sumado \marca{15:53} a las visitas, las reparaciones y la comunicación con los estudiantes se va bastante tiempo.}
+
+\section*{P14 --- Aspectos por mejorar}
+
+\turno{Anderson}{\marca{16:02} ¿Qué aspectos considera que debería mejorar en la gestión de sus arriendos?}
+
+\turno{PI-01}{Creo que debería mejorar \marca{16:07} la organización de la información. Me gustaría tener todo más centralizado de quién paga, \marca{16:14} quién debe, qué habitación está libre y qué daños hay pendientes. También me gustaría \marca{16:20} automatizar los recordatorios de pago y tener un historial más claro de cada rentatario. Y en \marca{16:26} cuanto a la comunicación, tener un canal más ordenado porque WhatsApp a veces se vuelve un caos.}
+
+\turno{Anderson}{\marca{16:33} Si pudiera tener una herramienta que le ayudara con eso, ¿qué sería lo primero que pediría?}
+
+\turno{PI-01}{Bueno, \marca{16:40} lo primero sería el control de pago, sin duda. Poder ver un vistazo de quién pagó, quién debe \marca{16:46} y cuándo vence el próximo pago. Después el control de habitaciones disponibles y los reportes de \marca{16:52} daño. Con eso creo que ya me ahorraría bastante tiempo y dolores de cabeza, obvio.}
+
+\section*{P15 --- Información consultada}
+
+\turno{Anderson}{¿Qué información \marca{17:01} necesita consultar con mayor frecuencia para administrar sus habitaciones?}
+
+\turno{PI-01}{Lo que más consulto \marca{17:07} es el estado de pago de cada mes, qué habitaciones están disponibles, las fechas de contrato y los \marca{17:13} reportes de daños pendientes. También suelo revisar los daños de contrato de los rentatarios \marca{17:18} cuando necesito comunicarme con ellos. A veces reviso el historial de un estudiante para ver \marca{17:23} si ha sido puntual o ha tenido problemas.}
+
+\turno{Anderson}{Muy bien. ¿Y esa información la consulta en el momento \marca{17:31} o prefiere tenerla a mano?}
+
+\turno{PI-01}{En el momento, casi siempre, porque a veces ando en el cuaderno o \marca{17:38} revisando el celular. Si tuviera algo más ordenado y accesible sería mucho más rápido.}
+
+\section*{Cierre}
+
+\turno{Entrevistador}{\marca{17:46} Listo, muchas gracias. Bien, hemos finalizado las preguntas principales. ¿Existe alguna situación o \marca{17:53} necesidad relacionada con la administración de arriendos que no hayamos mencionado y que \marca{17:59} considera importante?}
+
+\turno{PI-01}{Creo que ya hemos cubierto lo más importante. Si acaso me gustaría agregar \marca{18:05} que a veces la convivencia entre estudiantes es un tema complicado porque hay roces por ruido, \marca{18:11} limpieza o uso de espacios comunes. No exactamente de administración de arriendos, pero sí forma \marca{18:17} parte de alguna gestión. Tal vez una herramienta que ayude a registrar esos incidentes también sería \marca{18:23} útil. Por los demás, creo que todo lo que hemos conversado se refleja bastante bien como manejo \marca{18:29} de arriendos. Bueno, muchas gracias a ustedes por el interés y quedo de ante a cualquier cosa.}
+
+\turno{Entrevistador}{\marca{18:35} Muchas gracias por su tiempo y colaboración. La información proporcionada será de utilidad \marca{18:39} para comprender las necesidades reales del dominio y desarrollar nuestra investigación académica.}
+
+\end{document}
