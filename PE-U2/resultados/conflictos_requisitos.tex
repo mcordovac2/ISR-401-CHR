@@ -1,0 +1,193 @@
+\ifdefined\encabezadotabla
+\else
+\documentclass[11pt,a4paper]{article}
+
+% ==================================================
+% PAQUETES
+% ==================================================
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage[table]{xcolor}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{float}
+\usepackage{cite}
+\usepackage{hyperref}
+
+% ==================================================
+% PALETA DE COLORES
+% ==================================================
+
+\definecolor{verdeoscuro}{HTML}{164638}
+\definecolor{verdemedio}{HTML}{527B68}
+\definecolor{verdeclaro}{HTML}{EDF3EF}
+\definecolor{verdeacento}{HTML}{9BBBA5}
+\definecolor{gristexto}{HTML}{303A36}
+\definecolor{grissuave}{HTML}{F5F7F6}
+
+% ==================================================
+% CONFIGURACIÓN GENERAL
+% ==================================================
+
+\geometry{
+    top=2.8cm,
+    bottom=2.6cm,
+    left=2.3cm,
+    right=2.3cm,
+    headheight=40pt,
+    headsep=18pt
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\tabcolsep}{5pt}
+\setlength{\emergencystretch}{2em}
+
+\setstretch{1.15}
+\renewcommand{\arraystretch}{1.35}
+
+\color{gristexto}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=verdeoscuro,
+    citecolor=verdemedio,
+    urlcolor=verdemedio,
+    pdftitle={PE-U2 - Requisitos y priorización},
+    pdfauthor={}
+}
+
+% ==================================================
+% TÍTULOS Y SUBTÍTULOS
+% ==================================================
+
+\titleformat{\section}
+    {\Large\bfseries\color{verdeoscuro}}
+    {\thesection.}
+    {0.6em}
+    {}
+    [\vspace{3pt}\color{verdeacento}\titlerule]
+
+\titleformat{\subsection}
+    {\large\bfseries\color{verdeoscuro}}
+    {\thesubsection.}
+    {0.5em}
+    {}
+
+\titleformat{\subsubsection}
+    {\normalsize\bfseries\color{verdemedio}}
+    {\thesubsubsection.}
+    {0.5em}
+    {}
+
+\titlespacing*{\section}{0pt}{20pt}{12pt}
+\titlespacing*{\subsection}{0pt}{14pt}{6pt}
+\titlespacing*{\subsubsection}{0pt}{10pt}{4pt}
+
+% ==================================================
+% ENCABEZADO Y PIE DE PÁGINA
+% ==================================================
+
+\pagestyle{fancy}
+\fancyhf{}
+
+\fancyhead[C]{%
+    \begingroup
+    \setlength{\fboxsep}{7pt}%
+    \colorbox{verdeoscuro}{%
+        \makebox[\dimexpr\headwidth-2\fboxsep\relax][l]{%
+            \color{white}\small\bfseries
+            ISR-401 \enspace | \enspace PE-U2
+            \hfill Requisitos
+        }%
+    }%
+    \endgroup
+}
+
+\fancyfoot[L]{%
+    \small\color{verdemedio}
+    Ingeniería de Requerimientos
+}
+
+\fancyfoot[R]{%
+    \small\bfseries\color{verdeoscuro}
+    \thepage
+}
+
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% ==================================================
+% CONFIGURACIÓN DE TABLAS
+% ==================================================
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\newcommand{\thd}[1]{%
+    \textcolor{white}{\textbf{#1}}
+}
+
+\newcommand{\encabezadotabla}{%
+    \rowcolor{verdeoscuro}
+}
+
+% ==================================================
+% INICIO DEL DOCUMENTO
+% ==================================================
+
+
+\def\IRFinalconflictosrequisitos{\end{document}}
+\begin{document}
+\fi
+\section{Análisis de conflictos entre requisitos}
+\subsection{Alcance y evidencia}
+Se analizan dos situaciones relatadas en PI-01. La propietaria informa de reclamos de arrendatarios, pero estos no fueron entrevistados directamente sobre los episodios. Se distingue la actuación que consta en el relato de la estrategia propuesta para el sistema. El análisis no acredita una sesión de negociación ni un acuerdo bilateral nuevo.
+
+\subsection{C-01. Desacuerdo sobre el reparto de servicios básicos}
+\textbf{Fuente:} PI-01, P09, 10:38--11:35. La propietaria reparte los servicios en partes iguales o incluye un valor fijo. Relata reclamos cuando alguien utiliza aire acondicionado o permanece más tiempo en la vivienda, porque otros consideran que pagan consumo ajeno. También indica que no ha instalado medidores individuales por el costo.
+
+\textbf{Clasificación:} conflicto de intereses sobre el reparto del costo. La diferencia se refiere a quién asume el consumo compartido. La falta de medición individual limita la posibilidad de comprobar el consumo real por persona.
+
+\textbf{Necesidades en tensión:} la propietaria necesita un procedimiento aplicable con la infraestructura disponible. Los reclamos que ella relata expresan interés en que el importe sea proporcional al consumo. No se presume que todos los arrendatarios compartan la misma posición.
+
+\textbf{Relación con los requisitos:} RF-20 calcula el cargo según la modalidad acordada, RF-35 permite consultar su desglose, RES-02 evita depender de medidores inexistentes y RD-03 recoge la modalidad con límite y reparto del excedente. No debe prometerse que un reparto igualitario representa una medición individual.
+
+\textbf{Actuación relatada:} PI-01 describe que intenta explicar el reparto y mantiene las modalidades existentes. La transcripción contiene una expresión dudosa en ese pasaje que debe cotejarse con el audio. No consta que el desacuerdo haya terminado ni que exista una fórmula aceptada por todas las partes.
+
+\textbf{Estrategia propuesta:} negociación por intereses y transparencia del cálculo. Presentar las modalidades que pueden aplicarse con los datos disponibles, acordar cuál corresponde a cada propiedad y hacer visible el desglose. Deben definirse participantes del reparto, periodo, límite incluido, excedente y redondeo. Cualquier recargo por un equipo particular exige un acuerdo explícito y no se incorpora por suposición.
+
+\textbf{Verificación y cierre:} contrastar la fórmula con propietario y arrendatarios utilizando el mismo ejemplo de factura. Registrar la alternativa aceptada, los desacuerdos que persistan y la fecha de validación. Este cierre queda pendiente y no se presenta como negociación ejecutada.
+
+\subsection{C-02. Reclamo por un pago atribuido a otra persona}
+\textbf{Fuente:} PI-01, P07, 09:11--09:31. La propietaria relata que dos estudiantes tenían nombres parecidos. Registró el pago a nombre de quien no había pagado y el estudiante que sí pagó reclamó. Para aclararlo revisó los comprobantes uno por uno.
+
+\textbf{Clasificación:} conflicto de datos. El registro administrativo y el pago reclamado no coincidían. La evidencia no permite atribuir mala fe ni un conflicto de valores.
+
+\textbf{Necesidades en tensión:} el estudiante necesita que su pago quede reconocido correctamente. La propietaria necesita un registro que permita identificar al pagador y comprobar el importe recibido. La posición del estudiante se conoce mediante el relato de PI-01.
+
+\textbf{Actuación relatada y resultado:} la propietaria revisó los comprobantes y señala que el caso se aclaró. El contraste documental constituye la actuación de resolución descrita. No se inventa un acta ni se afirma que el equipo haya participado en esa resolución.
+
+\textbf{Relación con los requisitos:} RF-14 identifica el arrendatario y el periodo del pago, RF-15 adjunta el comprobante, RF-30 muestra nombre y habitación antes de confirmar, RF-34 permite consultar la confirmación y RF-38 da acceso al historial propio.
+
+\textbf{Estrategia propuesta para prevenir la repetición:} conciliación de información basada en comprobantes e identificación inequívoca del arrendatario. La persona que registra debe revisar los datos antes de confirmar. La aplicación no debe interpretar que adjuntar un comprobante demuestra por sí solo el ingreso efectivo del dinero.
+
+\textbf{Verificación propuesta:} preparar dos arrendatarios de prueba con nombres similares, registrar un pago para uno y comprobar que solo se vincula a su identificador y periodo. Revisar quién puede corregir una atribución equivocada y si debe conservarse el historial de correcciones. Esa función adicional debe validarse antes de incorporarla al catálogo.
+
+\subsection{Estado del análisis}
+Los dos episodios tienen evidencia en la entrevista. En C-02 existe una resolución relatada mediante revisión de comprobantes. En C-01 no consta un acuerdo final y la estrategia se presenta como propuesta. Por ello, este apartado documenta el análisis y sus límites, pero no acredita dos negociaciones realizadas por el equipo.
+
+\csname IRFinalconflictosrequisitos\endcsname
