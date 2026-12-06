@@ -598,10 +598,10 @@ Gilmar Javier.
 
 \subsubsection{Aplicación del modelo Kano}
 
-El modelo Kano se utilizará como instrumento
+El modelo Kano se utilizó como instrumento
 complementario de análisis y priorización.
 
-Se prevé evaluar al menos cinco características
+Se evaluaron seis características
 mediante pares de preguntas funcionales y
 disfuncionales.
 
@@ -712,7 +712,7 @@ Córdova\\
 
 05/12/2026 &
 Aplicación y análisis del cuestionario
-complementario. Actividad prevista. &
+complementario. Actividad realizada. &
 Herrera\\
 
 \rowcolor{verdeclaro}
@@ -742,7 +742,7 @@ Naranjo\\
 \rowcolor{verdeclaro}
 05/12/2026 &
 Aplicación y procesamiento del modelo
-Kano. Actividad prevista. &
+Kano. Actividad realizada. &
 Herrera\\
 
 05/12/2026 &
@@ -753,7 +753,7 @@ Naranjo\\
 \rowcolor{verdeclaro}
 05/12/2026 &
 Elaboración del modelo conceptual
-del dominio. Actividad prevista. &
+del dominio. Actividad realizada. &
 Herrera\\
 
 05/12/2026 &
@@ -1116,6 +1116,47 @@ de la participante y no generalizarse
 a todos los actores del dominio sin
 evidencia adicional.
 
+
+
+% --------------------------------------------------
+% Resultados del cuestionario complementario
+% --------------------------------------------------
+
+\subsection{Cuestionario complementario: aplicación y resultados}
+
+El cuestionario se administró mediante Google Forms,
+con participación voluntaria y anónima, para
+identificar necesidades, experiencias y dificultades
+en la búsqueda, contratación y gestión de arriendos
+estudiantiles en los alrededores de la UTEQ.
+El instrumento está disponible en
+\href{https://docs.google.com/forms/d/e/1FAIpQLSelY4ZGml9mPGIBUBnN85CwGl-L2P-m2L96QMGUXD1BSLhLZw/viewform}{este enlace}.
+
+Antes del análisis se eliminan las marcas temporales
+y los datos identificativos, y se descartan las
+respuestas sin consentimiento o vacías. Las respuestas
+anonimizadas se conservan en
+\texttt{datos/respuestas\_cuestionario.csv}.
+
+\IfFileExists{resultados/cuestionario.tex}
+{\input{resultados/cuestionario.tex}}
+{\textbf{[PENDIENTE: resultados del cuestionario.]}}
+
+\subsubsection{Limitaciones del cuestionario}
+
+La muestra es de conveniencia y pequeña. Quince de las
+23 personas declararon no tener experiencia ni estar
+buscando alojamiento, aunque varias respondieron sobre
+pagos y reparaciones; esas respuestas pueden reflejar
+percepciones y no vivencias. La opción de experiencia
+no incluye el perfil de propietario. Los resultados
+no deben generalizarse.
+
+\subsubsection{Requisitos candidatos del cuestionario}
+
+\IfFileExists{resultados/requisitos_cuestionario.tex}
+{\input{resultados/requisitos_cuestionario.tex}}
+{\textbf{[PENDIENTE: requisitos candidatos, con pregunta de origen y frecuencia observada.]}}
 
 % ==================================================
 % 3. ANÁLISIS DE PARTES INTERESADAS
@@ -1690,13 +1731,161 @@ fiabilidad del análisis.
 
 % ==================================================
 % 6. MODELO KANO
-% Pendiente de incorporación
 % ==================================================
+
+\section{Análisis mediante el modelo Kano}
+
+El modelo Kano distingue las características según
+su efecto en la satisfacción del usuario
+\cite{kano1984}. Cada característica se evalúa con
+una pregunta funcional (el sistema la ofrece) y una
+disfuncional (el sistema no la ofrece), con cinco
+opciones: me gusta, es lo que espero, me da igual,
+puedo tolerarlo y no me gusta.
+
+\subsection{Características evaluadas}
+
+Las seis características provienen de necesidades
+expresadas en la entrevista PI-01.
+
+\begin{table}[H]
+\centering
+\caption{Características evaluadas con Kano}
+\small
+\begin{tabularx}{\linewidth}{p{1cm}Yp{4cm}}
+\encabezadotabla
+\thd{ID} & \thd{Característica} & \thd{Fuente (PI-01)}\\
+F1 & Disponibilidad actualizada de habitaciones. & 05:39--06:13\\
+\rowcolor{verdeclaro}
+F2 & Estado e historial de pagos. & 08:34--09:31, 16:40--16:46\\
+F3 & Recordatorios automáticos de pago. & 16:20\\
+\rowcolor{verdeclaro}
+F4 & Reporte de daños con foto y seguimiento. & 12:35--13:36\\
+F5 & Aviso previo al vencimiento del contrato. & 07:35--08:18\\
+\rowcolor{verdeclaro}
+F6 & Canal propio para avisos del arriendo. & 12:09--12:27, 16:26\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Criterio de procesamiento}
+
+Cada par de respuestas se clasifica con la tabla de
+evaluación de Kano \cite{berger1993}: obligatoria (M),
+unidimensional (O), atractiva (A), indiferente (I),
+inversa (R) o cuestionable (Q).
+
+\begin{table}[H]
+\centering
+\caption{Tabla de evaluación de Kano}
+\small
+\begin{tabular}{lccccc}
+\toprule
+Funcional / Disfuncional & Gusta & Espero & Igual & Tolero & No gusta\\
+\midrule
+Me gusta & Q & A & A & A & O\\
+Es lo que espero & R & I & I & I & M\\
+Me da igual & R & I & I & I & M\\
+Puedo tolerarlo & R & I & I & I & M\\
+No me gusta & R & R & R & R & Q\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La categoría de cada característica es la más
+frecuente; los empates se resuelven en el orden
+M, O, A, I. Se calculan además los coeficientes
+$CS^{+}=(A+O)/(A+O+M+I)$ y
+$CS^{-}=-(O+M)/(A+O+M+I)$.
+
+\subsection{Resultados}
+
+\IfFileExists{resultados/kano.tex}
+{\input{resultados/kano.tex}}
+{\textbf{[PENDIENTE: resultados de la evaluación Kano.]}}
+
+\IfFileExists{resultados/kano_interpretacion.tex}
+{\input{resultados/kano_interpretacion.tex}}
+{}
 
 % ==================================================
 % 7. MODELO CONCEPTUAL DEL DOMINIO
-% Pendiente de incorporación
 % ==================================================
+
+\section{Modelo conceptual del dominio}
+
+El modelo representa los conceptos del dominio, sus
+atributos clave y sus relaciones, sin decisiones de
+implementación \cite{pohl2025}. Se construyó a partir
+de la entrevista PI-01 y contiene once clases.
+El archivo editable es
+\texttt{modelos/modelo\_conceptual.drawio}.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{modelos/modelo_conceptual.png}
+\caption{Modelo conceptual del dominio}
+\label{fig:modelo}
+\end{figure}
+
+\subsection{Clases, atributos y fuentes}
+
+\begingroup\small
+\begin{longtable}{p{3.5cm}p{8.2cm}p{3.1cm}}
+\caption{Descripción de las clases}\\
+\encabezadotabla
+\thd{Clase} & \thd{Responsabilidad en el dominio} & \thd{Fuente PI-01}\\
+\endfirsthead
+\encabezadotabla
+\thd{Clase} & \thd{Responsabilidad en el dominio} & \thd{Fuente PI-01}\\
+\endhead
+Propietario & Persona que administra las propiedades. & 01:08--01:31\\
+Propiedad & Inmueble que agrupa habitaciones y define el cobro de servicios. & 01:24, 10:38--10:56\\
+Habitacion & Unidad arrendable, con valor y disponibilidad. & 05:39--06:13\\
+Arrendatario & Persona que ocupa una habitación. & 02:26--02:34\\
+Contrato & Acuerdo escrito o verbal, con vigencia. & 06:39--06:51, 07:23--07:48\\
+Pago & Obligación de pago de un periodo y su cumplimiento. & 08:39--09:04\\
+CargoServicio & Valor de agua o luz asignado a un contrato. & 10:38--11:03\\
+ReporteDano & Daño comunicado, su urgencia y estado. & 12:41--13:36\\
+Reparacion & Atención programada o realizada de un daño. & 13:48--14:52\\
+Aviso & Comunicación general o recordatorio de una propiedad. & 12:16--12:27, 16:20\\
+IncidenteConvivencia & Problema de ruido, limpieza o espacios comunes. & 18:05--18:23\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\subsection{Asociaciones y multiplicidades}
+
+\begingroup\small
+\begin{longtable}{p{6cm}p{9cm}}
+\caption{Asociaciones del modelo}\\
+\encabezadotabla
+\thd{Asociación} & \thd{Lectura de la multiplicidad}\\
+\endfirsthead
+\encabezadotabla
+\thd{Asociación} & \thd{Lectura de la multiplicidad}\\
+\endhead
+Propietario --- Propiedad & Un propietario administra una o más propiedades; cada propiedad tiene un responsable.\\
+Propiedad --- Habitacion & Una propiedad contiene una o más habitaciones.\\
+Habitacion --- Contrato & Una habitación acumula cero o más contratos en el tiempo.\\
+Arrendatario --- Contrato & Un arrendatario puede tener cero o más contratos; cada contrato, un arrendatario.\\
+Contrato --- Pago & Un contrato genera cero o más pagos.\\
+Contrato --- CargoServicio & Un contrato incluye cero o más cargos de servicios.\\
+Habitacion --- ReporteDano & Una habitación presenta cero o más reportes.\\
+Arrendatario --- ReporteDano & Un arrendatario realiza cero o más reportes.\\
+ReporteDano --- Reparacion & Un reporte origina cero o más reparaciones (pendiente o reprogramada).\\
+Propiedad --- Aviso & Una propiedad emite cero o más avisos.\\
+Propiedad --- IncidenteConvivencia & Una propiedad registra cero o más incidentes.\\
+Arrendatario --- IncidenteConvivencia & Un incidente involucra uno o más arrendatarios.\\
+\bottomrule
+\end{longtable}
+\endgroup
+
+Quedan por validar con las partes interesadas estos
+supuestos: cada contrato corresponde a un solo
+arrendatario y cada daño reportado se asocia a una
+habitación, aunque podrían existir habitaciones
+compartidas o daños en áreas comunes.
 
 % ==================================================
 % 8. CONFLICTOS ENTRE REQUISITOS
@@ -1756,7 +1945,13 @@ N. Kano, N. Seraku, F. Takahashi, and S. Tsuji,
 \textit{Journal of the Japanese Society for Quality Control},
 vol. 14, no. 2, pp. 147--156, 1984.
 doi: \href{https://doi.org/10.20684/quality.14.2_147}
-{10.20684/quality.14.2_147}.
+{10.20684/quality.14.2\_147}.
+
+\bibitem{berger1993}
+C. Berger et al.,
+``Kano's methods for understanding customer-defined quality,''
+\textit{Center for Quality Management Journal},
+vol. 2, no. 4, pp. 3--36, 1993.
 
 \end{thebibliography}
 
