@@ -1,0 +1,7 @@
+﻿ID,M,O,A,I,R,Q,categoria,empate,CS_mas,CS_menos,Requisitos,MoSCoW_propuesto,Decision_propuesta
+F1,7,2,2,4,0,1,M,M,0.2667,-0.6,RF-03; RF-05; RF-07,Must; Should; Should,Mantener RF-03 Must; demás Should
+F2,1,10,0,3,1,1,O,O,0.7143,-0.7857,RF-14; RF-16; RF-19; RF-34; RF-38,Must; Must; Should; Should; Must,Priorizar registro y consulta de pagos
+F3,3,4,2,4,1,2,O,O/I,0.4615,-0.5385,RF-17,Should,Mantener Should; empate O/I
+F4,1,7,4,3,0,1,O,O,0.7333,-0.5333,RF-21; RF-23; RF-36; RF-37,Must; Must; Must; Must,Completar reporte y seguimiento del arrendatario
+F5,3,5,2,4,0,2,O,O,0.5,-0.5714,RF-12; RF-39,Should; Should,Mantener Should; validar destinatarios
+F6,2,5,1,6,0,2,I,I,0.4286,-0.5,RF-26,Could,Mantener Could; revisar alcance del canal
