@@ -1,0 +1,312 @@
+\ifdefined\encabezadotabla
+\else
+\documentclass[11pt,a4paper]{article}
+
+% ==================================================
+% PAQUETES
+% ==================================================
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage[table]{xcolor}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{float}
+\usepackage{cite}
+\usepackage{hyperref}
+
+% ==================================================
+% PALETA DE COLORES
+% ==================================================
+
+\definecolor{verdeoscuro}{HTML}{164638}
+\definecolor{verdemedio}{HTML}{527B68}
+\definecolor{verdeclaro}{HTML}{EDF3EF}
+\definecolor{verdeacento}{HTML}{9BBBA5}
+\definecolor{gristexto}{HTML}{303A36}
+\definecolor{grissuave}{HTML}{F5F7F6}
+
+% ==================================================
+% CONFIGURACIÓN GENERAL
+% ==================================================
+
+\geometry{
+    top=2.8cm,
+    bottom=2.6cm,
+    left=2.3cm,
+    right=2.3cm,
+    headheight=40pt,
+    headsep=18pt
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\tabcolsep}{5pt}
+\setlength{\emergencystretch}{2em}
+
+\setstretch{1.15}
+\renewcommand{\arraystretch}{1.35}
+
+\color{gristexto}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=verdeoscuro,
+    citecolor=verdemedio,
+    urlcolor=verdemedio,
+    pdftitle={PE-U2 - Requisitos y priorización},
+    pdfauthor={}
+}
+
+% ==================================================
+% TÍTULOS Y SUBTÍTULOS
+% ==================================================
+
+\titleformat{\section}
+    {\Large\bfseries\color{verdeoscuro}}
+    {\thesection.}
+    {0.6em}
+    {}
+    [\vspace{3pt}\color{verdeacento}\titlerule]
+
+\titleformat{\subsection}
+    {\large\bfseries\color{verdeoscuro}}
+    {\thesubsection.}
+    {0.5em}
+    {}
+
+\titleformat{\subsubsection}
+    {\normalsize\bfseries\color{verdemedio}}
+    {\thesubsubsection.}
+    {0.5em}
+    {}
+
+\titlespacing*{\section}{0pt}{20pt}{12pt}
+\titlespacing*{\subsection}{0pt}{14pt}{6pt}
+\titlespacing*{\subsubsection}{0pt}{10pt}{4pt}
+
+% ==================================================
+% ENCABEZADO Y PIE DE PÁGINA
+% ==================================================
+
+\pagestyle{fancy}
+\fancyhf{}
+
+\fancyhead[C]{%
+    \begingroup
+    \setlength{\fboxsep}{7pt}%
+    \colorbox{verdeoscuro}{%
+        \makebox[\dimexpr\headwidth-2\fboxsep\relax][l]{%
+            \color{white}\small\bfseries
+            ISR-401 \enspace | \enspace PE-U2
+            \hfill Requisitos
+        }%
+    }%
+    \endgroup
+}
+
+\fancyfoot[L]{%
+    \small\color{verdemedio}
+    Ingeniería de Requerimientos
+}
+
+\fancyfoot[R]{%
+    \small\bfseries\color{verdeoscuro}
+    \thepage
+}
+
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% ==================================================
+% CONFIGURACIÓN DE TABLAS
+% ==================================================
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\newcommand{\thd}[1]{%
+    \textcolor{white}{\textbf{#1}}
+}
+
+\newcommand{\encabezadotabla}{%
+    \rowcolor{verdeoscuro}
+}
+
+% ==================================================
+% INICIO DEL DOCUMENTO
+% ==================================================
+
+
+\def\IRFinalrequisitoscandidatos{\renewcommand{\refname}{Referencias}
+\begin{thebibliography}{9}
+\bibitem{ieee29148} ISO/IEC/IEEE, \textit{ISO/IEC/IEEE 29148:2018 --- Systems and software engineering --- Life cycle processes --- Requirements engineering}. Geneva, Switzerland: ISO, 2018.
+\end{thebibliography}
+\end{document}}
+\begin{document}
+\fi
+\section{Requisitos candidatos, clasificación y trazabilidad}
+\subsection{Fuentes de la consolidación}
+El catálogo integra la entrevista PI-01, los candidatos del cuestionario complementario y las seis características evaluadas con Kano. La entrevista aporta la perspectiva de la propietaria. El cuestionario y Kano añaden necesidades y valoraciones de los participantes, sin sustituir las entrevistas de otros roles.
+
+Se revisaron 23 registros con consentimiento en el cuestionario. Ocho participantes declararon que arriendan, arrendaron o buscan alojamiento y quince indicaron no tener experiencia ni estar buscando. Las frecuencias se presentan como total de menciones sobre 23 y, entre paréntesis, como menciones del subgrupo con experiencia sobre 8. No se interpretan todas las respuestas como experiencias de arrendamiento vividas. Las preguntas de selección múltiple permiten varias respuestas por participante.
+
+Kano contiene 16 registros y seis pares de preguntas funcionales y disfuncionales. Se recalcularon las frecuencias y los coeficientes a partir del CSV aportado. Las categorías coinciden con las tablas procesadas por el equipo. No se enlazan los identificadores de personas entre ambos cuestionarios: CU-R04 y KA-R04 pertenecen a instrumentos distintos y no se asume que sean la misma persona.
+
+\begin{itemize}[leftmargin=1.2em]
+\item \textbf{PI-01:} entrevista, pregunta e intervalo temporal de la transcripción.
+\item \textbf{CU:} cuestionario complementario, preguntas C01--C16, archivo:\newline \path{datos/respuestas_cuestionario.csv}.
+\item \textbf{KA:} evaluación Kano, pares F1--F6, archivo \path{datos/respuestas_kano.csv}.
+\item \textbf{RC-C01--RC-C12:} candidatos derivados del cuestionario por el equipo, antes de su consolidación.
+\end{itemize}
+
+Los registros describen necesidades candidatas y decisiones propuestas de especificación. Las métricas, permisos, canales de notificación y reglas de cálculo que no estén expresamente definidos en las fuentes requieren validación. La redacción busca identificar una obligación verificable y conservar su origen, siguiendo el criterio de calidad de los requisitos de ISO/IEC/IEEE 29148 \cite{ieee29148}.
+
+\subsection{Depuración y clasificación}
+Se conservaron los identificadores del catálogo previo para facilitar la revisión. El resultado contiene 47 registros: 37 funcionales, 3 de calidad, 3 restricciones y 4 reglas del dominio. Los nueve funcionales nuevos, RF-31--RF-39, completan necesidades que el catálogo de la propietaria no cubría desde la perspectiva del interesado o del arrendatario.
+
+Las respuestas abiertas C15 y C16 también se revisaron. Las menciones sobre internet, ventilación, mobiliario y condiciones de la vivienda describen atributos del alojamiento que pueden documentarse en la ficha de RF-05. No se convierten en obligaciones de instalar servicios o mobiliario ni en métricas de la plataforma. CU-R04 propone un mapa y CU-R22 menciona fotografías y consulta de disponibilidad, relacionadas con RF-31 y RF-05.
+
+No se añaden doce requisitos por el solo hecho de existir doce candidatos del cuestionario. Por ejemplo, las condiciones y normas de la habitación se integran en RF-05, los recordatorios en RF-17 y la coordinación de reparaciones en RF-24. La Tabla~\ref{tab:consolidacion-cu} permite seguir esas decisiones.
+
+Se mantiene RF-30 para la validación del arrendatario antes de registrar un pago, antes denominada RNF-04. La plataforma móvil se clasifica como RES-04, antes RNF-02. No se contabilizan la observación de mayor rotación al inicio del semestre, la instalación de medidores individuales ni un chat que sustituya a WhatsApp como si fueran requisitos aprobados.
+
+\subsection{Catálogo trazable}
+El asterisco ($^{*}$) identifica umbrales propuestos por el equipo. En la fuente CU, la notación 5/23 (2/8) significa cinco menciones en el total y dos en el subgrupo con experiencia. Una frecuencia mide menciones de una necesidad, no el número de personas que aprobaron la redacción final del requisito. En RNF-05 y RES-01, PI-01 P02 evidencia que se manejan datos personales, mientras que las medidas de protección proceden del análisis del equipo.
+
+\begingroup\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{1.6cm} >{\raggedright\arraybackslash}p{8.0cm} >{\raggedright\arraybackslash}p{5.0cm}}
+\caption{Requisitos consolidados y evidencia de origen}\label{tab:requisitos}\\
+\encabezadotabla \thd{ID} & \thd{Requisito} & \thd{Fuente}\\
+\endfirsthead
+\encabezadotabla \thd{ID} & \thd{Requisito} & \thd{Fuente}\\
+\endhead
+\multicolumn{3}{l}{\cellcolor{verdeacento}\textbf{Funcional}}\\*
+\textbf{RF-01} & El sistema debe permitir al propietario registrar una propiedad y sus habitaciones, identificando cada habitación e indicando su valor de arriendo y los servicios incluidos. & PI-01: P01, P05\newline {\footnotesize 01:24--01:31; 06:32}\\
+\rowcolor{verdeclaro}
+\textbf{RF-02} & El sistema debe permitir al propietario registrar el nombre, la cédula, el teléfono, la habitación asignada y la fecha de ingreso de cada arrendatario. & PI-01: P02\newline {\footnotesize 02:26--02:43}\\
+\textbf{RF-03} & El sistema debe mostrar al propietario un listado de sus habitaciones con el estado de cada una: disponible, reservada u ocupada. & PI-01: P04, P14, P15\newline {\footnotesize 05:47--06:13; 16:46; 17:07}\newline CU C05: disponibilidad 9/23 (5/8). CU C07: información desactualizada 5/23 (2/8). KA F1: M.\\
+\rowcolor{verdeclaro}
+\textbf{RF-04} & Al registrar el ingreso o la salida de un arrendatario, el sistema debe permitir al propietario actualizar el estado de la habitación correspondiente. & PI-01: P03\newline {\footnotesize 04:12--04:23}\\
+\textbf{RF-05} & El sistema debe permitir al propietario publicar la ficha de una habitación disponible con fotografías, vídeos, valor del arriendo, servicios incluidos y reglas de convivencia. & PI-01: P01, P05\newline {\footnotesize 02:03--02:15; 06:32--06:39}\newline CU C05: precio 20/23 (7/8), servicios 17/23 (7/8), normas 9/23 (5/8). CU C07: condiciones poco claras 10/23 (5/8).\\
+\rowcolor{verdeclaro}
+\textbf{RF-06} & El sistema debe generar un enlace de la ficha publicada que pueda compartirse en WhatsApp y Facebook. & PI-01: P04\newline {\footnotesize 05:12--05:33}\\
+\textbf{RF-07} & Cuando una habitación pase a estar ocupada, el sistema debe dejar de mostrar su ficha entre las habitaciones disponibles, conservando el registro de la habitación. & PI-01: P04\newline {\footnotesize 06:01--06:13}\newline CU C07: información desactualizada 5/23 (2/8). KA F1: M.\\
+\rowcolor{verdeclaro}
+\textbf{RF-08} & El sistema debe permitir al propietario gestionar las visitas de los interesados, registrando la habitación, la fecha, la hora y el estado de cada visita: programada, confirmada, reprogramada o cancelada. & PI-01: P05\newline {\footnotesize 06:59--07:11}\\
+\textbf{RF-09} & El sistema debe permitir al propietario registrar la reserva de una habitación e indicar si el interesado realizó una visita previa. & PI-01: P05\newline {\footnotesize 07:11--07:16}\\
+\rowcolor{verdeclaro}
+\textbf{RF-10} & El sistema debe permitir al propietario registrar un acuerdo de arrendamiento, indicando las partes, la habitación, la modalidad verbal o escrita, las fechas acordadas, el valor del arriendo y sus condiciones. & PI-01: P05, P06\newline {\footnotesize 06:39--06:51; 07:29--07:42}\\
+\textbf{RF-11} & El sistema debe permitir al propietario adjuntar al expediente del arrendatario la copia digital del contrato y de su documento de identidad, con acceso restringido. & PI-01: P02, P05, P06\newline {\footnotesize 02:43; 06:39; 07:29}\\
+\rowcolor{verdeclaro}
+\textbf{RF-12} & El sistema debe notificar al propietario los contratos próximos a vencer según el número de días de anticipación que este configure. & PI-01: P06\newline {\footnotesize 07:42--08:18}\newline KA F5: O (5/16).\\
+\textbf{RF-13} & El sistema debe permitir renovar un contrato conservando el historial de los contratos anteriores. & PI-01: P06\newline {\footnotesize 07:48--08:06}\\
+\rowcolor{verdeclaro}
+\textbf{RF-14} & El sistema debe permitir al propietario registrar un pago, indicando el arrendatario, el periodo al que corresponde, la fecha, el valor recibido y el medio de pago: efectivo o transferencia. & PI-01: P07\newline {\footnotesize 08:39--08:50}\newline CU C10: falta de confirmación 4/23 (2/8). KA F2: O.\\
+\textbf{RF-15} & El sistema debe permitir adjuntar el comprobante de transferencia al pago registrado. & PI-01: P07\newline {\footnotesize 08:50--08:57; 09:18--09:24}\newline CU C10: pérdida de comprobantes 5/23 (2/8).\\
+\rowcolor{verdeclaro}
+\textbf{RF-16} & Para el mes seleccionado, el sistema debe mostrar al propietario los arrendatarios con pagos registrados, los valores pendientes y la fecha de vencimiento de cada obligación. & PI-01: P14, P15\newline {\footnotesize 16:40--16:46; 17:07}\newline CU C10: confusión de valores pendientes 4/23 (1/8). KA F2: O (10/16).\\
+\textbf{RF-17} & El sistema debe enviar al arrendatario recordatorios de pago en las fechas que configure el propietario en relación con el vencimiento de la obligación. & PI-01: P08, P14\newline {\footnotesize 09:39--09:44; 16:20}\newline CU C10: olvido de fechas 6/23 (2/8). KA F3: empate O/I (4/16 cada una).\\
+\rowcolor{verdeclaro}
+\textbf{RF-18} & El sistema debe permitir al propietario registrar un acuerdo de pago asociado a una obligación pendiente, indicando la nueva fecha comprometida y las observaciones del acuerdo. & PI-01: P08\newline {\footnotesize 09:44--09:57}\\
+\textbf{RF-19} & El sistema debe permitir al propietario consultar el historial de un arrendatario, con sus contratos, pagos, retrasos, reportes de daños e incidentes registrados. & PI-01: P14, P15\newline {\footnotesize 16:20; 17:18--17:23}\newline KA F2: O. El instrumento no separa el rol que consulta el historial.\\
+\rowcolor{verdeclaro}
+\textbf{RF-20} & El sistema debe calcular el cargo de servicios básicos de cada arrendatario según la modalidad registrada para la propiedad: reparto en partes iguales, valor fijo o servicios incluidos hasta un límite con reparto del excedente. & PI-01: P09\newline {\footnotesize 10:38--11:03}\newline CU C10: confusión en servicios básicos 5/23 (2/8).\\
+\textbf{RF-21} & El sistema debe permitir al arrendatario registrar un reporte de daño con su descripción, ubicación y una fotografía adjunta. & PI-01: P11\newline {\footnotesize 12:41--12:59}\newline CU C13: repetición de reportes 5/23 (3/8). KA F4: O.\\
+\rowcolor{verdeclaro}
+\textbf{RF-22} & El sistema debe permitir al propietario asignar un nivel de urgencia a cada reporte de daño. & PI-01: P12\newline {\footnotesize 13:48--14:02}\\
+\textbf{RF-23} & El sistema debe permitir al propietario cambiar el estado de un reporte de daño entre pendiente, en proceso y resuelto, registrando la fecha de cada cambio. & PI-01: P03, P11\newline {\footnotesize 04:27--04:32; 13:22--13:36}\newline CU C13: desconocimiento del avance 5/23 (2/8), demora 10/23 (4/8). KA F4: O.\\
+\rowcolor{verdeclaro}
+\textbf{RF-24} & El sistema debe permitir al propietario registrar la programación de una reparación, indicando el reporte, el responsable, la fecha y la hora acordadas con el arrendatario. & PI-01: P12\newline {\footnotesize 13:55--14:19; 14:28}\newline CU C13: coordinación de horarios 7/23 (3/8).\\
+\textbf{RF-25} & El sistema debe permitir al propietario registrar el costo de cada reparación y consultar las reparaciones anteriores de una habitación o propiedad. & PI-01: P12\newline {\footnotesize 14:33--14:52}\\
+\rowcolor{verdeclaro}
+\textbf{RF-26} & El sistema debe permitir al propietario registrar avisos dirigidos a todos los arrendatarios de una propiedad o a un arrendatario específico. & PI-01: P10, P14\newline {\footnotesize 12:09--12:27; 16:26}\newline KA F6: I (6/16), seguida por O (5/16).\\
+\textbf{RF-27} & El sistema debe permitir al propietario registrar incidentes de convivencia relacionados con ruido, limpieza o uso de espacios comunes. & PI-01: Cierre\newline {\footnotesize 18:05--18:23}\\
+\rowcolor{verdeclaro}
+\textbf{RF-30} & Antes de confirmar un pago, el sistema debe mostrar el nombre completo y la habitación del arrendatario seleccionado y vincular el pago con su identificador único. & PI-01: P07\newline {\footnotesize 09:11--09:31}\\
+\textbf{RF-31} & El sistema debe mostrar al interesado la ubicación de cada habitación publicada, mediante una dirección o una referencia registrada por el propietario. & CU C05: ubicación 18/23 (7/8). CU C15: CU-R04 propone un mapa.\\
+\rowcolor{verdeclaro}
+\textbf{RF-32} & El sistema debe permitir al propietario publicar información descriptiva sobre las condiciones de seguridad del sector, identificando quién la registró y la fecha de actualización. & CU C05: seguridad del sector 15/23 (5/8).\\
+\textbf{RF-33} & El sistema debe mostrar en la ficha publicada un medio de contacto autorizado por el propietario para atender consultas de los interesados. & CU C07: dificultad para contactar al propietario 5/23 (2/8).\\
+\rowcolor{verdeclaro}
+\textbf{RF-34} & Cuando el propietario registre un pago como recibido, el sistema debe permitir al arrendatario consultar su confirmación y el comprobante asociado, cuando exista. & CU C10: falta de confirmación 4/23 (2/8), pérdida de comprobantes 5/23 (2/8). RC-C07.\\
+\textbf{RF-35} & El sistema debe permitir al arrendatario consultar el desglose del cargo de servicios básicos de un periodo, indicando el valor total, la modalidad de reparto y el valor que le corresponde. & CU C10: confusión en servicios básicos 5/23 (2/8). RC-C09.\\
+\rowcolor{verdeclaro}
+\textbf{RF-36} & Al guardar un reporte de daño, el sistema debe mostrar al arrendatario una confirmación con el identificador del reporte y su fecha de registro. & CU C13: falta de respuesta 7/23 (3/8), repetir reportes 5/23 (3/8). RC-C10.\\
+\textbf{RF-37} & El sistema debe permitir al arrendatario consultar el estado de los reportes de daño que haya registrado y la fecha de su última actualización. & CU C13: desconocimiento del avance 5/23 (2/8), demora 10/23 (4/8). RC-C11. KA F4: O (7/16).\\
+\rowcolor{verdeclaro}
+\textbf{RF-38} & El sistema debe permitir al arrendatario consultar sus pagos realizados, los valores pendientes y el historial de sus pagos por periodo. & CU C10: valores pendientes 4/23 (1/8). CU C14: historial de pagos. KA F2: O (10/16).\\
+\textbf{RF-39} & El sistema debe notificar al arrendatario el próximo vencimiento de su contrato según la anticipación configurada para dicho contrato. & KA F5: pregunta funcional y disfuncional, O (5/16). PI-01 P06: 07:42--08:18.\\
+\multicolumn{3}{l}{\cellcolor{verdeacento}\textbf{Calidad}}\\*
+\textbf{RNF-01} & En una prueba con cinco propietarios sin capacitación previa en la aplicación, al menos cuatro deben registrar correctamente un pago en un máximo de 60 segundos y sin ayuda del evaluador, partiendo de una sesión iniciada.$^{*}$ & PI-01: P01, P07\newline {\footnotesize 01:36--01:42; 08:57--09:04}\\
+\rowcolor{verdeclaro}
+\textbf{RNF-03} & En 30 consultas de pagos y 30 consultas de disponibilidad, al menos el 95\,\% de las consultas de cada grupo debe mostrar el resultado en un máximo de tres segundos, bajo las condiciones de prueba de la Tabla~\ref{tab:calidad}.$^{*}$ & PI-01: P13, P15\newline {\footnotesize 15:19--15:25; 17:38}\\
+\textbf{RNF-05} & El sistema debe impedir que un usuario no autenticado consulte los registros administrativos y que un arrendatario consulte datos privados de otro. En los casos de acceso no autorizado definidos para la prueba, la cantidad de accesos concedidos debe ser cero.$^{*}$ & PI-01: P02\newline {\footnotesize 02:26--02:34}\\
+\multicolumn{3}{l}{\cellcolor{verdeacento}\textbf{Restricción}}\\*
+\textbf{RES-01} & El tratamiento de los datos personales de los arrendatarios debe ajustarse a la Ley Orgánica de Protección de Datos Personales del Ecuador (Registro Oficial, Quinto Suplemento n.º 459, 26 de mayo de 2021). La revisión legal deberá precisar las obligaciones aplicables antes de aprobar el tratamiento de estos datos. & PI-01: P02\newline {\footnotesize 02:26--02:34}\\
+\rowcolor{verdeclaro}
+\textbf{RES-02} & El cálculo de los servicios básicos debe realizarse con los valores y criterios registrados por el propietario, sin requerir medidores individuales por arrendatario. & PI-01: P09\newline {\footnotesize 11:28--11:35}\\
+\textbf{RES-04} & La versión propuesta debe permitir el acceso a las funciones de pagos y disponibilidad desde un navegador móvil, sin exigir la instalación de una aplicación. Esta decisión de plataforma requiere validación con los usuarios. & PI-01: P07, P15\newline {\footnotesize 08:44--08:50; 17:31--17:38}\\
+\multicolumn{3}{l}{\cellcolor{verdeacento}\textbf{Dominio}}\\*
+\textbf{RD-01} & Cada propiedad pertenece a un propietario y agrupa las habitaciones que este administra. Un propietario puede administrar más de una propiedad. & PI-01: P01\newline {\footnotesize 01:24--01:31}\\
+\rowcolor{verdeclaro}
+\textbf{RD-02} & En el negocio de PI-01 existen acuerdos de arrendamiento verbales y escritos. El registro de un acuerdo verbal no equivale a la existencia de un contrato escrito. & PI-01: P05\newline {\footnotesize 06:39--06:51}\\
+\textbf{RD-03} & En una de las propiedades, el arriendo incluye agua y electricidad hasta un monto acordado. Cuando el gasto supera ese monto, el excedente se reparte entre los arrendatarios. & PI-01: P09\newline {\footnotesize 10:43--10:56}\\
+\rowcolor{verdeclaro}
+\textbf{RD-04} & En la práctica descrita por PI-01, ante un retraso se recuerda el pago y se puede acordar una nueva fecha. La solicitud de desocupación se ha reservado para casos extremos de reincidencia y corresponde a una decisión de la propietaria. & PI-01: P08\newline {\footnotesize 09:39--10:10}\\
+\bottomrule
+\end{longtable}
+\endgroup
+\subsection{Correspondencia con los candidatos del cuestionario}
+\begingroup\small
+\begin{longtable}{p{1.7cm}p{3.2cm}>{\raggedright\arraybackslash}p{9.7cm}}
+\caption{Consolidación de los doce candidatos del cuestionario}\label{tab:consolidacion-cu}\\
+\encabezadotabla \thd{Candidato} & \thd{ID consolidado} & \thd{Decisión}\\
+\endfirsthead
+\encabezadotabla \thd{Candidato} & \thd{ID consolidado} & \thd{Decisión}\\
+\endhead
+RC-C01 & RF-05 & Precio, servicios y condiciones se incorporan a la ficha publicada.\\
+RC-C02 & RF-31 & Se añade la ubicación. El mapa de CU-R04 queda como alternativa por validar.\\
+RC-C03 & RF-03, RF-07 & Se refuerzan los estados y la retirada de habitaciones ocupadas de la oferta disponible.\\
+RC-C04 & RF-32 & Se añade información atribuida sobre seguridad. No se garantiza la seguridad del sector.\\
+RC-C05 & RF-05 & Las normas de convivencia forman parte de la ficha, sin un requisito duplicado.\\
+RC-C06 & RF-33 & Se añade un medio de contacto autorizado.\\
+RC-C07 & RF-14, RF-15, RF-34 & Se conservan registro y comprobante, y se añade la confirmación consultable por el arrendatario.\\
+RC-C08 & RF-17 & Se mantiene una sola función de recordatorios.\\
+RC-C09 & RF-16, RF-20, RF-35 & Se distinguen valores pendientes, cálculo y consulta del desglose.\\
+RC-C10 & RF-21, RF-36 & Se añade confirmación al reporte ya registrado.\\
+RC-C11 & RF-23, RF-37 & Se distinguen actualización del estado y consulta por el arrendatario.\\
+RC-C12 & RF-24 & Se conserva la programación de reparaciones existente.\\
+\bottomrule
+\end{longtable}
+\endgroup
+\subsection{Verificación de los requisitos de calidad}
+Los criterios siguientes son propuestas del equipo. Su inclusión hace posible discutir cómo evaluar cada requisito, pero no demuestra que se hayan ejecutado pruebas ni que PI-01 haya aprobado los umbrales.
+
+\begin{table}[H]
+\centering\small
+\caption{Condiciones propuestas para verificar la calidad}\label{tab:calidad}
+\begin{tabularx}{\linewidth}{p{1.5cm} Y Y}
+\encabezadotabla\thd{ID} & \thd{Métrica y umbral} & \thd{Condiciones de verificación}\\
+RNF-01 & Al menos 4 de 5 participantes completan el registro correcto de un pago en un máximo de 60 segundos. & Cuenta iniciada y datos de prueba preparados. Se mide desde que se abre la función hasta la confirmación, sin ayuda del evaluador.\\
+\rowcolor{verdeclaro}
+RNF-03 & Al menos 29 de 30 consultas de cada función muestran el resultado en un máximo de 3 segundos. & Base de prueba con 100 habitaciones y 1\,000 pagos. Un usuario activo, teléfono Android con Chrome y conexión de al menos 10 Mb/s. Se registran dispositivo, versión y condiciones de red.\\
+RNF-05 & Cero accesos concedidos en los casos de consulta no autorizada. & Probar una sesión no autenticada y dos cuentas de arrendatarios diferentes. Comprobar tanto la interfaz como las solicitudes directas a los recursos privados.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+
+\csname IRFinalrequisitoscandidatos\endcsname
