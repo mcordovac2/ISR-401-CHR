@@ -89,7 +89,7 @@ procesos, dificultades y expectativas relacionadas con
 la gestión de arriendos y residencias estudiantiles.
 
 Las limitaciones en la cobertura de las partes interesadas
-serán documentadas en el informe final, sin atribuir
+se documentan en el informe integrado, sin atribuir
 resultados a entrevistas que no fueron realizadas.
 
 ## 5. Desarrollo de la actividad
@@ -115,7 +115,7 @@ resultados a entrevistas que no fueron realizadas.
 ### 6.1. Córdova Carreño Mayra Lucila
 
 **Responsable de la planificación, preparación de instrumentos,
-gestión de evidencias e integración del informe final.**
+gestión de evidencias, conclusiones y revisión final del informe.**
 
 #### Actividades desarrolladas
 
@@ -145,17 +145,19 @@ gestión de evidencias e integración del informe final.**
 - Compilación de los documentos desarrollados.
 - Registro de las contribuciones individuales mediante commits.
 
-- Actualización del MANIFIESTO.md con las evidencias PI-01 y sus códigos SHA-256.
+- Actualización del MANIFIESTO.md con las evidencias PI-01, cuestionario y Kano.
 - Actualización del análisis de partes interesadas y documentación de las limitaciones de la elicitación.
 - Incorporación de referencias bibliográficas al informe.
 - Preparación y entrega del PDF de una página en el SGA.
 
 #### Actividades pendientes
 
-- Complementar el manifiesto con las evidencias del cuestionario y Kano, cuando corresponda.
+- Actualizar el manifiesto general con los archivos de análisis y matrices de Anderson.
+- Verificar la entrega de FORM-TL-02.
 - Elaborar las conclusiones generales de la práctica experimental.
 - Verificar y consolidar las referencias bibliográficas utilizadas por el equipo.
-- Integrar los aportes individuales en el informe principal.
+- Revisar el informe integrado por Anderson, incorporar las conclusiones y la declaración de uso de IA conforme al uso real.
+- Revisar la extensión al finalizar las demás correcciones y actualizar el PDF definitivo.
 - Revisar el cumplimiento de los criterios de evaluación.
 - Verificar la compilación y reproducibilidad del informe final.
 - Conservar la versión existente al cierre del SGA y distinguir las actualizaciones posteriores.
@@ -180,7 +182,7 @@ análisis de Kano y modelado conceptual del dominio.**
 - Procesar los resultados de la evaluación de Kano.
 - Elaborar la tabla de clasificación de características.
 - Generar los archivos CSV con las respuestas crudas anonimizadas.
-- Elaborar el modelo conceptual del dominio con al menos ocho clases.
+- Elaborar el modelo conceptual del dominio con once clases.
 - Definir los atributos clave, asociaciones y multiplicidades.
 - Incorporar el archivo fuente editable del modelo conceptual.
 - Incorporar una representación gráfica del modelo conceptual.
@@ -190,7 +192,7 @@ análisis de Kano y modelado conceptual del dominio.**
 #### Actividades de coordinación pendientes
 
 - Verificar con Anderson la trazabilidad y correspondencia de los requisitos con el modelo conceptual.
-- Confirmar la integración de sus apartados en la versión consolidada del informe.
+- Revisar los ajustes documentados por Anderson y corregir el modelo únicamente si se confirma su necesidad.
 
 ### 6.3. Naranjo Flores Anderson Jeampiere
 
@@ -210,24 +212,24 @@ de requisitos, así como del análisis de conflictos.**
 - Actualización de la documentación correspondiente a la verificación.
 - Registro de las contribuciones individuales mediante commits.
 
-#### Actividades pendientes
+#### Aportes de análisis e integración incorporados
 
-- Extraer los requisitos candidatos de la entrevista PI-01.
-- Recopilar los requisitos candidatos obtenidos mediante el cuestionario complementario.
-- Consolidar los requisitos identificados por el equipo.
-- Procurar alcanzar el mínimo de 25 requisitos sustentados en evidencias reales.
-- Identificar y depurar requisitos duplicados, ambiguos o inconsistentes.
-- Clasificar los requisitos en funcionales, no funcionales, restricciones y requisitos de dominio.
-- Elaborar la tabla de trazabilidad hacia las fuentes de elicitación.
-- Registrar las preguntas y marcas temporales correspondientes a la entrevista.
-- Aplicar y justificar la priorización mediante MoSCoW.
-- Comparar los resultados de MoSCoW y Kano.
-- Identificar y clasificar conflictos sustentados en la información obtenida.
-- Analizar y proponer estrategias de resolución de conflictos.
-- Coordinar con Gilmar la recepción de los resultados del cuestionario y Kano.
-- Coordinar con Gilmar la correspondencia entre los requisitos y el modelo conceptual.
-- Incorporar los apartados correspondientes en el informe principal.
-- Registrar sus contribuciones mediante commits individuales.
+- Extracción y consolidación de requisitos de PI-01 y del cuestionario complementario.
+- Depuración y clasificación de 47 requisitos candidatos: 37 funcionales, 3 de calidad, 3 restricciones y 4 reglas del dominio.
+- Trazabilidad mediante preguntas, marcas temporales y referencias a los instrumentos de elicitación.
+- Priorización preliminar MoSCoW: 18 Must, 21 Should y 8 Could, con justificación individual.
+- Comparación de MoSCoW con las seis características evaluadas mediante Kano.
+- Identificación de dos conflictos reales y propuesta de estrategias de resolución.
+- Revisión documental de la correspondencia de requisitos con el modelo conceptual existente.
+- Elaboración de matrices CSV, cuatro documentos LaTeX y sus PDF correspondientes.
+- Incorporación de scripts de verificación, manifiesto SHA-256 y guías del aporte.
+- Integración de los apartados de análisis en main.tex y actualización de main.pdf.
+
+#### Actividades de coordinación pendientes
+
+- Revisar con Gilmar los ajustes propuestos al modelo conceptual y la correspondencia con los requisitos.
+- Revisar las decisiones de priorización y las estrategias de resolución aún no validadas.
+- Comprobar la coherencia del catálogo y sus matrices si se introducen cambios.
 
 ### 6.4. Responsabilidades compartidas
 
@@ -276,13 +278,15 @@ de requisitos, así como del análisis de conflictos.**
 | Comparación MoSCoW y Kano | | | X |
 | Datos crudos CSV | | X | |
 | Modelo conceptual | | X | |
-| Análisis y resolución de conflictos | | | X |
+| Análisis de conflictos y estrategias propuestas | | | X |
 | Documentación de limitaciones | X | | |
 | Conclusiones | X | | |
 | Actualización del README.md | X | | |
 | Referencias bibliográficas | X | X | X |
 | Desarrollo del informe LaTeX | X | X | X |
-| Integración del informe final | X | | |
+| Integración de los aportes en main.tex y main.pdf | | | X |
+| Cierre documental y PDF definitivo | X | | |
+| Revisión de correspondencia con el modelo | | X | X |
 | Revisión y compilación final | X | X | X |
 | Preparación del documento para SGA | X | | |
 
@@ -343,8 +347,7 @@ El modelo Kano fue utilizado para analizar las expectativas
 de los usuarios respecto de las características propuestas
 para el sistema.
 
-Los resultados obtenidos serán comparados con la
-priorización realizada mediante MoSCoW.
+Los resultados obtenidos fueron contrastados con la priorización MoSCoW por Anderson.
 
 - **Responsable:** Herrera Morán Gilmar Javier.
 - **Cantidad mínima:** cinco características evaluadas.
@@ -363,34 +366,69 @@ priorización realizada mediante MoSCoW.
 
 ### 8.4. Modelo conceptual del dominio
 
-Gilmar incorporó el modelo conceptual, su representación gráfica y el script de generación. La correspondencia con el catálogo consolidado de requisitos se revisará durante la integración.
+Gilmar incorporó el modelo conceptual, su representación gráfica y el script de generación. El modelo contiene once clases. Anderson documentó su correspondencia con el catálogo; los ajustes propuestos quedan pendientes de revisión conjunta.
 
 - [Modelo editable](modelos/modelo_conceptual.drawio).
 - [Representación gráfica](modelos/modelo_conceptual.png).
 - [Script de generación](modelos/generar_modelo.py).
 
+### 8.5. Catálogo consolidado y priorización
+
+| Clasificación | Cantidad |
+|---|---:|
+| Funcionales | 37 |
+| Calidad | 3 |
+| Restricciones | 3 |
+| Reglas del dominio | 4 |
+| **Total** | **47** |
+
+| Prioridad MoSCoW | Cantidad |
+|---|---:|
+| Must | 18 |
+| Should | 21 |
+| Could | 8 |
+| Won't | 0 |
+
+Los requisitos y prioridades son candidatos preliminares, no acuerdos aprobados por todos los interesados. Los registros de ambos cuestionarios no se suman como participantes únicos.
+
+- [Catálogo CSV](datos/requisitos_candidatos.csv).
+- [Catálogo LaTeX](resultados/requisitos_candidatos.tex) y [PDF](resultados/requisitos_candidatos.pdf).
+- [Priorización CSV](datos/priorizacion_moscow.csv).
+- [Priorización LaTeX](resultados/priorizacion_moscow.tex) y [PDF](resultados/priorizacion_moscow.pdf).
+- [Comparación Kano y MoSCoW](datos/comparacion_kano_moscow.csv).
+- [Trazabilidad del cuestionario](datos/trazabilidad_cuestionario.csv).
+
+### 8.6. Conflictos y correspondencia con el modelo
+
+Se documentaron dos episodios sustentados en PI-01: desacuerdo sobre el reparto de servicios básicos y reclamo por un pago atribuido a otra persona. En el primero no consta un acuerdo definitivo; en el segundo la propietaria relató una aclaración mediante comprobantes. Las estrategias propuestas no equivalen a negociaciones ejecutadas por el equipo.
+
+- [Conflictos CSV](datos/conflictos_requisitos.csv).
+- [Análisis LaTeX](resultados/conflictos_requisitos.tex) y [PDF](resultados/conflictos_requisitos.pdf).
+- [Correspondencia CSV](datos/correspondencia_modelo.csv).
+- [Correspondencia LaTeX](resultados/correspondencia_modelo.tex) y [PDF](resultados/correspondencia_modelo.pdf).
+
 ## 9. Productos entregables y criterios de evaluación
 
 | Producto | Requisito establecido en la rúbrica | Alcance actual |
 |---|---|---|
-| Informe de la práctica | 12 a 20 páginas de contenido | En desarrollo |
+| Informe de la práctica | 12 a 20 páginas de contenido | 34 páginas totales en la vista de Overleaf; revisión de extensión pendiente |
 | Entrevistas | 3 entrevistas a personas con roles distintos | 1 entrevista realizada |
 | Segunda técnica | 15 respuestas reales o Design Thinking con 4 participantes | 23 respuestas registradas; análisis subido |
-| Requisitos | 25 requisitos clasificados y trazables | Por consolidar |
-| MoSCoW | Priorización justificada | Pendiente |
+| Requisitos | 25 requisitos clasificados y trazables | 47 candidatos clasificados y trazables |
+| MoSCoW | Priorización justificada | 47 prioridades preliminares justificadas |
 | Kano | Evaluación de al menos 5 características | 6 características; resultados subidos |
-| Modelo conceptual | Archivos subidos |
-| Negociación | 2 conflictos reales con estrategias de resolución | Por analizar |
+| Modelo conceptual | Mínimo 8 clases | 11 clases; revisión conjunta pendiente |
+| Negociación | 2 conflictos reales con estrategias de resolución | Dos casos analizados; estrategias propuestas y validación pendiente |
 | Referencias | 5 referencias IEEE, al menos 2 de los últimos 5 años | Incorporadas al informe; verificación final pendiente |
-| Manifiesto | Registro de evidencias con SHA-256 | PI-01 registrado; evidencias complementarias por revisar |
+| Manifiesto | Registro de evidencias con SHA-256 | PI-01, cuestionario y Kano registrados; actualización con aporte de Anderson pendiente |
 | Datos crudos | Mínimo 1 archivo CSV | CSV del cuestionario y Kano subidos |
-| Documento final | PDF reproducible desde LaTeX | En desarrollo |
+| Documento final | PDF reproducible desde LaTeX | PDF integrado subido; verificación y cierre pendientes |
 
 La ejecución de una única entrevista representa una
 limitación respecto del criterio de cobertura de roles
 establecido en la rúbrica.
 
-Los resultados del informe se fundamentarán únicamente
+Los resultados del informe se fundamentan únicamente
 en las evidencias efectivamente recopiladas.
 
 ## 10. Estructura actualizada del directorio
@@ -400,6 +438,10 @@ PE-U2/
 ├── README.md
 ├── main.tex
 ├── main.pdf
+├── GUIA_INTEGRACION_APARTADOS.md
+├── LEEME_APARTADOS.md
+├── MANIFIESTO_APORTE.sha256
+├── generar_modelo.py
 ├── evidencias/
 │   ├── MANIFIESTO.md
 │   ├── guion_PI-01.tex
@@ -421,7 +463,16 @@ PE-U2/
 │   ├── respuestas_kano.csv
 │   ├── respuestas_cuestionario.csv
 │   ├── procesar.py
-│   └── requisitos_candidatos_cuestionario.csv
+│   ├── requisitos_candidatos_cuestionario.csv
+│   ├── requisitos_candidatos.csv
+│   ├── priorizacion_moscow.csv
+│   ├── comparacion_kano_moscow.csv
+│   ├── conflictos_requisitos.csv
+│   ├── correspondencia_modelo.csv
+│   ├── trazabilidad_cuestionario.csv
+│   ├── verificacion_fuentes.json
+│   ├── verificar_aporte.py
+│   └── verificar_fuentes.py
 ├── modelos/
 │   ├── modelo_conceptual.png
 │   ├── generar_modelo.py
@@ -435,10 +486,18 @@ PE-U2/
     ├── c14.png
     ├── requisitos_cuestionario.tex
     ├── kano_interpretacion.tex
-    └── cuestionario.tex
+    ├── cuestionario.tex
+    ├── requisitos_candidatos.tex
+    ├── requisitos_candidatos.pdf
+    ├── priorizacion_moscow.tex
+    ├── priorizacion_moscow.pdf
+    ├── conflictos_requisitos.tex
+    ├── conflictos_requisitos.pdf
+    ├── correspondencia_modelo.tex
+    └── correspondencia_modelo.pdf
 ```
 
-Se muestran los archivos del alcance vigente y los aportes de Gilmar confirmados por el equipo. Los instrumentos iniciales no aplicados pueden permanecer en el historial o en el directorio, sin constituir evidencia de entrevistas ejecutadas. Los archivos pendientes de Anderson se documentarán cuando se incorporen.
+Se muestran los archivos del alcance vigente y los aportes de Gilmar y Anderson confirmados por el equipo. Los instrumentos iniciales no aplicados pueden permanecer en el historial o en el directorio, sin constituir evidencia de entrevistas ejecutadas.
 
 ## 11. Descripción de los archivos y directorios
 
@@ -451,7 +510,10 @@ Se muestran los archivos del alcance vigente y los aportes de Gilmar confirmados
 | `evidencias/MANIFIESTO.md` | Registro de las evidencias originales y sus códigos SHA-256. |
 | `modelos/` | Archivo fuente editable y representación gráfica del modelo conceptual. |
 | `datos/` | Respuestas anonimizadas, requisitos derivados y script de procesamiento. |
-| `resultados/` | Fragmentos LaTeX, tablas, gráficos e interpretación de los resultados. |
+| `resultados/` | Fragmentos LaTeX, gráficos y documentos de análisis independientes. |
+| `GUIA_INTEGRACION_APARTADOS.md` | Guía de integración y dependencias del aporte de Anderson. |
+| `LEEME_APARTADOS.md` | Documentación de las matrices, resultados y límites del análisis. |
+| `MANIFIESTO_APORTE.sha256` | Huellas SHA-256 del aporte de Anderson. |
 
 ## 12. Gestión de evidencias y protección de datos personales
 
@@ -534,7 +596,7 @@ Acceder al directorio de la actividad:
 cd ISR-401-CHR/PE-U2
 ```
 
-Una vez integrados los apartados y disponibles los recursos necesarios, ejecutar:
+Con los apartados integrados y las carpetas de recursos disponibles, ejecutar:
 
 ```bash
 pdflatex main.tex
@@ -543,6 +605,21 @@ pdflatex main.tex
 
 El resultado de la compilación será el archivo `main.pdf`,
 ubicado en el directorio `PE-U2/`.
+
+### 13.6. Verificación de datos y reproducibilidad
+
+Desde PE-U2, con Python 3 y los archivos de ambos aportes disponibles:
+
+```bash
+python datos/verificar_fuentes.py
+python datos/verificar_aporte.py
+```
+
+Los scripts comprueban la coherencia de los registros fuente, las matrices y las huellas del aporte. No acreditan por sí solos la autenticidad de los participantes ni la aprobación de requisitos.
+
+- [Guía de integración](GUIA_INTEGRACION_APARTADOS.md).
+- [Documentación del aporte](LEEME_APARTADOS.md).
+- [Manifiesto del aporte](MANIFIESTO_APORTE.sha256).
 
 ## 14. Referencias bibliográficas
 
@@ -599,22 +676,26 @@ La entrega en SGA fue realizada según lo informado por la responsable. Las actu
 | Transcripción anonimizada | Completada |
 | Verificación de la transcripción | Completada |
 | Generación de SHA-256 | Completada |
-| Actualización del manifiesto | Completada para PI-01; actualización complementaria pendiente |
+| Actualización del manifiesto | PI-01, cuestionario y Kano registrados; aporte de Anderson por incorporar al manifiesto general |
 | Cuestionario complementario | Archivos y resultados subidos |
 | Análisis actualizado de partes interesadas | Completada |
-| Consolidación de requisitos | Pendiente |
-| Priorización MoSCoW | Pendiente |
+| Consolidación de requisitos | 47 candidatos; incorporada |
+| Priorización MoSCoW | Propuesta incorporada; validación pendiente |
 | Evaluación de Kano | Archivos y resultados subidos |
-| Modelo conceptual | Archivos subidos |
-| Análisis de conflictos | Pendiente |
+| Modelo conceptual | 11 clases; revisión conjunta pendiente |
+| Análisis de conflictos | Dos casos documentados; resolución parcial |
+| Correspondencia con el modelo | Documentada; revisión conjunta pendiente |
 | Referencias bibliográficas | Incorporadas; revisión final pendiente |
 | Conclusiones | Pendiente |
-| Integración del informe final | Pendiente |
+| Integración de aportes | main.tex y main.pdf subidos por Anderson |
+| Declaración de IA | Pendiente |
+| Revisión de extensión y compilación definitiva | Pendiente |
+| FORM-TL-02 | Entrega por comprobar |
 | Entrega en SGA | Realizada (según confirmación del equipo) |
 
 **Última actualización:** 6 de diciembre de 2026.
 
-**Motivo de actualización:** registro de los aportes de Gilmar, incorporación de la carpeta de resultados y actualización del seguimiento de la práctica. Los aportes pendientes de Anderson se registrarán al confirmarse su incorporación.
+**Motivo de actualización:** registro de los aportes de Anderson, consolidación de resultados de los tres integrantes y seguimiento de las tareas de cierre. La reducción de extensión se revisará al finalizar las demás correcciones.
 
 ---
 
