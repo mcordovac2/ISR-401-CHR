@@ -1,0 +1,13 @@
+﻿ID,Tipo,Requisito,Fuente y menciones (n=23),Menciones con experiencia (n=8)
+RC-C01,Funcional,"El sistema deberá mostrar de cada habitación el precio, los servicios incluidos y las condiciones de arrendamiento.","C05: precio 20, servicios 17; C07: condiciones poco claras 10, precios poco claros 6","7, 7, 5, 2"
+RC-C02,Funcional,"El sistema deberá mostrar la ubicación de cada habitación, de preferencia en un mapa.",C05: ubicación 18; C15: R04,7
+RC-C03,Funcional,El sistema deberá mantener actualizada la disponibilidad y la información de cada habitación.,C05: disponibilidad 9; C07: información desactualizada 5,"5, 2"
+RC-C04,Funcional,El sistema deberá mostrar información de la seguridad del sector.,C05: seguridad 15,5
+RC-C05,Funcional,El sistema deberá mostrar las normas de convivencia antes de arrendar.,C05: normas 9,5
+RC-C06,Funcional,El sistema deberá ofrecer un medio de contacto con el propietario.,C07: dificultad para contactar 5,2
+RC-C07,Funcional,El sistema deberá confirmar cada pago recibido y conservar su comprobante.,"C10: falta de confirmación 4, pérdida de comprobantes 5","2, 2"
+RC-C08,Funcional,El sistema deberá recordar las fechas de pago.,C10: olvido de fechas 6,2
+RC-C09,Funcional,El sistema deberá mostrar el desglose de servicios básicos y los valores pendientes.,"C10: confusión en servicios 5, valores pendientes 4","2, 1"
+RC-C10,Funcional,El sistema deberá registrar reportes de daños y confirmar su recepción al arrendatario.,"C13: falta de respuesta 7, repetir reportes 5","3, 3"
+RC-C11,Funcional,El sistema deberá permitir consultar el estado de atención de cada reporte.,"C13: demora 10, desconocimiento del avance 5","4, 2"
+RC-C12,Funcional,El sistema deberá permitir coordinar el horario de una reparación.,C13: dificultad para coordinar 7,3
