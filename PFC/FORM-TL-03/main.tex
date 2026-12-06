@@ -1,0 +1,112 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm,headheight=15pt]{geometry}
+\usepackage{microtype}
+\usepackage[table]{xcolor}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+
+\definecolor{petroleo}{HTML}{16444D}
+\definecolor{terracota}{HTML}{AD5238}
+\definecolor{tinta}{HTML}{26363C}
+\definecolor{suave}{HTML}{EDF4F4}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist[enumerate]{leftmargin=*, itemsep=3pt, topsep=4pt}
+\renewcommand{\arraystretch}{1.2}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{petroleo}{ISR-401 · FORM-TL-03}}
+\fancyhead[R]{\small\textcolor{petroleo}{Equipo CHR}}
+\fancyfoot[C]{\small\thepage}
+
+\begin{document}
+\color{tinta}
+
+{\small\bfseries\color{petroleo} UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO\par}
+{\small Facultad de Ciencias de la Computación · Carrera de Software\par}
+
+\vspace{1em}
+{\color{terracota}\hrule height 1.5pt}
+\vspace{0.7em}
+
+{\LARGE\bfseries\color{petroleo}
+Taller de casos de uso del PFC\\[-1pt]
+en herramienta CASE\par}
+
+\vspace{0.4em}
+{\large Sistema de Gestión de Arriendos y Residencias Estudiantiles\par}
+
+\vspace{0.8em}
+\noindent\begin{tabularx}{\textwidth}{@{}lX@{}}
+\textbf{Asignatura} & Ingeniería de Requerimientos (ISR-401) \\
+\textbf{Curso} & 4to Software «A» \\
+\textbf{Docente} & Dr. Gleiston Guerrero \\
+\textbf{Integrantes} & Córdova Carreño Mayra Lucila \\
+& Herrera Morán Gilmar Javier \\
+& Naranjo Flores Anderson Jeampiere \\
+\end{tabularx}
+
+\section{Especificaciones de casos de uso}
+
+\subsection{Registrar reporte de daño}
+
+\noindent\begin{tabularx}{\textwidth}{@{}lX@{}}
+\rowcolor{suave}
+\textbf{Actor principal} & Estudiante arrendatario \\
+\textbf{Requisitos de origen} & RF-21 y RF-36 del GA-PE-02 \\
+\rowcolor{suave}
+\textbf{Objetivo} & Dejar registrado un daño en el alojamiento y obtener
+una confirmación del reporte. \\
+\end{tabularx}
+
+\subsubsection*{Precondiciones propuestas}
+
+El estudiante tiene una sesión iniciada y está registrado como
+arrendatario en el sistema.
+
+\subsubsection*{Flujo principal}
+
+\begin{enumerate}
+    \item El estudiante inicia el registro de un reporte de daño.
+    \item El estudiante describe el daño e indica dónde ocurrió.
+    \item El estudiante adjunta una fotografía del daño.
+    \item El estudiante envía el reporte.
+    \item El sistema comprueba que el reporte tenga descripción,
+    ubicación y fotografía.
+    \item El sistema guarda el reporte y le asigna un identificador
+    y una fecha de registro.
+    \item El sistema muestra la confirmación con el identificador
+    y la fecha de registro.
+\end{enumerate}
+
+\subsubsection*{Flujo alternativo propuesto — Datos incompletos}
+
+En el paso 5, si falta la descripción, la ubicación o la fotografía,
+el sistema indica qué dato falta. El estudiante completa el dato
+y vuelve al paso 4.
+
+\subsubsection*{Excepción propuesta — Error al guardar}
+
+En el paso 6, si ocurre un error que impide guardar el reporte,
+el sistema informa al estudiante que el registro no pudo completarse.
+El flujo termina sin emitir una confirmación de registro.
+
+\subsubsection*{Postcondiciones}
+
+\textbf{Éxito.} El reporte queda registrado con su descripción,
+ubicación, fotografía, identificador y fecha de registro.
+
+\textbf{Fallo de guardado.} El intento no genera un reporte registrado.
+
+% Agregar aquí las especificaciones de Gilmar y Anderson.
+% Insertar el diagrama CASE y las historias de usuario durante la integración.
+
+\end{document}
