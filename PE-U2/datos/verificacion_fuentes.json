@@ -1,0 +1,524 @@
+{
+  "cuestionario_registros": 23,
+  "cuestionario_experiencia": 8,
+  "kano_registros": 16,
+  "kano": [
+    {
+      "ID": "F1",
+      "M": 7,
+      "O": 2,
+      "A": 2,
+      "I": 4,
+      "R": 0,
+      "Q": 1,
+      "categoria": "M",
+      "empate": "M",
+      "CS_mas": 0.2667,
+      "CS_menos": -0.6
+    },
+    {
+      "ID": "F2",
+      "M": 1,
+      "O": 10,
+      "A": 0,
+      "I": 3,
+      "R": 1,
+      "Q": 1,
+      "categoria": "O",
+      "empate": "O",
+      "CS_mas": 0.7143,
+      "CS_menos": -0.7857
+    },
+    {
+      "ID": "F3",
+      "M": 3,
+      "O": 4,
+      "A": 2,
+      "I": 4,
+      "R": 1,
+      "Q": 2,
+      "categoria": "O",
+      "empate": "O/I",
+      "CS_mas": 0.4615,
+      "CS_menos": -0.5385
+    },
+    {
+      "ID": "F4",
+      "M": 1,
+      "O": 7,
+      "A": 4,
+      "I": 3,
+      "R": 0,
+      "Q": 1,
+      "categoria": "O",
+      "empate": "O",
+      "CS_mas": 0.7333,
+      "CS_menos": -0.5333
+    },
+    {
+      "ID": "F5",
+      "M": 3,
+      "O": 5,
+      "A": 2,
+      "I": 4,
+      "R": 0,
+      "Q": 2,
+      "categoria": "O",
+      "empate": "O",
+      "CS_mas": 0.5,
+      "CS_menos": -0.5714
+    },
+    {
+      "ID": "F6",
+      "M": 2,
+      "O": 5,
+      "A": 1,
+      "I": 6,
+      "R": 0,
+      "Q": 2,
+      "categoria": "I",
+      "empate": "I",
+      "CS_mas": 0.4286,
+      "CS_menos": -0.5
+    }
+  ],
+  "frecuencias": {
+    "C05": {
+      "Normas de convivencia": {
+        "total": 9,
+        "experiencia": 5,
+        "registros": [
+          "CU-R01",
+          "CU-R05",
+          "CU-R06",
+          "CU-R09",
+          "CU-R10",
+          "CU-R15",
+          "CU-R19",
+          "CU-R21",
+          "CU-R23"
+        ]
+      },
+      "Precio del arriendo": {
+        "total": 20,
+        "experiencia": 7,
+        "registros": [
+          "CU-R02",
+          "CU-R03",
+          "CU-R04",
+          "CU-R06",
+          "CU-R07",
+          "CU-R08",
+          "CU-R09",
+          "CU-R10",
+          "CU-R11",
+          "CU-R12",
+          "CU-R13",
+          "CU-R15",
+          "CU-R16",
+          "CU-R17",
+          "CU-R18",
+          "CU-R19",
+          "CU-R20",
+          "CU-R21",
+          "CU-R22",
+          "CU-R23"
+        ]
+      },
+      "Fotografías": {
+        "total": 6,
+        "experiencia": 2,
+        "registros": [
+          "CU-R02",
+          "CU-R05",
+          "CU-R09",
+          "CU-R10",
+          "CU-R12",
+          "CU-R17"
+        ]
+      },
+      "Datos de contacto del propietario": {
+        "total": 7,
+        "experiencia": 5,
+        "registros": [
+          "CU-R02",
+          "CU-R03",
+          "CU-R09",
+          "CU-R10",
+          "CU-R21",
+          "CU-R22",
+          "CU-R23"
+        ]
+      },
+      "Servicios básicos incluidos": {
+        "total": 17,
+        "experiencia": 7,
+        "registros": [
+          "CU-R02",
+          "CU-R03",
+          "CU-R06",
+          "CU-R07",
+          "CU-R08",
+          "CU-R09",
+          "CU-R10",
+          "CU-R11",
+          "CU-R13",
+          "CU-R14",
+          "CU-R15",
+          "CU-R17",
+          "CU-R19",
+          "CU-R20",
+          "CU-R21",
+          "CU-R22",
+          "CU-R23"
+        ]
+      },
+      "Seguridad del sector": {
+        "total": 15,
+        "experiencia": 5,
+        "registros": [
+          "CU-R02",
+          "CU-R03",
+          "CU-R05",
+          "CU-R06",
+          "CU-R07",
+          "CU-R08",
+          "CU-R09",
+          "CU-R10",
+          "CU-R12",
+          "CU-R15",
+          "CU-R16",
+          "CU-R18",
+          "CU-R20",
+          "CU-R21",
+          "CU-R23"
+        ]
+      },
+      "Ubicación": {
+        "total": 18,
+        "experiencia": 7,
+        "registros": [
+          "CU-R03",
+          "CU-R04",
+          "CU-R05",
+          "CU-R06",
+          "CU-R07",
+          "CU-R09",
+          "CU-R10",
+          "CU-R11",
+          "CU-R12",
+          "CU-R15",
+          "CU-R16",
+          "CU-R17",
+          "CU-R18",
+          "CU-R19",
+          "CU-R20",
+          "CU-R21",
+          "CU-R22",
+          "CU-R23"
+        ]
+      },
+      "Disponibilidad": {
+        "total": 9,
+        "experiencia": 5,
+        "registros": [
+          "CU-R04",
+          "CU-R07",
+          "CU-R09",
+          "CU-R10",
+          "CU-R15",
+          "CU-R16",
+          "CU-R17",
+          "CU-R20",
+          "CU-R21"
+        ]
+      },
+      "Otro": {
+        "total": 3,
+        "experiencia": 2,
+        "registros": [
+          "CU-R04",
+          "CU-R19",
+          "CU-R23"
+        ]
+      },
+      "Condiciones del contrato": {
+        "total": 6,
+        "experiencia": 3,
+        "registros": [
+          "CU-R07",
+          "CU-R09",
+          "CU-R10",
+          "CU-R13",
+          "CU-R20",
+          "CU-R23"
+        ]
+      }
+    },
+    "C07": {
+      "Ninguna dificultad": {
+        "total": 4,
+        "experiencia": 0,
+        "registros": [
+          "CU-R01",
+          "CU-R03",
+          "CU-R07",
+          "CU-R18"
+        ]
+      },
+      "Información desactualizada": {
+        "total": 5,
+        "experiencia": 2,
+        "registros": [
+          "CU-R02",
+          "CU-R06",
+          "CU-R12",
+          "CU-R14",
+          "CU-R23"
+        ]
+      },
+      "Condiciones de arrendamiento poco claras": {
+        "total": 10,
+        "experiencia": 5,
+        "registros": [
+          "CU-R02",
+          "CU-R04",
+          "CU-R05",
+          "CU-R08",
+          "CU-R09",
+          "CU-R12",
+          "CU-R13",
+          "CU-R21",
+          "CU-R22",
+          "CU-R23"
+        ]
+      },
+      "Precios poco claros": {
+        "total": 6,
+        "experiencia": 2,
+        "registros": [
+          "CU-R04",
+          "CU-R06",
+          "CU-R09",
+          "CU-R13",
+          "CU-R19",
+          "CU-R20"
+        ]
+      },
+      "Dificultad para contactar al propietario": {
+        "total": 5,
+        "experiencia": 2,
+        "registros": [
+          "CU-R06",
+          "CU-R09",
+          "CU-R10",
+          "CU-R12",
+          "CU-R19"
+        ]
+      },
+      "Información incompleta": {
+        "total": 9,
+        "experiencia": 4,
+        "registros": [
+          "CU-R06",
+          "CU-R10",
+          "CU-R15",
+          "CU-R16",
+          "CU-R17",
+          "CU-R19",
+          "CU-R20",
+          "CU-R21",
+          "CU-R23"
+        ]
+      },
+      "Otro": {
+        "total": 3,
+        "experiencia": 1,
+        "registros": [
+          "CU-R11",
+          "CU-R19",
+          "CU-R23"
+        ]
+      }
+    },
+    "C10": {
+      "Ninguna": {
+        "total": 6,
+        "experiencia": 1,
+        "registros": [
+          "CU-R01",
+          "CU-R07",
+          "CU-R13",
+          "CU-R17",
+          "CU-R18",
+          "CU-R21"
+        ]
+      },
+      "Olvido de fechas de pago": {
+        "total": 6,
+        "experiencia": 2,
+        "registros": [
+          "CU-R02",
+          "CU-R04",
+          "CU-R06",
+          "CU-R12",
+          "CU-R20",
+          "CU-R22"
+        ]
+      },
+      "Desconocimiento de valores pendientes": {
+        "total": 4,
+        "experiencia": 1,
+        "registros": [
+          "CU-R02",
+          "CU-R15",
+          "CU-R19",
+          "CU-R20"
+        ]
+      },
+      "Otro": {
+        "total": 3,
+        "experiencia": 1,
+        "registros": [
+          "CU-R03",
+          "CU-R08",
+          "CU-R23"
+        ]
+      },
+      "Falta de confirmación del pago": {
+        "total": 4,
+        "experiencia": 2,
+        "registros": [
+          "CU-R04",
+          "CU-R12",
+          "CU-R13",
+          "CU-R14"
+        ]
+      },
+      "Pérdida de comprobantes": {
+        "total": 5,
+        "experiencia": 2,
+        "registros": [
+          "CU-R04",
+          "CU-R15",
+          "CU-R16",
+          "CU-R19",
+          "CU-R20"
+        ]
+      },
+      "Confusión en el cobro de servicios básicos": {
+        "total": 5,
+        "experiencia": 2,
+        "registros": [
+          "CU-R05",
+          "CU-R09",
+          "CU-R10",
+          "CU-R13",
+          "CU-R19"
+        ]
+      },
+      "No aplica": {
+        "total": 2,
+        "experiencia": 0,
+        "registros": [
+          "CU-R11",
+          "CU-R18"
+        ]
+      }
+    },
+    "C13": {
+      "Ninguna": {
+        "total": 2,
+        "experiencia": 0,
+        "registros": [
+          "CU-R01",
+          "CU-R03"
+        ]
+      },
+      "Dificultad para coordinar horarios": {
+        "total": 7,
+        "experiencia": 3,
+        "registros": [
+          "CU-R02",
+          "CU-R04",
+          "CU-R05",
+          "CU-R06",
+          "CU-R07",
+          "CU-R22",
+          "CU-R23"
+        ]
+      },
+      "Necesidad de reportar varias veces el mismo problema": {
+        "total": 5,
+        "experiencia": 3,
+        "registros": [
+          "CU-R02",
+          "CU-R04",
+          "CU-R10",
+          "CU-R14",
+          "CU-R16"
+        ]
+      },
+      "Demora en la atención": {
+        "total": 10,
+        "experiencia": 4,
+        "registros": [
+          "CU-R02",
+          "CU-R04",
+          "CU-R06",
+          "CU-R09",
+          "CU-R10",
+          "CU-R12",
+          "CU-R13",
+          "CU-R15",
+          "CU-R19",
+          "CU-R20"
+        ]
+      },
+      "Falta de respuesta": {
+        "total": 7,
+        "experiencia": 3,
+        "registros": [
+          "CU-R07",
+          "CU-R09",
+          "CU-R10",
+          "CU-R12",
+          "CU-R15",
+          "CU-R19",
+          "CU-R20"
+        ]
+      },
+      "Otro": {
+        "total": 1,
+        "experiencia": 0,
+        "registros": [
+          "CU-R08"
+        ]
+      },
+      "No aplica": {
+        "total": 3,
+        "experiencia": 0,
+        "registros": [
+          "CU-R11",
+          "CU-R17",
+          "CU-R18"
+        ]
+      },
+      "Desconocimiento del avance de la reparación": {
+        "total": 5,
+        "experiencia": 2,
+        "registros": [
+          "CU-R13",
+          "CU-R15",
+          "CU-R19",
+          "CU-R20",
+          "CU-R21"
+        ]
+      }
+    }
+  },
+  "sha256_fuentes": {
+    "respuestas_cuestionario.csv": "febae66547a85c438256e09a9adee48d15b5ba1495a04d0eb6f9700630c65aef",
+    "respuestas_kano.csv": "26c208c39f50033858bb7c74ae7d5de72d6b5ce3aade13f79d4a1b69fe4ef94c"
+  }
+}
