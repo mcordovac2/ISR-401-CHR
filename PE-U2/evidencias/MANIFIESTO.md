@@ -25,6 +25,11 @@ Su finalidad es facilitar la trazabilidad de la información,
 la verificación de las evidencias y la reproducibilidad
 de los resultados documentados en el informe.
 
+Asimismo, permite identificar la relación entre las evidencias
+originales de campo, los datos procesados, los requisitos
+candidatos, las decisiones de priorización y los modelos
+elaborados durante la práctica experimental.
+
 ## 2. Almacenamiento y confidencialidad
 
 Las evidencias originales que contienen datos personales
@@ -37,6 +42,10 @@ las transcripciones anonimizadas, los datos recopilados
 sin identificadores personales directos, los resultados
 procesados y los archivos necesarios para la reproducción
 del informe.
+
+La documentación se organiza diferenciando las evidencias
+originales de los productos derivados del procesamiento
+y análisis de requisitos.
 
 ## 3. Registro de evidencias
 
@@ -165,20 +174,160 @@ funcionalidad evaluada.
 ## 4. Artefactos derivados del análisis
 
 Los siguientes archivos corresponden al procesamiento,
-interpretación y modelado de la información recopilada.
+interpretación, clasificación, priorización y modelado
+de la información recopilada.
 
 No constituyen evidencias originales de campo, sino
 productos derivados del análisis realizado por el equipo.
 
-| Artefacto | Archivo | Responsable |
-|---|---|---|
-| Procesamiento de respuestas | [procesar.py](../datos/procesar.py) | Gilmar Herrera |
-| Requisitos derivados del cuestionario | [requisitos_candidatos_cuestionario.csv](../datos/requisitos_candidatos_cuestionario.csv) | Gilmar Herrera |
-| Modelo conceptual editable | [modelo_conceptual.drawio](../modelos/modelo_conceptual.drawio) | Gilmar Herrera |
-| Representación del modelo conceptual | [modelo_conceptual.png](../modelos/modelo_conceptual.png) | Gilmar Herrera |
-| Script de generación del modelo | [generar_modelo.py](../modelos/generar_modelo.py) | Gilmar Herrera |
+### 4.1. Procesamiento de datos y modelo conceptual
 
-## 5. Verificación de integridad
+**Responsable:** Herrera Morán Gilmar Javier.
+
+| Artefacto | Archivo |
+|---|---|
+| Procesamiento de respuestas | [procesar.py](../datos/procesar.py) |
+| Requisitos derivados del cuestionario | [requisitos_candidatos_cuestionario.csv](../datos/requisitos_candidatos_cuestionario.csv) |
+| Modelo conceptual editable | [modelo_conceptual.drawio](../modelos/modelo_conceptual.drawio) |
+| Representación del modelo conceptual | [modelo_conceptual.png](../modelos/modelo_conceptual.png) |
+| Script de generación del modelo | [generar_modelo.py](../modelos/generar_modelo.py) |
+
+El modelo conceptual identifica 11 clases relacionadas
+con los elementos principales del dominio de gestión
+de arriendos y residencias estudiantiles.
+
+### 4.2. Identificación y clasificación de requisitos candidatos
+
+**Responsable:** Naranjo Flores Anderson Jeampiere.  
+**Total de requisitos candidatos:** 47.
+
+El catálogo consolida los requisitos candidatos identificados
+a partir de las fuentes de elicitación y del análisis del
+dominio, manteniendo referencias que permiten consultar
+su procedencia.
+
+#### Distribución por clasificación
+
+| Tipo de requisito | Cantidad |
+|---|---:|
+| Requisitos funcionales (FR) | 37 |
+| Requisitos no funcionales (NFR) | 3 |
+| Restricciones (R) | 3 |
+| Requisitos de dominio (D) | 4 |
+| **Total** | **47** |
+
+#### Archivos disponibles
+
+- [Catálogo de requisitos candidatos — CSV](../datos/requisitos_candidatos.csv).
+- [Catálogo de requisitos candidatos — LaTeX](../resultados/requisitos_candidatos.tex).
+- [Catálogo de requisitos candidatos — PDF](../resultados/requisitos_candidatos.pdf).
+- [Trazabilidad del cuestionario](../datos/trazabilidad_cuestionario.csv).
+
+La clasificación corresponde a una propuesta preliminar
+que deberá ser revisada y validada con las partes
+interesadas durante las siguientes etapas del proyecto.
+
+### 4.3. Priorización mediante MoSCoW
+
+**Responsable:** Naranjo Flores Anderson Jeampiere.  
+**Método:** MoSCoW.  
+**Requisitos priorizados:** 47.
+
+#### Distribución por prioridad
+
+| Prioridad | Cantidad |
+|---|---:|
+| Must Have | 18 |
+| Should Have | 21 |
+| Could Have | 8 |
+| Won't Have | 0 |
+| **Total** | **47** |
+
+#### Archivos disponibles
+
+- [Matriz de priorización — CSV](../datos/priorizacion_moscow.csv).
+- [Priorización MoSCoW — LaTeX](../resultados/priorizacion_moscow.tex).
+- [Priorización MoSCoW — PDF](../resultados/priorizacion_moscow.pdf).
+- [Comparación entre Kano y MoSCoW](../datos/comparacion_kano_moscow.csv).
+
+La priorización considera las necesidades identificadas,
+las dependencias entre requisitos, su importancia para
+el funcionamiento del sistema y los resultados disponibles
+de la elicitación.
+
+Las prioridades establecidas son preliminares y no
+representan una aprobación definitiva por parte de
+todos los actores involucrados.
+
+### 4.4. Análisis de conflictos entre requisitos
+
+**Responsable:** Naranjo Flores Anderson Jeampiere.  
+**Conflictos analizados:** 2.
+
+| Identificador | Conflicto identificado |
+|---|---|
+| C-01 | Desacuerdo relacionado con la distribución y el pago de servicios básicos. |
+| C-02 | Reclamo relacionado con la atribución incorrecta de un pago de arrendamiento. |
+
+#### Archivos disponibles
+
+- [Registro de conflictos — CSV](../datos/conflictos_requisitos.csv).
+- [Análisis de conflictos — LaTeX](../resultados/conflictos_requisitos.tex).
+- [Análisis de conflictos — PDF](../resultados/conflictos_requisitos.pdf).
+
+El análisis documenta las situaciones identificadas,
+sus implicaciones sobre los requisitos y las estrategias
+propuestas para prevenir o resolver conflictos similares.
+
+Las estrategias propuestas por el equipo no implican
+que se haya ejecutado una sesión adicional de negociación
+o validación con las partes interesadas.
+
+### 4.5. Correspondencia entre requisitos y modelo conceptual
+
+**Responsable:** Naranjo Flores Anderson Jeampiere.
+
+La correspondencia permite relacionar los requisitos
+candidatos con las clases y elementos del modelo
+conceptual elaborado durante la práctica experimental.
+
+Su propósito es identificar relaciones, posibles
+inconsistencias y aspectos que requieren refinamiento
+durante las siguientes etapas del proyecto.
+
+#### Archivos disponibles
+
+- [Matriz de correspondencia — CSV](../datos/correspondencia_modelo.csv).
+- [Correspondencia con el modelo — LaTeX](../resultados/correspondencia_modelo.tex).
+- [Correspondencia con el modelo — PDF](../resultados/correspondencia_modelo.pdf).
+- [Modelo conceptual de referencia](../modelos/modelo_conceptual.png).
+
+### 4.6. Análisis actualizado de partes interesadas
+
+**Responsable:** Córdova Carreño Mayra Lucila.
+
+El análisis de las partes interesadas incorpora la
+información obtenida durante la entrevista PI-01 y
+considera los actores relacionados con el dominio
+del sistema.
+
+La documentación incluye:
+
+- Identificación de las partes interesadas.
+- Caracterización de sus necesidades e intereses.
+- Matriz de poder e interés.
+- Análisis de la participación de los actores.
+- Limitaciones de la información obtenida.
+
+Este análisis se encuentra integrado en el informe
+principal de la práctica experimental.
+
+- [Informe principal — LaTeX](../main.tex).
+- [Informe principal — PDF](../main.pdf).
+
+## 5. Verificación de integridad y reproducibilidad
+
+### 5.1. Integridad de las evidencias originales
 
 Los códigos SHA-256 correspondientes a la grabación y al
 consentimiento informado de la entrevista PI-01 fueron
@@ -198,9 +347,62 @@ La coincidencia con los archivos publicados en GitHub
 puede verificarse mediante el cálculo independiente
 de sus códigos SHA-256.
 
-Los códigos de integridad no sustituyen la verificación
-de la procedencia, autenticidad o validez de las
-respuestas recopiladas.
+### 5.2. Integridad de los artefactos del análisis
+
+Los documentos y archivos incorporados por Anderson
+Naranjo disponen de un manifiesto complementario
+de integridad SHA-256.
+
+Este manifiesto registra los códigos correspondientes
+a los archivos incluidos en su aporte de identificación,
+clasificación, priorización, análisis de conflictos
+y correspondencia con el modelo conceptual.
+
+**Archivo de referencia:**
+
+- [MANIFIESTO_APORTE.sha256](../MANIFIESTO_APORTE.sha256).
+
+Los códigos registrados en dicho archivo complementan
+el presente manifiesto general y permiten comprobar
+la integridad de los artefactos incluidos en su
+alcance.
+
+### 5.3. Herramientas de verificación
+
+| Archivo | Propósito | Responsable |
+|---|---|---|
+| [procesar.py](../datos/procesar.py) | Procesamiento de las respuestas recopiladas. | Gilmar Herrera |
+| [generar_modelo.py](../modelos/generar_modelo.py) | Generación de la representación del modelo conceptual. | Gilmar Herrera |
+| [verificar_aporte.py](../datos/verificar_aporte.py) | Comprobación de la integridad y coherencia de los artefactos del aporte. | Anderson Naranjo |
+| [verificar_fuentes.py](../datos/verificar_fuentes.py) | Comprobación de las referencias y fuentes utilizadas en el análisis. | Anderson Naranjo |
+| [verificacion_fuentes.json](../datos/verificacion_fuentes.json) | Registro de los resultados de la verificación de fuentes. | Anderson Naranjo |
+| [MANIFIESTO_APORTE.sha256](../MANIFIESTO_APORTE.sha256) | Registro de códigos de integridad del aporte. | Anderson Naranjo |
+
+### 5.4. Documentación de integración
+
+Los siguientes documentos describen la organización
+de los archivos y su incorporación al informe
+principal:
+
+- [LEEME_APARTADOS.md](../LEEME_APARTADOS.md).
+- [GUIA_INTEGRACION_APARTADOS.md](../GUIA_INTEGRACION_APARTADOS.md).
+- [README.md](../README.md).
+
+Estos documentos facilitan la identificación de
+dependencias, la consulta de los resultados y la
+reproducción de la documentación académica.
+
+### 5.5. Alcance de la verificación
+
+Los códigos de integridad y las comprobaciones
+automatizadas permiten detectar modificaciones
+e inconsistencias en los archivos analizados.
+
+Sin embargo, estos mecanismos no sustituyen la
+verificación de la procedencia, autenticidad o
+validez de las respuestas recopiladas ni la
+validación de los requisitos con las partes
+interesadas.
 
 ## 6. Protección de datos personales
 
@@ -214,25 +416,64 @@ Los instrumentos de entrevista elaborados durante la
 planificación inicial que no fueron aplicados no se
 consideran evidencias de entrevistas ejecutadas.
 
+La entrevista PI-01 constituye la única entrevista
+semiestructurada ejecutada que se registra en el
+presente manifiesto.
+
+Los requisitos candidatos, modelos y estrategias de
+resolución constituyen productos del análisis y no
+deben interpretarse como nuevas evidencias obtenidas
+directamente de los participantes.
+
 ## 7. Responsabilidades
 
 | Integrante | Responsabilidad |
 |---|---|
-| Córdova Carreño Mayra Lucila | Gestión, custodia y registro de evidencias; actualización del manifiesto y diseño inicial del cuestionario complementario. |
-| Herrera Morán Gilmar Javier | Aplicación y procesamiento del cuestionario complementario, evaluación Kano y modelado conceptual. |
-| Naranjo Flores Anderson Jeampiere | Aplicación conjunta de la entrevista PI-01, procesamiento y transcripción anonimizada. |
+| Córdova Carreño Mayra Lucila | Planificación de la elicitación, elaboración de instrumentos, aplicación conjunta de la entrevista PI-01, gestión y custodia de evidencias, diseño inicial del cuestionario complementario, análisis de partes interesadas, mantenimiento del manifiesto y organización del informe grupal. |
+| Herrera Morán Gilmar Javier | Aplicación y procesamiento del cuestionario complementario, evaluación mediante el modelo Kano, generación de resultados gráficos, identificación de requisitos derivados del cuestionario y elaboración del modelo conceptual del dominio. |
+| Naranjo Flores Anderson Jeampiere | Aplicación conjunta de la entrevista PI-01, procesamiento y transcripción anonimizada, consolidación y clasificación de requisitos candidatos, priorización MoSCoW, comparación con Kano, análisis de conflictos, correspondencia con el modelo conceptual y mecanismos de verificación de integridad y trazabilidad. |
 
-## 8. Control de actualizaciones
+Las contribuciones individuales se respaldan mediante
+el historial de commits realizados desde las cuentas
+personales de los integrantes del equipo.
 
-**Fecha de actualización:** 6 de diciembre de 2026.
+## 8. Resumen de evidencias y resultados
 
-Se incorporan los registros correspondientes al cuestionario
-complementario, la evaluación mediante el modelo Kano
-y los artefactos derivados del análisis.
+| Elemento | Cantidad |
+|---|---:|
+| Entrevistas ejecutadas | 1 |
+| Consentimientos informados firmados | 1 |
+| Grabaciones originales de entrevistas | 1 |
+| Transcripciones anonimizadas | 1 |
+| Respuestas del cuestionario complementario | 23 |
+| Respuestas del cuestionario Kano | 16 |
+| Características evaluadas mediante Kano | 6 |
+| Requisitos candidatos consolidados | 47 |
+| Requisitos priorizados mediante MoSCoW | 47 |
+| Clases del modelo conceptual | 11 |
+| Conflictos analizados | 2 |
 
-Las modificaciones posteriores al cierre de la actividad
-se registran mediante el historial de commits del
-repositorio, conservando sus fechas reales.
+Las cantidades correspondientes al cuestionario
+complementario y a Kano representan registros
+de instrumentos distintos y no necesariamente
+participantes únicos.
+
+## 9. Control de actualizaciones
+
+Se incorporan los registros correspondientes a la
+entrevista PI-01, el cuestionario complementario,
+la evaluación mediante el modelo Kano y los
+artefactos derivados del análisis de requisitos.
+
+La actualización incluye la documentación de los
+aportes de los tres integrantes del equipo y las
+referencias a los mecanismos de comprobación
+de integridad, coherencia y trazabilidad.
+
+El historial de commits del repositorio constituye
+el registro cronológico de las modificaciones,
+incluidas aquellas efectuadas después del cierre
+de la actividad.
 
 ---
 
