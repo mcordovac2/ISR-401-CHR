@@ -1,0 +1,15 @@
+﻿Requisitos relacionados,Clases del modelo,Cobertura,Observaciones y ajustes propuestos
+"RF-01, RD-01","Propietario, Propiedad, Habitacion",Cubierto,La estructura de propiedades y habitaciones está representada.
+RF-02,"Arrendatario, Contrato, Habitacion",Parcial,La habitación se obtiene mediante Contrato. Revisar fecha de ingreso y acuerdos verbales.
+"RF-03, RF-04, RF-07",Habitacion.estadoDisponibilidad,Parcial,"Existe el estado. Faltan reglas de transición, separación entre ocupación y publicación y tratamiento de reservas."
+"RF-05, RF-06, RF-31, RF-32, RF-33","Propiedad.direccion, Habitacion.valorArriendo, Propietario.telefono",Parcial,"Faltan fotografía, vídeo, ficha publicada, normas, seguridad atribuida y autorización del contacto."
+"RF-08, RF-09",Sin concepto específico,No cubierto,Visita y reserva no están representadas. Proponer su inclusión si se mantienen en el alcance.
+"RF-10, RF-11, RF-12, RF-13, RF-39, RD-02",Contrato,Parcial,"Están modalidad, fechas y estado. Revisar condiciones, adjuntos, renovaciones y destinatarios de alertas. La asociación firma debe admitir acuerdos verbales."
+"RF-14, RF-15, RF-16, RF-17, RF-18, RF-19, RF-30, RF-34, RF-38","Pago, Contrato, Arrendatario",Parcial,"La asociación identifica al pagador mediante el contrato. Faltan comprobante, acuerdos de pago e historial de renovaciones o correcciones."
+"RF-20, RF-35, RES-02, RD-03","CargoServicio, Propiedad.modalidadServicios, Contrato",Parcial,"Existen periodo, monto y formaReparto. Deben precisarse monto total, límite incluido y base para repartir el excedente."
+"RF-21, RF-22, RF-23, RF-36, RF-37","ReporteDano, Habitacion, Arrendatario",Parcial,"El reporte incluye foto, urgencia y estado. Faltan fechas del historial de cambios. Revisar daños en zonas comunes, pues solo se vincula con Habitacion."
+"RF-24, RF-25","Reparacion, ReporteDano",Parcial,"Existen responsable, costo y fechas. Revisar hora programada, reprogramaciones y si responsable será persona o texto."
+RF-26,"Aviso, Propiedad",Parcial,"El modelo permite avisos por propiedad, pero no identifica destinatario individual ni permisos de consulta."
+RF-27,"IncidenteConvivencia, Arrendatario, Propiedad",Parcial,El modelo exige uno o más arrendatarios por incidente. Revisar si se permite registrar uno sin identificar todavía a la persona involucrada.
+"RNF-01, RNF-03, RNF-05, RES-01, RES-04",No corresponde exigir clases específicas,Fuera del alcance estructural,"Usabilidad, rendimiento, acceso, obligaciones legales y plataforma requieren verificaciones complementarias. Un diagrama conceptual no acredita su cumplimiento."
+RD-04,"Pago, Contrato",Parcial,"El contexto del retraso está representado, pero la política de acuerdos y decisiones humanas no se prueba con clases."
