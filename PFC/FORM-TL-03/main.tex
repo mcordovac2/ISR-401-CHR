@@ -10,6 +10,7 @@
 \usepackage{tabularx}
 \usepackage{enumitem}
 \usepackage{fancyhdr}
+\usepackage{graphicx}
 
 \definecolor{petroleo}{HTML}{16444D}
 \definecolor{terracota}{HTML}{AD5238}
@@ -29,6 +30,7 @@
 
 \begin{document}
 \color{tinta}
+\renewcommand{\figurename}{Figura}
 
 {\small\bfseries\color{petroleo} UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO\par}
 {\small Facultad de Ciencias de la Computación · Carrera de Software\par}
@@ -106,7 +108,111 @@ ubicación, fotografía, identificador y fecha de registro.
 
 \textbf{Fallo de guardado.} El intento no genera un reporte registrado.
 
-% Agregar aquí las especificaciones de Gilmar y Anderson.
-% Insertar el diagrama CASE y las historias de usuario durante la integración.
+\subsection{Publicar ficha de habitación}
+
+\noindent\begin{tabularx}{\textwidth}{@{}lX@{}}
+\rowcolor{suave}
+\textbf{Actor principal} & Arrendador \\
+\textbf{Requisitos de origen} & RF-05 y RF-06 del GA-PE-02 \\
+\rowcolor{suave}
+\textbf{Objetivo} & Dejar publicada la ficha con la información de una
+habitación para que los estudiantes puedan consultarla. \\
+\end{tabularx}
+
+\subsubsection*{Precondiciones propuestas}
+
+El arrendador tiene una sesión iniciada y está registrado como
+arrendador en el sistema.
+
+\subsubsection*{Flujo principal}
+
+\begin{enumerate}
+    \item El arrendador inicia la publicación de una ficha de habitación.
+    \item El arrendador registra los datos de la habitación.
+    \item El arrendador adjunta las fotografías de la habitación.
+    \item El arrendador envía la ficha para su publicación.
+    \item El sistema comprueba que la ficha tenga los datos obligatorios
+    y al menos una fotografía.
+    \item El sistema guarda la ficha y le asigna un identificador
+    y una fecha de publicación.
+    \item El sistema muestra la confirmación con el identificador
+    y la fecha de publicación.
+\end{enumerate}
+
+\subsubsection*{Flujo alternativo propuesto — Datos incompletos}
+
+En el paso 5, si falta algún dato obligatorio o no hay ninguna fotografía,
+el sistema indica qué falta. El arrendador completa la información
+y vuelve al paso 4.
+
+\subsubsection*{Flujo alternativo propuesto — Servicios incluidos}
+
+Después del paso 2, si el arrendador desea indicar los servicios incluidos
+en la habitación, registra esos servicios y continúa en el paso 3.
+
+\subsubsection*{Excepción propuesta — Error al guardar}
+
+En el paso 6, si ocurre un error que impide guardar la ficha,
+el sistema informa al arrendador que la publicación no pudo completarse.
+El flujo termina sin emitir una confirmación de publicación.
+
+\subsubsection*{Postcondiciones}
+
+\textbf{Éxito.} La ficha queda publicada con los datos de la habitación,
+sus fotografías, identificador y fecha de publicación.
+
+\textbf{Fallo de guardado.} El intento no genera una ficha publicada.
+
+% Agregar aquí la especificación de Anderson (Registrar pago de arriendo) y sus historias de usuario.
+
+% ---------------------------------------------------------------------
+% Diagrama de casos de uso (figura generada desde modelo-casos-de-uso.drawio)
+% ---------------------------------------------------------------------
+
+\section{Diagrama de casos de uso}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\textwidth]{diagrama-casos-de-uso.pdf}
+    \caption{Diagrama de casos de uso del Sistema de Gestión de Arriendos
+    y Residencias Estudiantiles.}
+    \label{fig:casos-de-uso}
+\end{figure}
+
+\subsection{Actores y límite del sistema}
+
+\begin{itemize}[leftmargin=*, itemsep=2pt]
+    \item \textbf{Arrendador:} publica las fichas de habitación.
+    \item \textbf{Estudiante arrendatario:} consulta fichas, reporta daños
+    y registra pagos de arriendo.
+    \item \textbf{Límite del sistema:} el Sistema de Gestión de Arriendos
+    y Residencias Estudiantiles; los casos de uso están dentro y los actores fuera.
+\end{itemize}
+
+\subsection{Justificación de las relaciones}
+
+\begin{tabularx}{\textwidth}{@{}p{2.4cm}p{4.2cm}p{3.6cm}X@{}}
+\rowcolor{suave}
+\textbf{Relación} & \textbf{Casos} & \textbf{Tipo} & \textbf{Justificación} \\
+Publicar $\rightarrow$ Registrar datos & Publicar ficha de habitación $\rightarrow$
+Registrar datos de la habitación & «include» &
+La ficha no puede publicarse sin sus datos; el paso 2 siempre ocurre. \\
+\rowcolor{suave}
+Publicar $\rightarrow$ Fotografías & Publicar ficha de habitación $\rightarrow$
+Adjuntar fotografías de la habitación & «include» &
+El sistema exige al menos una fotografía (paso 5); el paso 3 siempre ocurre. \\
+Servicios $\rightarrow$ Publicar & Indicar servicios incluidos $\rightarrow$
+Publicar ficha de habitación & «extend» &
+Indicar los servicios es opcional; solo ocurre si el arrendador lo desea,
+después del paso 2. \\
+\rowcolor{suave}
+Reporte $\rightarrow$ Fotografía del daño & Registrar reporte de daño $\rightarrow$
+Adjuntar fotografía del daño & «include» &
+El reporte exige fotografía (pasos 3 y 5 de su especificación). \\
+Comprobante $\rightarrow$ Pago & Adjuntar comprobante de pago $\rightarrow$
+Registrar pago de arriendo & «extend» &
+El comprobante es opcional al registrar un pago; solo se adjunta
+cuando el estudiante lo tiene. \\
+\end{tabularx}
 
 \end{document}
