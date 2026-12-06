@@ -1,0 +1,48 @@
+﻿ID,Prioridad MoSCoW,Justificación de prioridad,Estado
+RF-01,Must,Base de los demás procesos: PI-01 administra dos propiedades con unas diez habitaciones.,Candidato por validar
+RF-02,Must,Son los datos que hoy anota en el cuaderno; sin ellos no hay control de pagos ni de contratos.,Candidato por validar
+RF-03,Must,Segunda necesidad expresada por PI-01; hoy recibe consultas por habitaciones ya ocupadas.,Candidato por validar
+RF-04,Should,Reduce el esfuerzo en los cambios de inquilinos al inicio de semestre; existe alternativa manual.,Candidato por validar
+RF-05,Should,Los interesados de otras ciudades piden fotos y vídeos antes de viajar.,Candidato por validar
+RF-06,Could,"Mejora la difusión, pero PI-01 ya publica en esos canales.",Candidato por validar
+RF-07,Should,Evita responder por habitaciones ocupadas; depende de RF-03 y RF-05.,Candidato por validar
+RF-08,Could,"Problema real (cancelaciones, cruces), pero no está entre las prioridades de PI-01.",Candidato por validar
+RF-09,Could,Permite registrar la reserva cuando el interesado no ha visitado la habitación.,Candidato por validar
+RF-10,Must,El contrato es «la garantía» para ambas partes; hoy las fechas no se actualizan.,Candidato por validar
+RF-11,Should,Hoy están en carpeta física y fotos dispersas en el celular.,Candidato por validar
+RF-12,Should,"Se mantiene Should: evita vencimientos inadvertidos y F5 resulta O. La frecuencia ganadora es 5 de 16, por lo que no representa una mayoría absoluta.",Candidato por validar
+RF-13,Should,Arrendatarios de varios años siguen sin renovación formal.,Candidato por validar
+RF-14,Must,Primera necesidad declarada por PI-01 (16:40).,Candidato por validar
+RF-15,Should,Evita revisar comprobantes «uno por uno» ante reclamos.,Candidato por validar
+RF-16,Must,Es lo primero que pediría PI-01 a una herramienta.,Candidato por validar
+RF-17,Should,"Se mantiene Should: PI-01 solicitó recordatorios, el cuestionario registra olvido de fechas y F3 tiene empate O/I. El empate no justifica elevar la prioridad automáticamente.",Candidato por validar
+RF-18,Could,Los retrasos ocurren dos o tres veces por semestre.,Candidato por validar
+RF-19,Should,Lo consulta para saber si un estudiante ha sido puntual.,Candidato por validar
+RF-20,Should,Actualmente lo hace «por costumbre»; existe reclamo de arrendatarios.,Candidato por validar
+RF-21,Must,Tercera prioridad de PI-01; las fotos del daño no se guardan.,Candidato por validar
+RF-22,Should,PI-01 decide primero «qué tan urgente es».,Candidato por validar
+RF-23,Must,Caso de la ducha: olvidó el reporte y el estudiante reclamó de nuevo.,Candidato por validar
+RF-24,Could,La coordinación de horarios retrasa las reparaciones. Debe contrastarse con el personal de mantenimiento.,Candidato por validar
+RF-25,Should,Sin historial repite trabajos o no sabe la última intervención.,Candidato por validar
+RF-26,Could,"Se mantiene Could: PI-01 necesita avisos más ordenados, pero WhatsApp ofrece una alternativa y F6 resulta I, con O cercana. Debe distinguirse publicar avisos de construir un chat.",Candidato por validar
+RF-27,Could,"Mencionado al cierre como posibilidad («tal vez [...] sería útil»), fuera del núcleo administrativo.",Candidato por validar
+RF-30,Must,Confusión real entre dos estudiantes con nombres parecidos.,Candidato por validar
+RNF-01,Must,PI-01 aprendió de forma empírica; se propone verificar que el registro no requiera asistencia.,Candidato por validar
+RNF-03,Should,Las consultas frecuentes deben evitar demoras. El umbral propuesto requiere pruebas.,Candidato por validar
+RNF-05,Must,Se almacenan cédula y teléfono de terceros.,Candidato por validar
+RES-01,Must,El sistema tratará datos personales. Se requiere revisar las obligaciones legales aplicables.,Candidato por validar
+RES-02,Must,La propietaria no ha invertido en medidores separados.,Candidato por validar
+RES-04,Must,"El acceso móvil es una propuesta de plataforma derivada de la consulta desde el celular. Debe validarse, sin atribuirla como elección explícita de la participante.",Candidato por validar
+RD-01,Must,Estructura real del negocio de PI-01.,Candidato por validar
+RD-02,Should,"Por confianza o apuro, a veces solo hay acuerdo verbal.",Candidato por validar
+RD-03,Should,Regla vigente en una de las propiedades; sustenta RF-20.,Candidato por validar
+RD-04,Should,Evita interpretar el retraso como una orden automática de sanción.,Candidato por validar
+RF-31,Should,"La ubicación es necesaria para comparar alojamientos. El mapa interactivo es una alternativa por validar, no una obligación asumida.",Candidato por validar
+RF-32,Could,Existe interés en la seguridad. La atribución y actualización de la información son propuestas del equipo y deben acordarse antes de implementarlas.,Candidato por validar
+RF-33,Should,Permite contactar al responsable sin obligar a sustituir los canales actuales por un chat propio.,Candidato por validar
+RF-34,Should,Completa el registro administrativo con una confirmación visible para quien realizó el pago. No equivale a verificar automáticamente una transferencia bancaria.,Candidato por validar
+RF-35,Should,Hace visible el cálculo de RF-20. La fórmula debe acordarse antes de presentar importes como definitivos.,Candidato por validar
+RF-36,Must,Confirma el registro del daño y permite identificarlo sin reenviar el mismo reporte. La confirmación no representa un compromiso de fecha de reparación.,Candidato por validar
+RF-37,Must,Complementa el cambio de estado de RF-23 con la consulta del arrendatario y responde al seguimiento evaluado en F4.,Candidato por validar
+RF-38,Must,"F2 presenta la mayor frecuencia unidimensional. Esta vista complementa RF-16 y RF-19, que están dirigidos al propietario.",Candidato por validar
+RF-39,Should,Complementa RF-12 con el destinatario arrendatario. La redacción genérica de F5 requiere confirmar los destinatarios y el canal con los interesados.,Candidato por validar
