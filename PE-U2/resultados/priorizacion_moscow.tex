@@ -1,0 +1,278 @@
+\ifdefined\encabezadotabla
+\else
+\documentclass[11pt,a4paper]{article}
+
+% ==================================================
+% PAQUETES
+% ==================================================
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage[table]{xcolor}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{float}
+\usepackage{cite}
+\usepackage{hyperref}
+
+% ==================================================
+% PALETA DE COLORES
+% ==================================================
+
+\definecolor{verdeoscuro}{HTML}{164638}
+\definecolor{verdemedio}{HTML}{527B68}
+\definecolor{verdeclaro}{HTML}{EDF3EF}
+\definecolor{verdeacento}{HTML}{9BBBA5}
+\definecolor{gristexto}{HTML}{303A36}
+\definecolor{grissuave}{HTML}{F5F7F6}
+
+% ==================================================
+% CONFIGURACIÓN GENERAL
+% ==================================================
+
+\geometry{
+    top=2.8cm,
+    bottom=2.6cm,
+    left=2.3cm,
+    right=2.3cm,
+    headheight=40pt,
+    headsep=18pt
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\tabcolsep}{5pt}
+\setlength{\emergencystretch}{2em}
+
+\setstretch{1.15}
+\renewcommand{\arraystretch}{1.35}
+
+\color{gristexto}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=verdeoscuro,
+    citecolor=verdemedio,
+    urlcolor=verdemedio,
+    pdftitle={PE-U2 - Requisitos y priorización},
+    pdfauthor={}
+}
+
+% ==================================================
+% TÍTULOS Y SUBTÍTULOS
+% ==================================================
+
+\titleformat{\section}
+    {\Large\bfseries\color{verdeoscuro}}
+    {\thesection.}
+    {0.6em}
+    {}
+    [\vspace{3pt}\color{verdeacento}\titlerule]
+
+\titleformat{\subsection}
+    {\large\bfseries\color{verdeoscuro}}
+    {\thesubsection.}
+    {0.5em}
+    {}
+
+\titleformat{\subsubsection}
+    {\normalsize\bfseries\color{verdemedio}}
+    {\thesubsubsection.}
+    {0.5em}
+    {}
+
+\titlespacing*{\section}{0pt}{20pt}{12pt}
+\titlespacing*{\subsection}{0pt}{14pt}{6pt}
+\titlespacing*{\subsubsection}{0pt}{10pt}{4pt}
+
+% ==================================================
+% ENCABEZADO Y PIE DE PÁGINA
+% ==================================================
+
+\pagestyle{fancy}
+\fancyhf{}
+
+\fancyhead[C]{%
+    \begingroup
+    \setlength{\fboxsep}{7pt}%
+    \colorbox{verdeoscuro}{%
+        \makebox[\dimexpr\headwidth-2\fboxsep\relax][l]{%
+            \color{white}\small\bfseries
+            ISR-401 \enspace | \enspace PE-U2
+            \hfill Requisitos
+        }%
+    }%
+    \endgroup
+}
+
+\fancyfoot[L]{%
+    \small\color{verdemedio}
+    Ingeniería de Requerimientos
+}
+
+\fancyfoot[R]{%
+    \small\bfseries\color{verdeoscuro}
+    \thepage
+}
+
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+% ==================================================
+% CONFIGURACIÓN DE TABLAS
+% ==================================================
+
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\newcommand{\thd}[1]{%
+    \textcolor{white}{\textbf{#1}}
+}
+
+\newcommand{\encabezadotabla}{%
+    \rowcolor{verdeoscuro}
+}
+
+% ==================================================
+% INICIO DEL DOCUMENTO
+% ==================================================
+
+
+\def\IRFinalpriorizacionmoscow{\renewcommand{\refname}{Referencias}
+\begin{thebibliography}{9}
+\bibitem{moscow} D. Clegg and R. Barker, \textit{Case Method Fast-Track: A RAD Approach}. Wokingham, U.K.: Addison-Wesley, 1994. ISBN: 978-0-201-62432-8.
+\bibitem{kano1984} N. Kano, N. Seraku, F. Takahashi, and S. Tsuji, ``Attractive quality and must-be quality,'' \textit{Journal of the Japanese Society for Quality Control}, vol. 14, no. 2, pp. 147--156, 1984. doi: \href{https://doi.org/10.20684/quality.14.2_147}{10.20684/quality.14.2\_147}.
+\end{thebibliography}
+\end{document}}
+\begin{document}
+\fi
+\section{Priorización y contraste con Kano}
+\subsection{Criterios de priorización}
+La propuesta MoSCoW \cite{moscow} distingue funciones indispensables para el alcance inicial (Must), funciones importantes con una alternativa temporal (Should), mejoras que pueden aplazarse (Could) y elementos excluidos de la versión considerada (Won't). Se conserva la justificación de cada asignación, sin interpretar la frecuencia del cuestionario como una aprobación automática del alcance.
+
+PI-01 situó primero los pagos, después la disponibilidad y los daños (P14, 16:40--16:52). Las respuestas del cuestionario y Kano permiten contrastar esa perspectiva. MoSCoW sigue siendo una propuesta de análisis que debe revisarse con el equipo y los interesados, considerando dependencias y esfuerzo. No se documenta una reunión de aprobación que no se haya realizado.
+
+La distribución es: 18 Must, 21 Should y 8 Could. No se contabilizan funciones Won't dentro del catálogo candidato.
+
+\begingroup\small
+\begin{longtable}{p{1.6cm}p{1.6cm}>{\raggedright\arraybackslash}p{11.4cm}}
+\caption{Propuesta MoSCoW y fundamento de cada requisito}\label{tab:moscow}\\
+\encabezadotabla \thd{ID} & \thd{Prioridad} & \thd{Justificación}\\
+\endfirsthead
+\encabezadotabla \thd{ID} & \thd{Prioridad} & \thd{Justificación}\\
+\endhead
+\textbf{RF-01} & Must & Base de los demás procesos: PI-01 administra dos propiedades con unas diez habitaciones.\\
+\textbf{RF-02} & Must & Son los datos que hoy anota en el cuaderno; sin ellos no hay control de pagos ni de contratos.\\
+\textbf{RF-03} & Must & Segunda necesidad expresada por PI-01; hoy recibe consultas por habitaciones ya ocupadas.\\
+\textbf{RF-04} & Should & Reduce el esfuerzo en los cambios de inquilinos al inicio de semestre; existe alternativa manual.\\
+\textbf{RF-05} & Should & Los interesados de otras ciudades piden fotos y vídeos antes de viajar.\\
+\textbf{RF-06} & Could & Mejora la difusión, pero PI-01 ya publica en esos canales.\\
+\textbf{RF-07} & Should & Evita responder por habitaciones ocupadas; depende de RF-03 y RF-05.\\
+\textbf{RF-08} & Could & Problema real (cancelaciones, cruces), pero no está entre las prioridades de PI-01.\\
+\textbf{RF-09} & Could & Permite registrar la reserva cuando el interesado no ha visitado la habitación.\\
+\textbf{RF-10} & Must & El contrato es «la garantía» para ambas partes; hoy las fechas no se actualizan.\\
+\textbf{RF-11} & Should & Hoy están en carpeta física y fotos dispersas en el celular.\\
+\textbf{RF-12} & Should & Se mantiene Should: evita vencimientos inadvertidos y F5 resulta O. La frecuencia ganadora es 5 de 16, por lo que no representa una mayoría absoluta.\\
+\textbf{RF-13} & Should & Arrendatarios de varios años siguen sin renovación formal.\\
+\textbf{RF-14} & Must & Primera necesidad declarada por PI-01 (16:40).\\
+\textbf{RF-15} & Should & Evita revisar comprobantes «uno por uno» ante reclamos.\\
+\textbf{RF-16} & Must & Es lo primero que pediría PI-01 a una herramienta.\\
+\textbf{RF-17} & Should & Se mantiene Should: PI-01 solicitó recordatorios, el cuestionario registra olvido de fechas y F3 tiene empate O/I. El empate no justifica elevar la prioridad automáticamente.\\
+\textbf{RF-18} & Could & Los retrasos ocurren dos o tres veces por semestre.\\
+\textbf{RF-19} & Should & Lo consulta para saber si un estudiante ha sido puntual.\\
+\textbf{RF-20} & Should & Actualmente lo hace «por costumbre»; existe reclamo de arrendatarios.\\
+\textbf{RF-21} & Must & Tercera prioridad de PI-01; las fotos del daño no se guardan.\\
+\textbf{RF-22} & Should & PI-01 decide primero «qué tan urgente es».\\
+\textbf{RF-23} & Must & Caso de la ducha: olvidó el reporte y el estudiante reclamó de nuevo.\\
+\textbf{RF-24} & Could & La coordinación de horarios retrasa las reparaciones. Debe contrastarse con el personal de mantenimiento.\\
+\textbf{RF-25} & Should & Sin historial repite trabajos o no sabe la última intervención.\\
+\textbf{RF-26} & Could & Se mantiene Could: PI-01 necesita avisos más ordenados, pero WhatsApp ofrece una alternativa y F6 resulta I, con O cercana. Debe distinguirse publicar avisos de construir un chat.\\
+\textbf{RF-27} & Could & Mencionado al cierre como posibilidad («tal vez [...] sería útil»), fuera del núcleo administrativo.\\
+\textbf{RF-30} & Must & Confusión real entre dos estudiantes con nombres parecidos.\\
+\textbf{RNF-01} & Must & PI-01 aprendió de forma empírica; se propone verificar que el registro no requiera asistencia.\\
+\textbf{RNF-03} & Should & Las consultas frecuentes deben evitar demoras. El umbral propuesto requiere pruebas.\\
+\textbf{RNF-05} & Must & Se almacenan cédula y teléfono de terceros.\\
+\textbf{RES-01} & Must & El sistema tratará datos personales. Se requiere revisar las obligaciones legales aplicables.\\
+\textbf{RES-02} & Must & La propietaria no ha invertido en medidores separados.\\
+\textbf{RES-04} & Must & El acceso móvil es una propuesta de plataforma derivada de la consulta desde el celular. Debe validarse, sin atribuirla como elección explícita de la participante.\\
+\textbf{RD-01} & Must & Estructura real del negocio de PI-01.\\
+\textbf{RD-02} & Should & Por confianza o apuro, a veces solo hay acuerdo verbal.\\
+\textbf{RD-03} & Should & Regla vigente en una de las propiedades; sustenta RF-20.\\
+\textbf{RD-04} & Should & Evita interpretar el retraso como una orden automática de sanción.\\
+\textbf{RF-31} & Should & La ubicación es necesaria para comparar alojamientos. El mapa interactivo es una alternativa por validar, no una obligación asumida.\\
+\textbf{RF-32} & Could & Existe interés en la seguridad. La atribución y actualización de la información son propuestas del equipo y deben acordarse antes de implementarlas.\\
+\textbf{RF-33} & Should & Permite contactar al responsable sin obligar a sustituir los canales actuales por un chat propio.\\
+\textbf{RF-34} & Should & Completa el registro administrativo con una confirmación visible para quien realizó el pago. No equivale a verificar automáticamente una transferencia bancaria.\\
+\textbf{RF-35} & Should & Hace visible el cálculo de RF-20. La fórmula debe acordarse antes de presentar importes como definitivos.\\
+\textbf{RF-36} & Must & Confirma el registro del daño y permite identificarlo sin reenviar el mismo reporte. La confirmación no representa un compromiso de fecha de reparación.\\
+\textbf{RF-37} & Must & Complementa el cambio de estado de RF-23 con la consulta del arrendatario y responde al seguimiento evaluado en F4.\\
+\textbf{RF-38} & Must & F2 presenta la mayor frecuencia unidimensional. Esta vista complementa RF-16 y RF-19, que están dirigidos al propietario.\\
+\textbf{RF-39} & Should & Complementa RF-12 con el destinatario arrendatario. La redacción genérica de F5 requiere confirmar los destinatarios y el canal con los interesados.\\
+\bottomrule
+\end{longtable}
+\endgroup
+\subsection{Resultados de Kano utilizados en el contraste}
+El contraste utiliza las categorías del modelo Kano \cite{kano1984}. La Tabla~\ref{tab:kano-contraste} resume el recálculo de los seis pares. M significa obligatoria, O unidimensional, A atractiva, I indiferente, R inversa y Q cuestionable. La categoría se obtiene por la frecuencia máxima, no por mayoría absoluta. Para F3 se conserva O como resultado del desempate usado por el equipo, pero se hace visible el empate con I.
+
+\begingroup\small
+\begin{longtable}{p{0.7cm}p{3.8cm}rrrrrrp{1.9cm}}
+\caption{Frecuencias Kano recalculadas a partir de 16 registros}\label{tab:kano-contraste}\\
+\encabezadotabla \thd{ID} & \thd{Característica} & \thd{M} & \thd{O} & \thd{A} & \thd{I} & \thd{R} & \thd{Q} & \thd{Resultado}\\
+\endfirsthead
+\encabezadotabla \thd{ID} & \thd{Característica} & \thd{M} & \thd{O} & \thd{A} & \thd{I} & \thd{R} & \thd{Q} & \thd{Resultado}\\
+\endhead
+F1 & Disponibilidad actualizada & 7 & 2 & 2 & 4 & 0 & 1 & M\\
+F2 & Estado e historial de pagos & 1 & 10 & 0 & 3 & 1 & 1 & O\\
+F3 & Recordatorios de pago & 3 & 4 & 2 & 4 & 1 & 2 & O/I\\
+F4 & Reporte y seguimiento de daños & 1 & 7 & 4 & 3 & 0 & 1 & O\\
+F5 & Aviso de vencimiento de contrato & 3 & 5 & 2 & 4 & 0 & 2 & O\\
+F6 & Canal propio de avisos & 2 & 5 & 1 & 6 & 0 & 2 & I\\
+\bottomrule
+\end{longtable}
+\endgroup
+Los coeficientes se calculan de la siguiente manera:
+\[
+CS^{+}=\frac{A+O}{A+O+M+I},\qquad
+CS^{-}=-\frac{O+M}{A+O+M+I}.
+\] R y Q no se incluyen en el denominador de estos coeficientes, aunque permanecen en la tabla de frecuencias. Los resultados son, respectivamente: F1 (0.27, $-0.60$), F2 (0.71, $-0.79$), F3 (0.46, $-0.54$), F4 (0.73, $-0.53$), F5 (0.50, $-0.57$) y F6 (0.43, $-0.50$).
+
+\subsection{Comparación y decisiones propuestas}
+MoSCoW expresa prioridad de entrega y Kano caracteriza la satisfacción ante la presencia o ausencia de una función. Sus categorías no son equivalentes. La Tabla~\ref{tab:decision-kano} relaciona las características con los requisitos consolidados y explica qué se propone mantener o revisar.
+
+\begingroup\small
+\begin{longtable}{p{1.0cm}p{3.2cm}>{\raggedright\arraybackslash}p{10.4cm}}
+\caption{Contraste entre MoSCoW y las seis características Kano}\label{tab:decision-kano}\\
+\encabezadotabla \thd{Kano} & \thd{Requisitos} & \thd{Interpretación y propuesta}\\
+\endfirsthead
+\encabezadotabla \thd{Kano} & \thd{Requisitos} & \thd{Interpretación y propuesta}\\
+\endhead
+F1 & RF-03, RF-05, RF-07 & M: 7/16. Refuerza la importancia de mostrar información vigente. Se mantiene RF-03 como Must. RF-05 y RF-07 son Should para una entrega que todavía puede gestionar la disponibilidad sin un catálogo público.\\
+F2 & RF-14, RF-16, RF-19, RF-34, RF-38 & O: 10/16. Coincide con la prioridad de pagos expresada por PI-01. Se mantienen el registro y el resumen como Must y se propone RF-38 Must para la consulta del arrendatario. RF-19 y RF-34 conservan Should.\\
+F3 & RF-17 & O e I empatan con 4/16. Se conserva Should por la solicitud de PI-01 y las seis menciones de olvido de fechas en CU C10. El resultado no permite afirmar una preferencia concluyente.\\
+F4 & RF-21, RF-23, RF-36, RF-37 & O: 7/16. Refuerza reporte y seguimiento. Se proponen Must la confirmación y la consulta del estado. La rapidez de una reparación depende también de personas y recursos, no solo del software.\\
+F5 & RF-12, RF-39 & O: 5/16, frente a I: 4/16. Se mantiene Should y se propone distinguir aviso al propietario y al arrendatario. Hay que acordar canal, anticipación y destinatarios.\\
+F6 & RF-26 & I: 6/16, seguida de O: 5/16. Se mantiene Could. Conviene validar si basta un tablón de avisos. La evidencia no justifica exigir un chat en tiempo real que reemplace WhatsApp.\\
+\bottomrule
+\end{longtable}
+\endgroup
+\subsection{Validaciones que deben coordinarse}
+El procesamiento de los archivos coincide con los resultados aportados. Queda por acordar con el responsable de Kano la interpretación del empate F3 y el alcance de F6. Esa coordinación todavía no se presenta como una reunión realizada ni como un acuerdo aprobado.
+
+Las características Kano agrupan comportamientos y no identifican de forma inequívoca el rol destinatario. RF-38 y RF-39 se proponen para completar la perspectiva del arrendatario y requieren confirmar sus permisos y notificaciones. La seguridad del sector de RF-32 exige definir quién aporta la información y cómo se mantiene actualizada, sin prometer ausencia de riesgos.
+
+Para RF-20 y RD-03 deben precisarse el periodo de cálculo, los arrendatarios incluidos en el reparto, los ingresos y salidas durante el mes y el redondeo. Los umbrales de calidad siguen siendo propuestas sin pruebas ejecutadas. También faltan las entrevistas directas de los otros roles para completar la consolidación multiactor.
+
+
+\csname IRFinalpriorizacionmoscow\endcsname
