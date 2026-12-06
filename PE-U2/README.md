@@ -150,17 +150,16 @@ gestión de evidencias, conclusiones y revisión final del informe.**
 - Incorporación de referencias bibliográficas al informe.
 - Preparación y entrega del PDF de una página en el SGA.
 
-#### Actividades pendientes
+- Actualización del manifiesto general con los aportes de Anderson.
+- Incorporación de las conclusiones y de la declaración de uso de IA.
+- Revisión de las referencias bibliográficas, según confirmación de la responsable.
+- Optimización de la estructura y extensión del informe integrado.
+- Compilación y publicación de la versión de 18 páginas.
 
-- Actualizar el manifiesto general con los archivos de análisis y matrices de Anderson.
-- Verificar la entrega de FORM-TL-02.
-- Elaborar las conclusiones generales de la práctica experimental.
-- Verificar y consolidar las referencias bibliográficas utilizadas por el equipo.
-- Revisar el informe integrado por Anderson, incorporar las conclusiones y la declaración de uso de IA conforme al uso real.
-- Revisar la extensión al finalizar las demás correcciones y actualizar el PDF definitivo.
-- Revisar el cumplimiento de los criterios de evaluación.
-- Verificar la compilación y reproducibilidad del informe final.
-- Conservar la versión existente al cierre del SGA y distinguir las actualizaciones posteriores.
+#### Verificaciones finales
+
+- Conservar el historial de commits y la versión correspondiente al cierre del SGA.
+- FORM-TL-02: entregada según el equipo, pero no reconocida como entregada por el docente debido a penalizaciones; el cumplimiento de P5 no está confirmado.
 
 ### 6.2. Herrera Morán Gilmar Javier
 
@@ -411,7 +410,7 @@ Se documentaron dos episodios sustentados en PI-01: desacuerdo sobre el reparto 
 
 | Producto | Requisito establecido en la rúbrica | Alcance actual |
 |---|---|---|
-| Informe de la práctica | 12 a 20 páginas de contenido | 34 páginas totales en la vista de Overleaf; revisión de extensión pendiente |
+| Informe de la práctica | 12 a 20 páginas de contenido | 18 páginas totales en la versión compilada final; comprobar el cómputo de páginas de contenido según la rúbrica |
 | Entrevistas | 3 entrevistas a personas con roles distintos | 1 entrevista realizada |
 | Segunda técnica | 15 respuestas reales o Design Thinking con 4 participantes | 23 respuestas registradas; análisis subido |
 | Requisitos | 25 requisitos clasificados y trazables | 47 candidatos clasificados y trazables |
@@ -419,10 +418,10 @@ Se documentaron dos episodios sustentados en PI-01: desacuerdo sobre el reparto 
 | Kano | Evaluación de al menos 5 características | 6 características; resultados subidos |
 | Modelo conceptual | Mínimo 8 clases | 11 clases; revisión conjunta pendiente |
 | Negociación | 2 conflictos reales con estrategias de resolución | Dos casos analizados; estrategias propuestas y validación pendiente |
-| Referencias | 5 referencias IEEE, al menos 2 de los últimos 5 años | Incorporadas al informe; verificación final pendiente |
-| Manifiesto | Registro de evidencias con SHA-256 | PI-01, cuestionario y Kano registrados; actualización con aporte de Anderson pendiente |
+| Referencias | 5 referencias IEEE, al menos 2 de los últimos 5 años | Seis referencias incorporadas; revisadas según confirmación de Mayra |
+| Manifiesto | Registro de evidencias con SHA-256 | PI-01, cuestionario, Kano y aporte de Anderson registrados |
 | Datos crudos | Mínimo 1 archivo CSV | CSV del cuestionario y Kano subidos |
-| Documento final | PDF reproducible desde LaTeX | PDF integrado subido; verificación y cierre pendientes |
+| Documento final | PDF reproducible desde LaTeX | PDF de 18 páginas compilado y publicado junto al fuente |
 
 La ejecución de una única entrevista representa una
 limitación respecto del criterio de cobertura de roles
@@ -565,7 +564,7 @@ de las personas participantes.
 
 ### 13.1. Compilador
 
-- pdfLaTeX.
+- pdfLaTeX (Overleaf); la versión compacta también fue compilada con Tectonic.
 
 ### 13.2. Gestión bibliográfica
 
@@ -580,7 +579,7 @@ de las personas participantes.
 - Git.
 - Una distribución LaTeX, como MiKTeX o TeX Live.
 - Paquetes LaTeX declarados en el archivo `main.tex`.
-- Carpetas `resultados/` y `modelos/` con los fragmentos LaTeX y las figuras utilizadas.
+- Archivo `modelos/modelo_conceptual.png`, requerido por el informe compacto. Los demás artefactos se conservan para consulta y trazabilidad.
 
 ### 13.5. Procedimiento de compilación
 
@@ -596,7 +595,7 @@ Acceder al directorio de la actividad:
 cd ISR-401-CHR/PE-U2
 ```
 
-Con los apartados integrados y las carpetas de recursos disponibles, ejecutar:
+Con el archivo del modelo conceptual disponible, ejecutar:
 
 ```bash
 pdflatex main.tex
@@ -623,7 +622,7 @@ Los scripts comprueban la coherencia de los registros fuente, las matrices y las
 
 ## 14. Referencias bibliográficas
 
-Las referencias se encuentran en el entorno `thebibliography` del informe principal, siguiendo el formato IEEE. Su correspondencia con las fuentes originales deberá verificarse en la revisión final.
+Las referencias se encuentran en el entorno `thebibliography` del informe principal, siguiendo el formato IEEE. La responsable informó haber comprobado las referencias y sus enlaces.
 
 Las referencias deberán fundamentar las técnicas de
 elicitación, clasificación, priorización, modelado y
@@ -643,8 +642,8 @@ La actualización de la conformación del equipo no implica
 la modificación de la autoría de las actividades realizadas
 con anterioridad.
 
-La declaración de uso o no uso de herramientas de
-inteligencia artificial se incluirá en el informe principal,
+La declaración de uso de herramientas de
+inteligencia artificial se incorporó al informe principal,
 conforme a las disposiciones de la guía de evaluación
 y al uso efectivamente realizado.
 
@@ -676,7 +675,7 @@ La entrega en SGA fue realizada según lo informado por la responsable. Las actu
 | Transcripción anonimizada | Completada |
 | Verificación de la transcripción | Completada |
 | Generación de SHA-256 | Completada |
-| Actualización del manifiesto | PI-01, cuestionario y Kano registrados; aporte de Anderson por incorporar al manifiesto general |
+| Actualización del manifiesto | PI-01, cuestionario, Kano y aporte de Anderson registrados |
 | Cuestionario complementario | Archivos y resultados subidos |
 | Análisis actualizado de partes interesadas | Completada |
 | Consolidación de requisitos | 47 candidatos; incorporada |
@@ -685,17 +684,17 @@ La entrega en SGA fue realizada según lo informado por la responsable. Las actu
 | Modelo conceptual | 11 clases; revisión conjunta pendiente |
 | Análisis de conflictos | Dos casos documentados; resolución parcial |
 | Correspondencia con el modelo | Documentada; revisión conjunta pendiente |
-| Referencias bibliográficas | Incorporadas; revisión final pendiente |
-| Conclusiones | Pendiente |
-| Integración de aportes | main.tex y main.pdf subidos por Anderson |
-| Declaración de IA | Pendiente |
-| Revisión de extensión y compilación definitiva | Pendiente |
-| FORM-TL-02 | Entrega por comprobar |
+| Referencias bibliográficas | Incorporadas y revisadas según confirmación de Mayra |
+| Conclusiones | Incorporadas |
+| Integración de aportes | Integración por Anderson y optimización final por Mayra |
+| Declaración de IA | Incorporada |
+| Revisión de extensión y compilación definitiva | Versión de 17 páginas publicada |
+| FORM-TL-02 | Entregada según el equipo; no reconocida por el docente por penalizaciones (P5 no confirmado) |
 | Entrega en SGA | Realizada (según confirmación del equipo) |
 
-**Última actualización:** 6 de diciembre de 2026.
+**Última actualización:** versión de cierre documental (fecha registrada en el historial de commits).
 
-**Motivo de actualización:** registro de los aportes de Anderson, consolidación de resultados de los tres integrantes y seguimiento de las tareas de cierre. La reducción de extensión se revisará al finalizar las demás correcciones.
+**Motivo de actualización:** cierre documental de los aportes de los tres integrantes, actualización del manifiesto, incorporación de conclusiones y publicación del informe optimizado de 18 páginas. Se conservan las limitaciones y verificaciones pendientes de validación.
 
 ---
 
