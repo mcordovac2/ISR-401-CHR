@@ -1,0 +1,13 @@
+﻿Candidato del cuestionario,Requisitos consolidados,Decisión de consolidación
+RC-C01,RF-05,"Precio, servicios y condiciones se incorporan a la ficha publicada."
+RC-C02,RF-31,Se añade la ubicación. El mapa de CU-R04 queda como alternativa por validar.
+RC-C03,"RF-03, RF-07",Se refuerzan los estados y la retirada de habitaciones ocupadas de la oferta disponible.
+RC-C04,RF-32,Se añade información atribuida sobre seguridad. No se garantiza la seguridad del sector.
+RC-C05,RF-05,"Las normas de convivencia forman parte de la ficha, sin un requisito duplicado."
+RC-C06,RF-33,Se añade un medio de contacto autorizado.
+RC-C07,"RF-14, RF-15, RF-34","Se conservan registro y comprobante, y se añade la confirmación consultable por el arrendatario."
+RC-C08,RF-17,Se mantiene una sola función de recordatorios.
+RC-C09,"RF-16, RF-20, RF-35","Se distinguen valores pendientes, cálculo y consulta del desglose."
+RC-C10,"RF-21, RF-36",Se añade confirmación al reporte ya registrado.
+RC-C11,"RF-23, RF-37",Se distinguen actualización del estado y consulta por el arrendatario.
+RC-C12,RF-24,Se conserva la programación de reparaciones existente.
