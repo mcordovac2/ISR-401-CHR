@@ -1,5 +1,4 @@
-
-\documentclass[11pt,a4paper]{article}
+\documentclass[10pt,a4paper]{article}
 
 % ==================================================
 % PAQUETES
@@ -43,21 +42,21 @@
 % ==================================================
 
 \geometry{
-    top=2.8cm,
-    bottom=2.6cm,
-    left=2.3cm,
-    right=2.3cm,
-    headheight=40pt,
-    headsep=18pt
+    top=2.15cm,
+    bottom=1.85cm,
+    left=1.8cm,
+    right=1.8cm,
+    headheight=30pt,
+    headsep=9pt
 }
 
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{6pt}
-\setlength{\tabcolsep}{5pt}
+\setlength{\parskip}{3pt}
+\setlength{\tabcolsep}{3pt}
 \setlength{\emergencystretch}{2em}
 
-\setstretch{1.15}
-\renewcommand{\arraystretch}{1.35}
+\setstretch{1.0}
+\renewcommand{\arraystretch}{1.05}
 
 \color{gristexto}
 
@@ -93,9 +92,9 @@
     {0.5em}
     {}
 
-\titlespacing*{\section}{0pt}{20pt}{12pt}
-\titlespacing*{\subsection}{0pt}{14pt}{6pt}
-\titlespacing*{\subsubsection}{0pt}{10pt}{4pt}
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+\titlespacing*{\subsection}{0pt}{7pt}{3pt}
+\titlespacing*{\subsubsection}{0pt}{5pt}{2pt}
 
 % ==================================================
 % ENCABEZADO Y PIE DE PÁGINA
@@ -303,59 +302,19 @@ Diciembre de 2026\par}
 \begingroup
 \small
 \setlength{\parskip}{0pt}
-\tableofcontents
+\setcounter{tocdepth}{1}\tableofcontents
 \endgroup
 
-\clearpage
+
 
 % ==================================================
 % 1. PLAN DE ELICITACIÓN
 % ==================================================
 
+
 \section{Plan de elicitación}
-
-\subsection{Contexto del caso de estudio}
-
-El caso de estudio corresponde a la gestión de
-arriendos y residencias estudiantiles ubicadas
-en los alrededores de la Universidad Técnica
-Estatal de Quevedo.
-
-El dominio comprende las actividades relacionadas
-con la administración de habitaciones, los
-acuerdos de arrendamiento, el control de pagos,
-los servicios básicos, la comunicación entre
-las partes interesadas y la atención de
-solicitudes de mantenimiento.
-
-La práctica experimental da continuidad a la
-planificación desarrollada en FORM-TL-02,
-orientando la aplicación de las técnicas de
-elicitación hacia la participación de personas
-reales relacionadas con el dominio.
-
-\subsection{Objetivo de la elicitación}
-
-Identificar las necesidades, dificultades,
-procesos y expectativas de las partes interesadas
-relacionadas con la gestión de arriendos y
-residencias estudiantiles, mediante técnicas de
-elicitación que permitan obtener requisitos
-candidatos respaldados por fuentes verificables.
-
-% --------------------------------------------------
-% Ajustes respecto a FORM-TL-02
-% --------------------------------------------------
-
+El PFC aborda la gestión de arriendos estudiantiles alrededor de la UTEQ. El objetivo es identificar necesidades, restricciones y reglas del dominio con evidencia de campo, siguiendo los principios de elicitación de IREB \cite{ireb2022} y Pohl \cite{pohl2025}.
 \subsection{Ajustes respecto a FORM-TL-02}
-
-El plan de elicitación se ajusta considerando
-las limitaciones identificadas durante la
-actividad formativa. Los cambios se orientan
-a mejorar la formulación de las preguntas,
-la participación de personas reales y el
-registro de la información obtenida.
-
 \begin{table}[H]
 \centering
 \caption{Ajustes del plan de elicitación}
@@ -410,252 +369,11 @@ restringido de evidencias originales.\\
 
 \end{tabularx}
 \end{table}
-
-Los ajustes planteados buscan mejorar la
-fiabilidad de la información recopilada,
-evitar el condicionamiento de las respuestas
-y garantizar la trazabilidad entre las
-evidencias de campo y los requisitos
-candidatos.
-
-% --------------------------------------------------
-% Identificación de partes interesadas
-% --------------------------------------------------
-
-\subsection{Identificación de partes interesadas}
-
-La identificación de las partes interesadas
-considera tres perspectivas del dominio:
-la administración de los arriendos, el uso de
-las residencias y la atención de necesidades
-de mantenimiento.
-
-\begin{table}[H]
-\centering
-\caption{Identificación preliminar de partes interesadas}
-\label{tab:interesados}
-
-\small
-
-\begin{tabularx}{\linewidth}{
-    >{\raggedright\arraybackslash}p{1.3cm}
-    >{\raggedright\arraybackslash}p{3cm}
-    Y
-    >{\raggedright\arraybackslash}p{2.6cm}
-}
-
-\encabezadotabla
-\thd{ID} &
-\thd{Rol} &
-\thd{Interés preliminar} &
-\thd{Cobertura}\\
-
-\rowcolor{verdeclaro}
-PI-01 &
-Propietaria &
-Administración de habitaciones, contratos,
-pagos y servicios básicos. &
-Entrevistada\\
-
-PI-02 &
-Estudiante arrendatario &
-Condiciones de arrendamiento, pagos,
-disponibilidad y comunicación. &
-No entrevistado\\
-
-\rowcolor{verdeclaro}
-PI-03 &
-Encargado de mantenimiento &
-Coordinación de reparaciones y atención
-de incidencias. &
-No entrevistado\\
-
-\bottomrule
-
-\end{tabularx}
-\end{table}
-
-Aunque únicamente se realizó la entrevista
-correspondiente a PI-01, los demás roles se
-mantienen dentro del análisis del dominio
-debido a su relación con los procesos del
-sistema propuesto.
-
-Los intereses de PI-02 y PI-03 constituyen
-una caracterización preliminar pendiente de
-validación directa. La información de PI-01
-aporta la perspectiva de la propietaria,
-pero no sustituye la consulta directa a
-los demás actores.
-
-% --------------------------------------------------
-% Técnicas e instrumentos
-% --------------------------------------------------
-
-\subsection{Técnicas e instrumentos}
-
-Las técnicas seleccionadas permiten abordar
-el caso de estudio desde distintas perspectivas
-y contrastar la información obtenida mediante
-los instrumentos de recolección.
-
-\begin{table}[H]
-\centering
-\caption{Técnicas e instrumentos seleccionados}
-\label{tab:tecnicas}
-
-\small
-
-\begin{tabularx}{\linewidth}{
-    >{\raggedright\arraybackslash}p{3.1cm}
-    Y
-    Y
-}
-
-\encabezadotabla
-\thd{Técnica} &
-\thd{Instrumento} &
-\thd{Propósito}\\
-
-\rowcolor{verdeclaro}
-Entrevista semiestructurada &
-Guion semiestructurado PI-01. &
-Identificar procesos, dificultades
-y necesidades del dominio.\\
-
-Cuestionario &
-Formulario dirigido a personas
-relacionadas con el arrendamiento
-estudiantil. &
-Contrastar y ampliar la información
-obtenida mediante la entrevista PI-01.\\
-
-\rowcolor{verdeclaro}
-Modelo Kano &
-Cuestionario funcional y disfuncional. &
-Determinar la percepción de los
-participantes respecto a las
-características propuestas.\\
-
-\bottomrule
-
-\end{tabularx}
-\end{table}
-
-% --------------------------------------------------
-% Entrevista semiestructurada
-% --------------------------------------------------
-
-\subsubsection{Entrevista semiestructurada}
-
-El 5 de diciembre de 2026 se realizó la entrevista
-PI-01 a una propietaria de arriendos estudiantiles.
-
-La entrevista fue desarrollada conjuntamente por
-Córdova Carreño Mayra Lucila y Naranjo Flores
-Anderson Jeampiere, utilizando el guion
-semiestructurado elaborado durante la etapa
-de planificación.
-
-La participación fue voluntaria y se obtuvo
-el consentimiento informado firmado.
-
-La entrevista tuvo una duración de 18 minutos
-y 45 segundos. Su grabación se conserva como
-evidencia original bajo acceso restringido.
-
-Naranjo Flores Anderson Jeampiere realizó
-el procesamiento y la anonimización de la
-transcripción, cuya revisión se efectuó
-conjuntamente con Córdova Carreño Mayra Lucila.
-
-Los guiones y formatos de consentimiento
-elaborados para otros perfiles se conservan
-como instrumentos de planificación que no
-fueron aplicados.
-
-% --------------------------------------------------
-% Cuestionario complementario
-% --------------------------------------------------
-
-\subsubsection{Cuestionario complementario}
-
-Se seleccionó el cuestionario como segunda
-técnica de elicitación, con una participación
-mínima prevista de quince personas relacionadas
-con el dominio de los arriendos estudiantiles.
-
-Su propósito es contrastar las necesidades
-identificadas en la entrevista y reconocer
-dificultades comunes entre los participantes.
-
-Se conservaron 23 registros con consentimiento
-en formato CSV anonimizado. Ocho participantes
-declararon experiencia de arriendo o búsqueda
-de alojamiento. Los resultados se utilizaron
-para el análisis y la trazabilidad de los
-requisitos candidatos.
-
-El responsable de la aplicación y procesamiento
-del cuestionario complementario es Herrera Morán
-Gilmar Javier.
-
-% --------------------------------------------------
-% Modelo Kano
-% --------------------------------------------------
-
-\subsubsection{Aplicación del modelo Kano}
-
-El modelo Kano se utilizó como instrumento
-complementario de análisis y priorización.
-
-Se evaluaron seis características
-mediante pares de preguntas funcionales y
-disfuncionales.
-
-Las seis características evaluadas se seleccionaron
-a partir de las necesidades identificadas
-durante la elicitación.
-
-Los resultados se utilizaron para complementar
-y contrastar la propuesta de priorización
-mediante MoSCoW.
-
-La aplicación y procesamiento de este instrumento
-corresponde a Herrera Morán Gilmar Javier.
-
-% --------------------------------------------------
-% Cronograma
-% --------------------------------------------------
-
-\subsection{Cronograma de elicitación y análisis}
-
-El cronograma organiza las actividades de
-preparación, aplicación de instrumentos,
-procesamiento de evidencias y análisis de
-requisitos, considerando la distribución
-actualizada de responsabilidades entre los
-integrantes del equipo CHR.
-
-El 5 de diciembre de 2026 se incorporó
-Naranjo Flores Anderson Jeampiere al equipo,
-debido al retiro de la asignatura de los
-dos integrantes de su grupo anterior.
-
-Tras la actualización de la conformación
-del equipo CHR, las actividades pendientes
-se redistribuyeron entre Córdova, Herrera
-y Naranjo, conservando la autoría de los
-aportes efectuados con anterioridad.
-
-El cronograma distingue las actividades
-realizadas de aquellas previstas para el
-cierre de la práctica experimental.
-
-\begingroup
-\small
-
-\begin{longtable}{
+\subsection{Técnicas, actores y ejecución}
+Se planificaron entrevistas semiestructuradas a propietaria, estudiante y personal de mantenimiento. Solo se ejecutó PI-01. Se aplicaron además el cuestionario complementario y el instrumento funcional-disfuncional Kano; no se presentan los guiones PI-02 y PI-03 como entrevistas realizadas.
+\subsection{Cronograma y responsabilidades}
+El 3 de diciembre se diseñaron los instrumentos y el plan (Mayra). El 5 de diciembre se ejecutó PI-01 (Mayra y Anderson), se procesaron cuestionarios y Kano (Gilmar) y se desarrollaron los análisis de requisitos (Anderson), partes interesadas (Mayra) y modelo conceptual (Gilmar). La incorporación de Anderson el 5 de diciembre motivó la redistribución de actividades pendientes. El historial de GitHub conserva las fechas y aportes efectivos; no se presupone que las tareas previstas se completaron antes del cierre.
+\small\begin{longtable}{
     >{\raggedright\arraybackslash}p{2.2cm}
     >{\raggedright\arraybackslash}p{8.5cm}
     >{\raggedright\arraybackslash}p{3.2cm}
@@ -786,43 +504,9 @@ Equipo CHR\\
 
 \bottomrule
 
-\end{longtable}
-
-\endgroup
-
-La distribución de actividades permite
-organizar el trabajo colaborativo y establecer
-las dependencias entre las etapas de
-elicitación, análisis, priorización y modelado.
-
-Las contribuciones individuales se documentan
-mediante los registros de commits realizados
-por los integrantes en el repositorio GitHub.
-
-% ==================================================
-% 2. EVIDENCIAS DE ELICITACIÓN
-% ==================================================
-
+\end{longtable}\normalsize
 \section{Evidencias de elicitación}
-
-\subsection{Entrevista PI-01: propietaria}
-
-La entrevista semiestructurada constituye
-la evidencia principal de la aplicación
-de las técnicas de elicitación en el
-caso de estudio.
-
-Su propósito fue conocer la experiencia
-de una propietaria relacionada con la
-administración de habitaciones y residencias
-estudiantiles, identificando los procesos
-actuales y las necesidades existentes
-desde su perspectiva.
-
-Para su ejecución se utilizó el guion
-PI-01 y se obtuvo el consentimiento
-informado firmado de la participante.
-
+\subsection{Entrevista PI-01}
 \begin{table}[H]
 \centering
 \caption{Registro general de la entrevista PI-01}
@@ -879,459 +563,20 @@ Entrevista realizada\\
 
 \end{tabularx}
 \end{table}
-
-% --------------------------------------------------
-% Procesamiento de información
-% --------------------------------------------------
-
-\subsection{Procesamiento de la entrevista}
-
-El procesamiento de la información obtenida
-mediante la entrevista PI-01 comprende
-la revisión de la grabación original,
-la transcripción de las respuestas y la
-anonimización de los datos personales
-de la participante.
-
-La transcripción fue incorporada al
-repositorio GitHub en formato LaTeX
-y en su correspondiente versión
-compilada en PDF.
-
-Posteriormente se efectuó una revisión
-conjunta del contenido con el propósito
-de conservar la correspondencia entre
-las respuestas registradas y la información
-proporcionada durante la entrevista.
-
-La transcripción servirá como fuente
-para la identificación, clasificación
-y trazabilidad de los requisitos candidatos.
-
-% --------------------------------------------------
-% Registro y custodia
-% --------------------------------------------------
-
-\subsection{Registro y custodia de evidencias}
-
-Las evidencias originales que contienen
-información personal se conservan en una
-carpeta institucional privada de Google Drive,
-denominada:
-
-\begin{center}
-    {\color{verdeoscuro}\bfseries
-    GA-PE-02-SUM-CHR}
-\end{center}
-
-Dentro de esta carpeta se encuentra el
-directorio correspondiente a la entrevista
-realizada:
-
-\begin{center}
-    \texttt{01-PI-01-PROPIETARIA}
-\end{center}
-
-El acceso a las evidencias originales
-se mantiene restringido a los integrantes
-autorizados del equipo y al docente
-responsable de la asignatura.
-
-\begin{table}[H]
-\centering
-\caption{Evidencias originales de PI-01}
-\label{tab:evidenciasPI01}
-
-\small
-
-\begin{tabularx}{\linewidth}{
-    >{\raggedright\arraybackslash}p{1.5cm}
-    Y
-    >{\raggedright\arraybackslash}p{3cm}
-}
-
-\encabezadotabla
-\thd{ID} &
-\thd{Archivo} &
-\thd{Acceso}\\
-
-\rowcolor{verdeclaro}
-EV-01 &
-\texttt{PI-01\_Entrevista\_Propietaria\_}
-\newline
-\texttt{2026-12-05.mp4} &
-Restringido\\
-
-EV-02 &
-\texttt{PI-01\_Consentimiento\_Firmado.pdf} &
-Restringido\\
-
-\bottomrule
-
-\end{tabularx}
-\end{table}
-
-% --------------------------------------------------
-% Integridad de las evidencias
-% --------------------------------------------------
-
-\subsection{Verificación de integridad}
-
-Con la finalidad de disponer de un mecanismo
-de comprobación de integridad de los archivos
-originales, se generaron códigos SHA-256
-mediante Windows PowerShell.
-
-El procedimiento se realizó utilizando el
-comando \texttt{Get-FileHash} con el algoritmo
-SHA256.
-
-Los códigos obtenidos fueron incorporados
-al manifiesto de evidencias del repositorio,
-junto con los nombres de los archivos,
-las fechas y la duración correspondiente.
-
-Estos registros permiten comprobar si
-los archivos conservados han sufrido
-modificaciones respecto de las copias
-utilizadas para generar los códigos.
-
-% --------------------------------------------------
-% Documentación disponible
-% --------------------------------------------------
-
-\subsection{Documentación disponible en GitHub}
-
-Los instrumentos empleados y los documentos
-anonimizados se encuentran disponibles en
-el directorio \texttt{PE-U2/evidencias/}
-del repositorio académico ISR-401-CHR.
-
-\begin{table}[H]
-\centering
-\caption{Documentación asociada a la entrevista PI-01}
-\label{tab:documentacionPI01}
-
-\small
-
-\begin{tabularx}{\linewidth}{
-    >{\raggedright\arraybackslash}p{1.5cm}
-    Y
-    >{\raggedright\arraybackslash}p{2.5cm}
-}
-
-\encabezadotabla
-\thd{ID} &
-\thd{Documento} &
-\thd{Formato}\\
-
-\rowcolor{verdeclaro}
-DOC-01 &
-\href{https://github.com/mcordovac2/ISR-401-CHR/blob/main/PE-U2/evidencias/guion_PI-01.tex}
-{Guion de entrevista PI-01} &
-LaTeX\\
-
-DOC-02 &
-\href{https://github.com/mcordovac2/ISR-401-CHR/blob/main/PE-U2/evidencias/guion_PI_01.pdf}
-{Guion de entrevista compilado} &
-PDF\\
-
-\rowcolor{verdeclaro}
-DOC-03 &
-\href{https://github.com/mcordovac2/ISR-401-CHR/blob/main/PE-U2/evidencias/consentimiento_PI_01.pdf}
-{Formato de consentimiento informado} &
-PDF\\
-
-DOC-04 &
-\href{https://github.com/mcordovac2/ISR-401-CHR/blob/main/PE-U2/evidencias/transcripcion_PI-01.tex}
-{Transcripción anonimizada PI-01} &
-LaTeX\\
-
-\rowcolor{verdeclaro}
-DOC-05 &
-\href{https://github.com/mcordovac2/ISR-401-CHR/blob/main/PE-U2/evidencias/transcripcion_PI_01.pdf}
-{Transcripción anonimizada compilada} &
-PDF\\
-
-DOC-06 &
-\href{https://github.com/mcordovac2/ISR-401-CHR/blob/main/PE-U2/evidencias/MANIFIESTO.md}
-{Manifiesto de evidencias} &
-Markdown\\
-
-\bottomrule
-
-\end{tabularx}
-\end{table}
-
-La documentación publicada no incluye
-los consentimientos firmados ni las
-grabaciones originales, debido a que
-estos archivos contienen información
-de acceso restringido.
-
-% --------------------------------------------------
-% Protección de datos
-% --------------------------------------------------
-
-\subsection{Protección de datos y confidencialidad}
-
-La identidad de la participante se protege
-mediante el código PI-01 en los documentos
-académicos y en la transcripción incorporada
-al repositorio.
-
-El consentimiento informado firmado y la
-grabación original se conservan únicamente
-en el espacio institucional de acceso
-restringido.
-
-Esta separación permite mantener la
-disponibilidad de las evidencias para
-su revisión académica sin exponer
-innecesariamente los datos personales
-de la participante.
-
-% --------------------------------------------------
-% Limitaciones
-% --------------------------------------------------
-
-\subsection{Limitaciones de la elicitación}
-
-La cobertura obtenida mediante entrevistas
-se limita a la participación directa de
-una propietaria de arriendos estudiantiles.
-
-Durante la práctica experimental no se
-realizaron las entrevistas inicialmente
-previstas para el estudiante arrendatario
-y el encargado de mantenimiento.
-
-Por consiguiente, no se alcanzó el mínimo
-de tres entrevistas con roles distintos
-establecido en la rúbrica de evaluación.
-
-Los instrumentos preparados para estos
-perfiles se conservan como parte de la
-planificación, pero no se consideran
-evidencias de entrevistas ejecutadas.
-
-El cuestionario complementario amplió la información
-disponible con 23 registros con consentimiento,
-ocho de participantes con experiencia o búsqueda
-de alojamiento. Sus resultados no sustituyen
-las entrevistas pendientes a los otros roles.
-
-Los hallazgos derivados de PI-01 deberán
-interpretarse considerando la perspectiva
-de la participante y no generalizarse
-a todos los actores del dominio sin
-evidencia adicional.
-
-
-
-% --------------------------------------------------
-% Resultados del cuestionario complementario
-% --------------------------------------------------
-
-\subsection{Cuestionario complementario: aplicación y resultados}
-
-El cuestionario se administró mediante Google Forms,
-con participación voluntaria y anónima, para
-identificar necesidades, experiencias y dificultades
-en la búsqueda, contratación y gestión de arriendos
-estudiantiles en los alrededores de la UTEQ.
-El instrumento está disponible en
-\href{https://docs.google.com/forms/d/e/1FAIpQLSelY4ZGml9mPGIBUBnN85CwGl-L2P-m2L96QMGUXD1BSLhLZw/viewform}{este enlace}.
-
-Antes del análisis se eliminan las marcas temporales
-y los datos identificativos, y se descartan las
-respuestas sin consentimiento o vacías. Las respuestas
-anonimizadas se conservan en
-\texttt{datos/respuestas\_cuestionario.csv}.
-
-\IfFileExists{resultados/cuestionario.tex}
-{\input{resultados/cuestionario.tex}}
-{\textbf{[PENDIENTE: resultados del cuestionario.]}}
-
-\subsubsection{Limitaciones del cuestionario}
-
-La muestra es de conveniencia y pequeña. Quince de las
-23 personas declararon no tener experiencia ni estar
-buscando alojamiento, aunque varias respondieron sobre
-pagos y reparaciones; esas respuestas pueden reflejar
-percepciones y no vivencias. La opción de experiencia
-no incluye el perfil de propietario. Los resultados
-no deben generalizarse.
-
-\subsubsection{Requisitos candidatos del cuestionario}
-
-\IfFileExists{resultados/requisitos_cuestionario.tex}
-{\input{resultados/requisitos_cuestionario.tex}}
-{\textbf{[PENDIENTE: requisitos candidatos, con pregunta de origen y frecuencia observada.]}}
-
-% ==================================================
-% 3. ANÁLISIS DE PARTES INTERESADAS
-% ==================================================
-
+La grabación y el consentimiento firmado se conservan en Drive institucional restringido. La transcripción anonimizada, su guion y los códigos SHA-256 se encuentran documentados en el \href{https://github.com/mcordovac2/ISR-401-CHR/blob/main/PE-U2/evidencias/MANIFIESTO.md}{manifiesto de evidencias}. Los originales no se publican. La entrevista revela dispersión de registros, dificultades de pagos, disponibilidad, servicios y reparaciones; los intervalos de la transcripción se mantienen en el catálogo trazable.
+\subsection{Cuestionario complementario}
+Se obtuvieron 23 respuestas voluntarias mediante Google Forms; ocho participantes declararon experiencia o búsqueda de alojamiento y quince no. La muestra de conveniencia no admite generalización. Se preservan los datos anonimizados en \path{datos/respuestas_cuestionario.csv} y el informe completo en \href{https://github.com/mcordovac2/ISR-401-CHR/blob/main/PE-U2/evidencias/resultados_cuestionario.pdf}{resultados del cuestionario}. Las frecuencias relevantes se conservan en el catálogo y la tabla de consolidación.
+\begin{table}[H]\centering\small\caption{Importancia de cada aspecto, escala 1 a 4 (C14)}\begin{tabular}{p{7cm}rrr}\toprule Aspecto & n & Media & Valor 3 o 4\\\midrule
+Consultar habitaciones disponibles & 22 & 2.73 & 14\\
+Conocer los precios y condiciones & 19 & 2.79 & 13\\
+Consultar el historial de pagos & 19 & 2.79 & 12\\
+Conocer las fechas de vencimiento & 20 & 2.85 & 12\\
+Reportar problemas de mantenimiento & 17 & 2.94 & 12\\
+Comunicarse con el propietario & 19 & 2.74 & 11\\
+\bottomrule\end{tabular}\end{table}
+Las celdas vacías o con dos valores se excluyeron únicamente del aspecto afectado. Los gráficos C07, C10, C13 y C14 se conservan en el directorio \path{resultados/}.
 \section{Análisis actualizado de partes interesadas}
-
-\subsection{Identificación y caracterización}
-
-A partir de la entrevista PI-01 se actualizó la
-identificación de las partes interesadas del
-Sistema de Gestión de Arriendos y Residencias
-Estudiantiles.
-
-El análisis considera la participación de cada
-actor en los procesos del dominio, su capacidad
-de decisión, sus necesidades y su relación
-con el sistema propuesto.
-
-\subsubsection{PI-01 --- Propietaria}
-
-La participante cuenta con aproximadamente
-ocho años de experiencia en el arrendamiento
-de habitaciones. Actualmente administra dos
-propiedades que suman alrededor de diez
-habitaciones, ocupadas principalmente por
-estudiantes universitarios.
-
-La administración se realiza mediante
-cuadernos, contratos físicos, fotografías
-y conversaciones de WhatsApp, lo que ocasiona
-una dispersión de la información.
-
-Entre sus principales necesidades se identificaron:
-
-\begin{itemize}[leftmargin=1.5em,itemsep=3pt]
-    \item Centralización de la información
-    de propiedades, habitaciones y arrendatarios.
-
-    \item Control de pagos realizados y pendientes.
-
-    \item Actualización de la disponibilidad
-    de habitaciones.
-
-    \item Seguimiento de las fechas de
-    vencimiento de contratos.
-
-    \item Registro y seguimiento de reportes
-    de daños.
-
-    \item Automatización de recordatorios de pago.
-
-    \item Consulta del historial de arrendatarios.
-
-    \item Organización de la comunicación
-    y de los incidentes de convivencia.
-\end{itemize}
-
-La propietaria constituye una fuente directa
-de información y posee un alto nivel de
-influencia sobre las decisiones relacionadas
-con la administración de los arriendos.
-
-\textbf{Fuente:} Entrevista PI-01,
-minutos 01:03--04:38 y 15:00--18:29.
-
-\subsubsection{PI-02 --- Estudiante arrendatario}
-
-El estudiante arrendatario representa al
-usuario que contrata y utiliza los servicios
-de alojamiento estudiantil.
-
-De acuerdo con la información proporcionada
-por PI-01, los estudiantes participan en
-la búsqueda de habitaciones, coordinación
-de visitas, acuerdos de arrendamiento,
-realización de pagos y comunicación de
-incidencias.
-
-Se identifican preliminarmente las siguientes
-necesidades:
-
-\begin{itemize}[leftmargin=1.5em,itemsep=3pt]
-    \item Consultar habitaciones disponibles
-    y sus condiciones de arrendamiento.
-
-    \item Conocer los valores correspondientes
-    al arriendo y los servicios básicos.
-
-    \item Disponer de información confiable
-    sobre los pagos realizados.
-
-    \item Reportar daños y consultar el
-    avance de su atención.
-
-    \item Coordinar visitas y reparaciones
-    considerando sus horarios académicos.
-
-    \item Recibir comunicaciones relacionadas
-    con su alojamiento.
-\end{itemize}
-
-Estas necesidades se identificaron de manera
-indirecta a partir del testimonio de la
-propietaria y requieren contrastarse con
-información proporcionada directamente por
-los estudiantes.
-
-\textbf{Fuente indirecta:} Entrevista PI-01,
-minutos 01:49--02:15, 05:06--07:16,
-09:11--11:35 y 12:35--14:19.
-
-\subsubsection{PI-03 --- Personal de mantenimiento}
-
-El personal de mantenimiento comprende a
-las personas encargadas de realizar
-reparaciones y atender problemas relacionados
-con las condiciones físicas de las
-habitaciones y propiedades.
-
-La entrevista permitió identificar que las
-reparaciones pueden ser realizadas por la
-propietaria, personas de confianza o
-técnicos externos, dependiendo de la
-complejidad del daño.
-
-Sus necesidades preliminares comprenden:
-
-\begin{itemize}[leftmargin=1.5em,itemsep=3pt]
-    \item Conocer la descripción y ubicación
-    de los daños reportados.
-
-    \item Identificar las reparaciones
-    pendientes y su nivel de urgencia.
-
-    \item Coordinar horarios de atención.
-
-    \item Registrar las reparaciones realizadas.
-
-    \item Consultar antecedentes de
-    mantenimiento cuando corresponda.
-\end{itemize}
-
-La caracterización de este actor se realiza
-de manera indirecta, debido a que no se
-ejecutó la entrevista correspondiente
-al personal de mantenimiento.
-
-\textbf{Fuente indirecta:} Entrevista PI-01,
-minutos 12:35--14:52.
-
-% --------------------------------------------------
-% Matriz de poder e interés
-% --------------------------------------------------
-
-\subsection{Matriz de poder e interés}
-
-La clasificación de las partes interesadas
-considera dos dimensiones: el poder, entendido
-como la capacidad de influir en las decisiones
-del proyecto, y el interés, relacionado con
-el grado de afectación y participación en
-los procesos del sistema.
-
+\subsection{Caracterización y matriz de poder e interés}
 \begin{table}[H]
 \centering
 \caption{Matriz de poder e interés}
@@ -1379,9 +624,7 @@ los procesos de reparación.\\
 
 \end{tabularx}
 \end{table}
-
-\subsubsection{Representación de la matriz}
-
+La propietaria gestiona habitaciones, pagos y acuerdos, por lo que tiene poder e interés altos. El estudiante requiere información fiable, comprobantes y seguimiento de daños; su poder individual es bajo, pero su interés alto. El personal de mantenimiento coordina reparaciones y tiene poder bajo e interés medio. Los dos últimos perfiles se caracterizan indirectamente y requieren validación directa.
 \begin{figure}[H]
 \centering
 
@@ -1410,7 +653,7 @@ Sin actores identificados. &
 \cellcolor{verdeacento!40}
 \textbf{Gestionar de cerca}
 
-PI-01 --- Propietaria.\\[15pt]
+PI-01 --- Propietaria.\\[5pt]
 
 \cellcolor{verdeclaro}
 \textbf{Bajo} &
@@ -1426,7 +669,7 @@ entre cuadrantes. &
 \cellcolor{verdeclaro}
 \textbf{Mantener informado}
 
-PI-02 --- Estudiante arrendatario.\\[15pt]
+PI-02 --- Estudiante arrendatario.\\[5pt]
 
 \end{tabularx}
 
@@ -1436,86 +679,8 @@ de poder e interés}
 \label{fig:matrizinteres}
 
 \end{figure}
-
-La clasificación corresponde a una valoración
-preliminar realizada por el equipo a partir
-de las funciones de cada actor y la información
-obtenida durante la elicitación.
-
-Los niveles asignados a PI-02 y PI-03
-deberán revisarse cuando se disponga
-de evidencia directa de dichos actores.
-
-% --------------------------------------------------
-% Justificación de la clasificación
-% --------------------------------------------------
-
-\subsection{Justificación de la clasificación}
-
-\begin{table}[H]
-\centering
-\caption{Justificación del poder e interés}
-\label{tab:justificacioninteres}
-
-\small
-
-\begin{tabularx}{\linewidth}{
-    p{1.3cm}
-    Y
-    Y
-}
-
-\encabezadotabla
-\thd{ID} &
-\thd{Justificación del poder} &
-\thd{Justificación del interés}\\
-
-\rowcolor{verdeclaro}
-PI-01 &
-Administra las propiedades, establece
-las condiciones de arrendamiento
-y coordina pagos y reparaciones. &
-El sistema afecta directamente
-sus actividades administrativas
-cotidianas.\\
-
-PI-02 &
-No controla las decisiones generales
-de administración de las propiedades. &
-Utiliza los servicios de alojamiento
-y participa en los procesos de pago,
-comunicación y reporte de daños.\\
-
-\rowcolor{verdeclaro}
-PI-03 &
-Su participación se concentra en
-la ejecución de trabajos de
-mantenimiento. &
-Se beneficia de una coordinación
-adecuada de reparaciones, aunque
-no interviene en todos los procesos
-del sistema.\\
-
-\bottomrule
-
-\end{tabularx}
-\end{table}
-
-% --------------------------------------------------
-% Cambios después de la elicitación
-% --------------------------------------------------
-
-\subsection{Cambios identificados después
-de la elicitación}
-
-La entrevista PI-01 permitió ampliar y
-precisar la caracterización inicial de
-las partes interesadas realizada durante
-FORM-TL-02.
-
-\begingroup
-\small
-
+\subsection{Cambios identificados después de la entrevista}
+{\small
 \begin{longtable}{
     >{\raggedright\arraybackslash}p{2.6cm}
     >{\raggedright\arraybackslash}p{4cm}
@@ -1629,112 +794,9 @@ PI-01
 \bottomrule
 
 \end{longtable}
-
-\endgroup
-
-Los hallazgos permiten reconocer necesidades
-que requieren mayor detalle durante la
-especificación de requisitos, especialmente
-aquellas relacionadas con el control de pagos,
-la disponibilidad de habitaciones y el
-seguimiento de solicitudes de mantenimiento.
-
-% --------------------------------------------------
-% Estrategias de involucramiento
-% --------------------------------------------------
-
-\subsection{Estrategias de involucramiento}
-
-\begin{table}[H]
-\centering
-\caption{Estrategias de participación
-de las partes interesadas}
-
-\small
-
-\begin{tabularx}{\linewidth}{
-    p{1.2cm}
-    Y
-    Y
 }
-
-\encabezadotabla
-\thd{ID} &
-\thd{Estrategia} &
-\thd{Propósito}\\
-
-\rowcolor{verdeclaro}
-PI-01 &
-Entrevistas, revisión de requisitos
-y validación de prototipos. &
-Confirmar las necesidades
-administrativas y las prioridades
-del sistema.\\
-
-PI-02 &
-Cuestionarios, consultas y
-validación de interfaces
-del usuario. &
-Identificar las expectativas
-de los estudiantes y contrastar
-las necesidades obtenidas
-indirectamente.\\
-
-\rowcolor{verdeclaro}
-PI-03 &
-Consultas específicas y
-revisión de los procesos
-de mantenimiento. &
-Validar el flujo de atención
-de incidencias y la información
-necesaria para realizar
-reparaciones.\\
-
-\bottomrule
-
-\end{tabularx}
-
-\end{table}
-
-Las estrategias descritas constituyen
-propuestas de participación para las
-siguientes etapas del proyecto.
-
-% --------------------------------------------------
-% Alcance de la validación
-% --------------------------------------------------
-
-\subsection{Alcance y limitaciones
-del análisis}
-
-La actualización de las partes interesadas
-se sustenta principalmente en la entrevista
-realizada a PI-01.
-
-La perspectiva de la propietaria permitió
-identificar necesidades relacionadas con
-los tres actores del dominio. Sin embargo,
-los hallazgos indirectos no sustituyen
-la participación directa de los estudiantes
-arrendatarios y del personal de mantenimiento.
-
-Por esta razón, la caracterización de PI-02
-y PI-03 se considera preliminar y sujeta
-a posteriores actividades de validación.
-
-La documentación mantiene una distinción
-entre información obtenida directamente,
-necesidades inferidas y propuestas de
-involucramiento futuro, con el propósito
-de preservar la trazabilidad y la
-fiabilidad del análisis.
-
-
-% ==================================================
-% 4. REQUISITOS CANDIDATOS
-% Aporte integrado
-% ==================================================
-
+\subsection{Estrategias de involucramiento}
+Gestionar de cerca a la propietaria mediante revisión de reglas y prioridades; consultar a estudiantes sobre disponibilidad, pagos y seguimiento; involucrar al personal de mantenimiento para validar responsabilidades y estados. La evidencia disponible no sustituye las entrevistas pendientes.
 \section{Requisitos candidatos, clasificación y trazabilidad}
 \subsection{Fuentes de la consolidación}
 El catálogo integra la entrevista PI-01, los candidatos del cuestionario complementario y las seis características evaluadas con Kano. La entrevista aporta la perspectiva de la propietaria. El cuestionario y Kano añaden necesidades y valoraciones de los participantes, sin sustituir las entrevistas de otros roles.
@@ -2084,18 +1146,7 @@ $CS^{-}=-(O+M)/(A+O+M+I)$.
 
 \subsection{Resultados}
 
-\IfFileExists{resultados/kano.tex}
-{\input{resultados/kano.tex}}
-{\textbf{[PENDIENTE: resultados de la evaluación Kano.]}}
-
-\IfFileExists{resultados/kano_interpretacion.tex}
-{\input{resultados/kano_interpretacion.tex}}
-{}
-
-% ==================================================
-% 7. MODELO CONCEPTUAL DEL DOMINIO
-% ==================================================
-
+Las frecuencias y coeficientes se presentan en la Tabla~\ref{tab:kano-contraste} y el contraste anterior. El detalle y gráfico se conservan en \href{https://github.com/mcordovac2/ISR-401-CHR/blob/main/PE-U2/evidencias/resultados_kano.pdf}{el informe Kano}.
 \section{Modelo conceptual del dominio}
 
 El modelo representa los conceptos del dominio, sus
@@ -2107,7 +1158,7 @@ El archivo editable es
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=\linewidth]{modelos/modelo_conceptual.png}
+\includegraphics[width=\linewidth,height=0.55\textheight,keepaspectratio]{modelos/modelo_conceptual.png}
 \caption{Modelo conceptual del dominio}
 \label{fig:modelo}
 \end{figure}
