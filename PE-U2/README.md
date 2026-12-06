@@ -145,35 +145,38 @@ gestión de evidencias e integración del informe final.**
 - Compilación de los documentos desarrollados.
 - Registro de las contribuciones individuales mediante commits.
 
+- Actualización del MANIFIESTO.md con las evidencias PI-01 y sus códigos SHA-256.
+- Actualización del análisis de partes interesadas y documentación de las limitaciones de la elicitación.
+- Incorporación de referencias bibliográficas al informe.
+- Preparación y entrega del PDF de una página en el SGA.
+
 #### Actividades pendientes
 
-- Actualizar el MANIFIESTO.md con las evidencias originales y sus códigos SHA-256.
-- Actualizar el análisis de las partes interesadas a partir de la información recopilada.
-- Documentar las limitaciones del proceso de elicitación.
+- Complementar el manifiesto con las evidencias del cuestionario y Kano, cuando corresponda.
 - Elaborar las conclusiones generales de la práctica experimental.
-- Consolidar las referencias bibliográficas utilizadas por el equipo.
+- Verificar y consolidar las referencias bibliográficas utilizadas por el equipo.
 - Integrar los aportes individuales en el informe principal.
 - Revisar el cumplimiento de los criterios de evaluación.
 - Verificar la compilación y reproducibilidad del informe final.
-- Preparar el documento PDF de una página para la entrega en el SGA.
+- Conservar la versión existente al cierre del SGA y distinguir las actualizaciones posteriores.
 
 ### 6.2. Herrera Morán Gilmar Javier
 
 **Responsable de la técnica complementaria de elicitación,
 análisis de Kano y modelado conceptual del dominio.**
 
-#### Actividades asignadas
+#### Actividades desarrolladas y aportes subidos al repositorio
 
 - Documentar en LaTeX el cuestionario complementario previamente elaborado.
 - Aplicar el cuestionario complementario a participantes reales.
-- Obtener al menos 15 respuestas reales y válidas.
+- Registrar 23 respuestas del cuestionario complementario; su procedencia y validez se sustentan en las evidencias de aplicación.
 - Procesar y analizar las respuestas obtenidas.
 - Elaborar tablas y representaciones gráficas de los resultados.
 - Documentar los resultados y evidencias del cuestionario.
 - Extraer requisitos candidatos de la técnica complementaria.
 - Identificar las fuentes correspondientes a los requisitos obtenidos.
 - Diseñar el cuestionario funcional-disfuncional de Kano.
-- Aplicar Kano a un mínimo de cinco características del sistema.
+- Evaluar seis características mediante Kano, con 16 respuestas registradas.
 - Procesar los resultados de la evaluación de Kano.
 - Elaborar la tabla de clasificación de características.
 - Generar los archivos CSV con las respuestas crudas anonimizadas.
@@ -181,9 +184,13 @@ análisis de Kano y modelado conceptual del dominio.**
 - Definir los atributos clave, asociaciones y multiplicidades.
 - Incorporar el archivo fuente editable del modelo conceptual.
 - Incorporar una representación gráfica del modelo conceptual.
-- Entregar los resultados de Kano y los requisitos candidatos a Anderson.
-- Incorporar los apartados correspondientes en el informe principal.
-- Registrar sus contribuciones mediante commits individuales.
+- Preparar los resultados de Kano y los requisitos candidatos para su consolidación por Anderson.
+- Incorporar archivos fuente, gráficos, datos y scripts de procesamiento al repositorio mediante commits individuales.
+
+#### Actividades de coordinación pendientes
+
+- Verificar con Anderson la trazabilidad y correspondencia de los requisitos con el modelo conceptual.
+- Confirmar la integración de sus apartados en la versión consolidada del informe.
 
 ### 6.3. Naranjo Flores Anderson Jeampiere
 
@@ -317,10 +324,22 @@ de arriendos y residencias estudiantiles.
 - **Responsable del diseño:** Córdova Carreño Mayra Lucila.
 - **Responsable de la aplicación y análisis:** Herrera Morán Gilmar Javier.
 - **Meta:** mínimo 15 respuestas reales y válidas.
+- **Respuestas registradas:** 23, con aceptación voluntaria consignada en el CSV.
+- **Estado:** archivos de aplicación y análisis incorporados al repositorio.
+
+#### Documentación disponible
+
+- [Cuestionario — LaTeX](evidencias/cuestionario.tex).
+- [Cuestionario — PDF](evidencias/cuestionario.pdf).
+- [Respuestas anonimizadas](datos/respuestas_cuestionario.csv).
+- [Resultados — LaTeX](evidencias/resultados_cuestionario.tex).
+- [Resultados — PDF](evidencias/resultados_cuestionario.pdf).
+- [Requisitos derivados](datos/requisitos_candidatos_cuestionario.csv).
+- [Tablas y gráficos](resultados/).
 
 ### 8.3. Modelo Kano
 
-El modelo Kano se utilizará para analizar las expectativas
+El modelo Kano fue utilizado para analizar las expectativas
 de los usuarios respecto de las características propuestas
 para el sistema.
 
@@ -329,6 +348,26 @@ priorización realizada mediante MoSCoW.
 
 - **Responsable:** Herrera Morán Gilmar Javier.
 - **Cantidad mínima:** cinco características evaluadas.
+- **Características evaluadas:** seis.
+- **Respuestas registradas:** 16, con aceptación voluntaria consignada en el CSV.
+- **Estado:** resultados y documentación incorporados.
+
+#### Documentación disponible
+
+- [Cuestionario Kano — LaTeX](evidencias/cuestionario_kano.tex).
+- [Cuestionario Kano — PDF](evidencias/cuestionario_kano.pdf).
+- [Respuestas Kano](datos/respuestas_kano.csv).
+- [Resultados Kano — LaTeX](evidencias/resultados_kano.tex).
+- [Resultados Kano — PDF](evidencias/resultados_kano.pdf).
+- [Interpretación](resultados/kano_interpretacion.tex).
+
+### 8.4. Modelo conceptual del dominio
+
+Gilmar incorporó el modelo conceptual, su representación gráfica y el script de generación. La correspondencia con el catálogo consolidado de requisitos se revisará durante la integración.
+
+- [Modelo editable](modelos/modelo_conceptual.drawio).
+- [Representación gráfica](modelos/modelo_conceptual.png).
+- [Script de generación](modelos/generar_modelo.py).
 
 ## 9. Productos entregables y criterios de evaluación
 
@@ -336,15 +375,15 @@ priorización realizada mediante MoSCoW.
 |---|---|---|
 | Informe de la práctica | 12 a 20 páginas de contenido | En desarrollo |
 | Entrevistas | 3 entrevistas a personas con roles distintos | 1 entrevista realizada |
-| Segunda técnica | 15 respuestas reales o Design Thinking con 4 participantes | Cuestionario complementario |
+| Segunda técnica | 15 respuestas reales o Design Thinking con 4 participantes | 23 respuestas registradas; análisis subido |
 | Requisitos | 25 requisitos clasificados y trazables | Por consolidar |
 | MoSCoW | Priorización justificada | Pendiente |
-| Kano | Evaluación de al menos 5 características | Pendiente |
-| Modelo conceptual | Mínimo 8 clases | Pendiente |
+| Kano | Evaluación de al menos 5 características | 6 características; resultados subidos |
+| Modelo conceptual | Archivos subidos |
 | Negociación | 2 conflictos reales con estrategias de resolución | Por analizar |
-| Referencias | 5 referencias IEEE, al menos 2 de los últimos 5 años | Por consolidar |
-| Manifiesto | Registro de evidencias con SHA-256 | En actualización |
-| Datos crudos | Mínimo 1 archivo CSV | Pendiente |
+| Referencias | 5 referencias IEEE, al menos 2 de los últimos 5 años | Incorporadas al informe; verificación final pendiente |
+| Manifiesto | Registro de evidencias con SHA-256 | PI-01 registrado; evidencias complementarias por revisar |
+| Datos crudos | Mínimo 1 archivo CSV | CSV del cuestionario y Kano subidos |
 | Documento final | PDF reproducible desde LaTeX | En desarrollo |
 
 La ejecución de una única entrevista representa una
@@ -354,14 +393,13 @@ establecido en la rúbrica.
 Los resultados del informe se fundamentarán únicamente
 en las evidencias efectivamente recopiladas.
 
-## 10. Estructura prevista del directorio
+## 10. Estructura actualizada del directorio
 
 ```text
 PE-U2/
 ├── README.md
 ├── main.tex
 ├── main.pdf
-├── referencias.bib
 ├── evidencias/
 │   ├── MANIFIESTO.md
 │   ├── guion_PI-01.tex
@@ -370,31 +408,37 @@ PE-U2/
 │   ├── consentimiento_PI_01.pdf
 │   ├── transcripcion_PI-01.tex
 │   ├── transcripcion_PI_01.pdf
-│   ├── cuestionario.tex
-│   ├── cuestionario.pdf
+│   ├── crear_formulario_kano.gs
+│   ├── resultados_kano.pdf
+│   ├── resultados_cuestionario.tex
+│   ├── resultados_kano.tex
 │   ├── resultados_cuestionario.pdf
+│   ├── cuestionario.tex
 │   ├── cuestionario_kano.tex
 │   ├── cuestionario_kano.pdf
-│   └── resultados_kano.pdf
+│   └── cuestionario.pdf
+├── datos/
+│   ├── respuestas_kano.csv
+│   ├── respuestas_cuestionario.csv
+│   ├── procesar.py
+│   └── requisitos_candidatos_cuestionario.csv
 ├── modelos/
-│   ├── modelo_conceptual.drawio
-│   └── modelo_conceptual.png
-└── datos/
-    ├── respuestas_cuestionario.csv
-    └── respuestas_kano.csv
+│   ├── modelo_conceptual.png
+│   ├── generar_modelo.py
+│   └── modelo_conceptual.drawio
+└── resultados/
+    ├── kano.tex
+    ├── c13.png
+    ├── c07.png
+    ├── kano.png
+    ├── c10.png
+    ├── c14.png
+    ├── requisitos_cuestionario.tex
+    ├── kano_interpretacion.tex
+    └── cuestionario.tex
 ```
 
-La estructura representa la organización prevista de
-los productos correspondientes al alcance actualizado
-de la práctica.
-
-Los instrumentos elaborados durante la planificación
-inicial que no fueron aplicados se conservan como registro
-del trabajo previamente desarrollado, sin considerarse
-evidencias de entrevistas realizadas.
-
-Los archivos pendientes serán incorporados conforme
-se desarrollen las actividades asignadas.
+Se muestran los archivos del alcance vigente y los aportes de Gilmar confirmados por el equipo. Los instrumentos iniciales no aplicados pueden permanecer en el historial o en el directorio, sin constituir evidencia de entrevistas ejecutadas. Los archivos pendientes de Anderson se documentarán cuando se incorporen.
 
 ## 11. Descripción de los archivos y directorios
 
@@ -402,12 +446,12 @@ se desarrollen las actividades asignadas.
 |---|---|
 | `main.tex` | Código fuente principal del informe elaborado en LaTeX. |
 | `main.pdf` | Documento compilado desde el código fuente principal. |
-| `referencias.bib` | Referencias bibliográficas utilizadas en el informe. |
 | `README.md` | Descripción de la actividad, responsabilidades e instrucciones de compilación. |
 | `evidencias/` | Instrumentos, formatos de consentimiento, transcripción anonimizada y resultados de elicitación. |
 | `evidencias/MANIFIESTO.md` | Registro de las evidencias originales y sus códigos SHA-256. |
 | `modelos/` | Archivo fuente editable y representación gráfica del modelo conceptual. |
-| `datos/` | Archivos CSV con las respuestas crudas anonimizadas. |
+| `datos/` | Respuestas anonimizadas, requisitos derivados y script de procesamiento. |
+| `resultados/` | Fragmentos LaTeX, tablas, gráficos e interpretación de los resultados. |
 
 ## 12. Gestión de evidencias y protección de datos personales
 
@@ -461,9 +505,9 @@ de las personas participantes.
 
 - pdfLaTeX.
 
-### 13.2. Gestor bibliográfico
+### 13.2. Gestión bibliográfica
 
-- BibTeX.
+- Bibliografía integrada mediante `thebibliography`; no requiere BibTeX. 
 
 ### 13.3. Archivo principal
 
@@ -473,9 +517,8 @@ de las personas participantes.
 
 - Git.
 - Una distribución LaTeX, como MiKTeX o TeX Live.
-- BibTeX.
 - Paquetes LaTeX declarados en el archivo `main.tex`.
-- Archivos bibliográficos, figuras y recursos utilizados.
+- Carpetas `resultados/` y `modelos/` con los fragmentos LaTeX y las figuras utilizadas.
 
 ### 13.5. Procedimiento de compilación
 
@@ -491,12 +534,9 @@ Acceder al directorio de la actividad:
 cd ISR-401-CHR/PE-U2
 ```
 
-Una vez incorporados los recursos bibliográficos y los
-demás archivos necesarios, ejecutar los siguientes comandos:
+Una vez integrados los apartados y disponibles los recursos necesarios, ejecutar:
 
 ```bash
-pdflatex main.tex
-bibtex main
 pdflatex main.tex
 pdflatex main.tex
 ```
@@ -506,10 +546,7 @@ ubicado en el directorio `PE-U2/`.
 
 ## 14. Referencias bibliográficas
 
-Las referencias utilizadas en el informe se registrarán
-en el archivo `referencias.bib`, siguiendo el formato IEEE
-y verificando la correspondencia de los datos bibliográficos
-con las fuentes originales.
+Las referencias se encuentran en el entorno `thebibliography` del informe principal, siguiendo el formato IEEE. Su correspondencia con las fuentes originales deberá verificarse en la revisión final.
 
 Las referencias deberán fundamentar las técnicas de
 elicitación, clasificación, priorización, modelado y
@@ -541,11 +578,13 @@ las evidencias anonimizadas, los datos recopilados,
 el modelo conceptual y el informe compilado.
 
 La entrega en el Sistema de Gestión Académica (SGA)
-se realizará mediante un documento PDF de una página
+se realizó mediante un documento PDF de una página
 con los datos informativos de la actividad y la URL
 completa del repositorio escrita en una sola línea.
 
 **Fecha límite:** sábado 5 de diciembre de 2026, 23:59.
+
+La entrega en SGA fue realizada según lo informado por la responsable. Las actualizaciones posteriores del repositorio se registran con sus fechas reales y no sustituyen la versión existente al cierre.
 
 ## 17. Estado de la actividad
 
@@ -560,24 +599,22 @@ completa del repositorio escrita en una sola línea.
 | Transcripción anonimizada | Completada |
 | Verificación de la transcripción | Completada |
 | Generación de SHA-256 | Completada |
-| Actualización del manifiesto | Pendiente |
-| Cuestionario complementario | En desarrollo |
-| Análisis actualizado de partes interesadas | Pendiente |
+| Actualización del manifiesto | Completada para PI-01; actualización complementaria pendiente |
+| Cuestionario complementario | Archivos y resultados subidos |
+| Análisis actualizado de partes interesadas | Completada |
 | Consolidación de requisitos | Pendiente |
 | Priorización MoSCoW | Pendiente |
-| Evaluación de Kano | Pendiente |
-| Modelo conceptual | Pendiente |
+| Evaluación de Kano | Archivos y resultados subidos |
+| Modelo conceptual | Archivos subidos |
 | Análisis de conflictos | Pendiente |
+| Referencias bibliográficas | Incorporadas; revisión final pendiente |
 | Conclusiones | Pendiente |
 | Integración del informe final | Pendiente |
-| Entrega en SGA | Pendiente |
+| Entrega en SGA | Realizada (según confirmación del equipo) |
 
-**Última actualización:** 5 de diciembre de 2026.
+**Última actualización:** 6 de diciembre de 2026.
 
-**Motivo de actualización:** modificación de la conformación
-del equipo, actualización del alcance de la elicitación,
-registro de las actividades realizadas y redistribución
-de las responsabilidades pendientes.
+**Motivo de actualización:** registro de los aportes de Gilmar, incorporación de la carpeta de resultados y actualización del seguimiento de la práctica. Los aportes pendientes de Anderson se registrarán al confirmarse su incorporación.
 
 ---
 
