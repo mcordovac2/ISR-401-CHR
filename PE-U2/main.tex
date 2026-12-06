@@ -161,6 +161,7 @@
     right=2.3cm
 }
 
+\hypersetup{pageanchor=false}
 \begin{titlepage}
 
 \thispagestyle{empty}
@@ -297,8 +298,13 @@ Diciembre de 2026\par}
 % ==================================================
 
 \pagenumbering{arabic}
+\hypersetup{pageanchor=true}
 
+\begingroup
+\small
+\setlength{\parskip}{0pt}
 \tableofcontents
+\endgroup
 
 \clearpage
 
@@ -583,10 +589,12 @@ Su propósito es contrastar las necesidades
 identificadas en la entrevista y reconocer
 dificultades comunes entre los participantes.
 
-Las respuestas obtenidas deberán registrarse
-de manera anonimizada y conservarse en formato CSV,
-permitiendo su posterior análisis y la trazabilidad
-de los requisitos candidatos.
+Se conservaron 23 registros con consentimiento
+en formato CSV anonimizado. Ocho participantes
+declararon experiencia de arriendo o búsqueda
+de alojamiento. Los resultados se utilizaron
+para el análisis y la trazabilidad de los
+requisitos candidatos.
 
 El responsable de la aplicación y procesamiento
 del cuestionario complementario es Herrera Morán
@@ -605,12 +613,12 @@ Se evaluaron seis características
 mediante pares de preguntas funcionales y
 disfuncionales.
 
-Las características evaluadas se seleccionarán
-a partir de los requisitos candidatos obtenidos
+Las seis características evaluadas se seleccionaron
+a partir de las necesidades identificadas
 durante la elicitación.
 
-Los resultados servirán como fundamento para
-complementar y contrastar la priorización
+Los resultados se utilizaron para complementar
+y contrastar la propuesta de priorización
 mediante MoSCoW.
 
 La aplicación y procesamiento de este instrumento
@@ -719,13 +727,13 @@ Herrera\\
 05/12/2026 &
 Extracción de requisitos candidatos
 a partir de las evidencias.
-Actividad prevista. &
+Actividad realizada. &
 Naranjo y Herrera\\
 
 05/12/2026 &
 Consolidación, clasificación y trazabilidad
-de requisitos candidatos.
-Actividad prevista. &
+de 47 requisitos candidatos.
+Actividad realizada. &
 Naranjo\\
 
 \rowcolor{verdeclaro}
@@ -735,8 +743,9 @@ interesadas. Actividad prevista. &
 Córdova\\
 
 05/12/2026 &
-Priorización de requisitos mediante
-MoSCoW. Actividad prevista. &
+Elaboración de la propuesta de priorización
+mediante MoSCoW. Actividad realizada,
+pendiente de validación. &
 Naranjo\\
 
 \rowcolor{verdeclaro}
@@ -746,8 +755,8 @@ Kano. Actividad realizada. &
 Herrera\\
 
 05/12/2026 &
-Comparación entre los resultados de
-MoSCoW y Kano. Actividad prevista. &
+Comparación entre la propuesta MoSCoW
+y los resultados de Kano. Actividad realizada. &
 Naranjo\\
 
 \rowcolor{verdeclaro}
@@ -757,9 +766,9 @@ del dominio. Actividad realizada. &
 Herrera\\
 
 05/12/2026 &
-Identificación de conflictos entre
-requisitos y estrategias de resolución.
-Actividad prevista. &
+Análisis de dos conflictos y documentación
+de estrategias propuestas. Actividad realizada,
+sin atribuir acuerdos pendientes como aprobados. &
 Naranjo\\
 
 \rowcolor{verdeclaro}
@@ -1106,9 +1115,11 @@ perfiles se conservan como parte de la
 planificación, pero no se consideran
 evidencias de entrevistas ejecutadas.
 
-El cuestionario complementario permitirá
-ampliar la cobertura de la investigación
-según las respuestas efectivamente obtenidas.
+El cuestionario complementario amplió la información
+disponible con 23 registros con consentimiento,
+ocho de participantes con experiencia o búsqueda
+de alojamiento. Sus resultados no sustituyen
+las entrevistas pendientes a los otros roles.
 
 Los hallazgos derivados de PI-01 deberán
 interpretarse considerando la perspectiva
@@ -1721,12 +1732,285 @@ fiabilidad del análisis.
 
 % ==================================================
 % 4. REQUISITOS CANDIDATOS
-% Pendiente de incorporación
+% Aporte integrado
+% ==================================================
+
+\section{Requisitos candidatos, clasificación y trazabilidad}
+\subsection{Fuentes de la consolidación}
+El catálogo integra la entrevista PI-01, los candidatos del cuestionario complementario y las seis características evaluadas con Kano. La entrevista aporta la perspectiva de la propietaria. El cuestionario y Kano añaden necesidades y valoraciones de los participantes, sin sustituir las entrevistas de otros roles.
+
+Se revisaron 23 registros con consentimiento en el cuestionario. Ocho participantes declararon que arriendan, arrendaron o buscan alojamiento y quince indicaron no tener experiencia ni estar buscando. Las frecuencias se presentan como total de menciones sobre 23 y, entre paréntesis, como menciones del subgrupo con experiencia sobre 8. No se interpretan todas las respuestas como experiencias de arrendamiento vividas. Las preguntas de selección múltiple permiten varias respuestas por participante.
+
+Kano contiene 16 registros y seis pares de preguntas funcionales y disfuncionales. Se recalcularon las frecuencias y los coeficientes a partir del CSV aportado. Las categorías coinciden con las tablas procesadas por el equipo. No se enlazan los identificadores de personas entre ambos cuestionarios: CU-R04 y KA-R04 pertenecen a instrumentos distintos y no se asume que sean la misma persona.
+
+\begin{itemize}[leftmargin=1.2em]
+\item \textbf{PI-01:} entrevista, pregunta e intervalo temporal de la transcripción.
+\item \textbf{CU:} cuestionario complementario, preguntas C01--C16, archivo:\newline \path{datos/respuestas_cuestionario.csv}.
+\item \textbf{KA:} evaluación Kano, pares F1--F6, archivo \path{datos/respuestas_kano.csv}.
+\item \textbf{RC-C01--RC-C12:} candidatos derivados del cuestionario por el equipo, antes de su consolidación.
+\end{itemize}
+
+Los registros describen necesidades candidatas y decisiones propuestas de especificación. Las métricas, permisos, canales de notificación y reglas de cálculo que no estén expresamente definidos en las fuentes requieren validación. La redacción busca identificar una obligación verificable y conservar su origen, siguiendo el criterio de calidad de los requisitos de ISO/IEC/IEEE 29148 \cite{ieee29148}.
+
+\subsection{Depuración y clasificación}
+Se conservaron los identificadores del catálogo previo para facilitar la revisión. El resultado contiene 47 registros: 37 funcionales, 3 de calidad, 3 restricciones y 4 reglas del dominio. Los nueve funcionales nuevos, RF-31--RF-39, completan necesidades que el catálogo de la propietaria no cubría desde la perspectiva del interesado o del arrendatario.
+
+Las respuestas abiertas C15 y C16 también se revisaron. Las menciones sobre internet, ventilación, mobiliario y condiciones de la vivienda describen atributos del alojamiento que pueden documentarse en la ficha de RF-05. No se convierten en obligaciones de instalar servicios o mobiliario ni en métricas de la plataforma. CU-R04 propone un mapa y CU-R22 menciona fotografías y consulta de disponibilidad, relacionadas con RF-31 y RF-05.
+
+No se añaden doce requisitos por el solo hecho de existir doce candidatos del cuestionario. Por ejemplo, las condiciones y normas de la habitación se integran en RF-05, los recordatorios en RF-17 y la coordinación de reparaciones en RF-24. La Tabla~\ref{tab:consolidacion-cu} permite seguir esas decisiones.
+
+Se mantiene RF-30 para la validación del arrendatario antes de registrar un pago, antes denominada RNF-04. La plataforma móvil se clasifica como RES-04, antes RNF-02. No se contabilizan la observación de mayor rotación al inicio del semestre, la instalación de medidores individuales ni un chat que sustituya a WhatsApp como si fueran requisitos aprobados.
+
+\subsection{Catálogo trazable}
+El asterisco ($^{*}$) identifica umbrales propuestos por el equipo. En la fuente CU, la notación 5/23 (2/8) significa cinco menciones en el total y dos en el subgrupo con experiencia. Una frecuencia mide menciones de una necesidad, no el número de personas que aprobaron la redacción final del requisito. En RNF-05 y RES-01, PI-01 P02 evidencia que se manejan datos personales, mientras que las medidas de protección proceden del análisis del equipo.
+
+\begingroup\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{1.6cm} >{\raggedright\arraybackslash}p{8.0cm} >{\raggedright\arraybackslash}p{5.0cm}}
+\caption{Requisitos consolidados y evidencia de origen}\label{tab:requisitos}\\
+\encabezadotabla \thd{ID} & \thd{Requisito} & \thd{Fuente}\\
+\endfirsthead
+\encabezadotabla \thd{ID} & \thd{Requisito} & \thd{Fuente}\\
+\endhead
+\multicolumn{3}{l}{\cellcolor{verdeacento}\textbf{Funcional}}\\*
+\textbf{RF-01} & El sistema debe permitir al propietario registrar una propiedad y sus habitaciones, identificando cada habitación e indicando su valor de arriendo y los servicios incluidos. & PI-01: P01, P05\newline {\footnotesize 01:24--01:31; 06:32}\\
+\rowcolor{verdeclaro}
+\textbf{RF-02} & El sistema debe permitir al propietario registrar el nombre, la cédula, el teléfono, la habitación asignada y la fecha de ingreso de cada arrendatario. & PI-01: P02\newline {\footnotesize 02:26--02:43}\\
+\textbf{RF-03} & El sistema debe mostrar al propietario un listado de sus habitaciones con el estado de cada una: disponible, reservada u ocupada. & PI-01: P04, P14, P15\newline {\footnotesize 05:47--06:13; 16:46; 17:07}\newline CU C05: disponibilidad 9/23 (5/8). CU C07: información desactualizada 5/23 (2/8). KA F1: M.\\
+\rowcolor{verdeclaro}
+\textbf{RF-04} & Al registrar el ingreso o la salida de un arrendatario, el sistema debe permitir al propietario actualizar el estado de la habitación correspondiente. & PI-01: P03\newline {\footnotesize 04:12--04:23}\\
+\textbf{RF-05} & El sistema debe permitir al propietario publicar la ficha de una habitación disponible con fotografías, vídeos, valor del arriendo, servicios incluidos y reglas de convivencia. & PI-01: P01, P05\newline {\footnotesize 02:03--02:15; 06:32--06:39}\newline CU C05: precio 20/23 (7/8), servicios 17/23 (7/8), normas 9/23 (5/8). CU C07: condiciones poco claras 10/23 (5/8).\\
+\rowcolor{verdeclaro}
+\textbf{RF-06} & El sistema debe generar un enlace de la ficha publicada que pueda compartirse en WhatsApp y Facebook. & PI-01: P04\newline {\footnotesize 05:12--05:33}\\
+\textbf{RF-07} & Cuando una habitación pase a estar ocupada, el sistema debe dejar de mostrar su ficha entre las habitaciones disponibles, conservando el registro de la habitación. & PI-01: P04\newline {\footnotesize 06:01--06:13}\newline CU C07: información desactualizada 5/23 (2/8). KA F1: M.\\
+\rowcolor{verdeclaro}
+\textbf{RF-08} & El sistema debe permitir al propietario gestionar las visitas de los interesados, registrando la habitación, la fecha, la hora y el estado de cada visita: programada, confirmada, reprogramada o cancelada. & PI-01: P05\newline {\footnotesize 06:59--07:11}\\
+\textbf{RF-09} & El sistema debe permitir al propietario registrar la reserva de una habitación e indicar si el interesado realizó una visita previa. & PI-01: P05\newline {\footnotesize 07:11--07:16}\\
+\rowcolor{verdeclaro}
+\textbf{RF-10} & El sistema debe permitir al propietario registrar un acuerdo de arrendamiento, indicando las partes, la habitación, la modalidad verbal o escrita, las fechas acordadas, el valor del arriendo y sus condiciones. & PI-01: P05, P06\newline {\footnotesize 06:39--06:51; 07:29--07:42}\\
+\textbf{RF-11} & El sistema debe permitir al propietario adjuntar al expediente del arrendatario la copia digital del contrato y de su documento de identidad, con acceso restringido. & PI-01: P02, P05, P06\newline {\footnotesize 02:43; 06:39; 07:29}\\
+\rowcolor{verdeclaro}
+\textbf{RF-12} & El sistema debe notificar al propietario los contratos próximos a vencer según el número de días de anticipación que este configure. & PI-01: P06\newline {\footnotesize 07:42--08:18}\newline KA F5: O (5/16).\\
+\textbf{RF-13} & El sistema debe permitir renovar un contrato conservando el historial de los contratos anteriores. & PI-01: P06\newline {\footnotesize 07:48--08:06}\\
+\rowcolor{verdeclaro}
+\textbf{RF-14} & El sistema debe permitir al propietario registrar un pago, indicando el arrendatario, el periodo al que corresponde, la fecha, el valor recibido y el medio de pago: efectivo o transferencia. & PI-01: P07\newline {\footnotesize 08:39--08:50}\newline CU C10: falta de confirmación 4/23 (2/8). KA F2: O.\\
+\textbf{RF-15} & El sistema debe permitir adjuntar el comprobante de transferencia al pago registrado. & PI-01: P07\newline {\footnotesize 08:50--08:57; 09:18--09:24}\newline CU C10: pérdida de comprobantes 5/23 (2/8).\\
+\rowcolor{verdeclaro}
+\textbf{RF-16} & Para el mes seleccionado, el sistema debe mostrar al propietario los arrendatarios con pagos registrados, los valores pendientes y la fecha de vencimiento de cada obligación. & PI-01: P14, P15\newline {\footnotesize 16:40--16:46; 17:07}\newline CU C10: confusión de valores pendientes 4/23 (1/8). KA F2: O (10/16).\\
+\textbf{RF-17} & El sistema debe enviar al arrendatario recordatorios de pago en las fechas que configure el propietario en relación con el vencimiento de la obligación. & PI-01: P08, P14\newline {\footnotesize 09:39--09:44; 16:20}\newline CU C10: olvido de fechas 6/23 (2/8). KA F3: empate O/I (4/16 cada una).\\
+\rowcolor{verdeclaro}
+\textbf{RF-18} & El sistema debe permitir al propietario registrar un acuerdo de pago asociado a una obligación pendiente, indicando la nueva fecha comprometida y las observaciones del acuerdo. & PI-01: P08\newline {\footnotesize 09:44--09:57}\\
+\textbf{RF-19} & El sistema debe permitir al propietario consultar el historial de un arrendatario, con sus contratos, pagos, retrasos, reportes de daños e incidentes registrados. & PI-01: P14, P15\newline {\footnotesize 16:20; 17:18--17:23}\newline KA F2: O. El instrumento no separa el rol que consulta el historial.\\
+\rowcolor{verdeclaro}
+\textbf{RF-20} & El sistema debe calcular el cargo de servicios básicos de cada arrendatario según la modalidad registrada para la propiedad: reparto en partes iguales, valor fijo o servicios incluidos hasta un límite con reparto del excedente. & PI-01: P09\newline {\footnotesize 10:38--11:03}\newline CU C10: confusión en servicios básicos 5/23 (2/8).\\
+\textbf{RF-21} & El sistema debe permitir al arrendatario registrar un reporte de daño con su descripción, ubicación y una fotografía adjunta. & PI-01: P11\newline {\footnotesize 12:41--12:59}\newline CU C13: repetición de reportes 5/23 (3/8). KA F4: O.\\
+\rowcolor{verdeclaro}
+\textbf{RF-22} & El sistema debe permitir al propietario asignar un nivel de urgencia a cada reporte de daño. & PI-01: P12\newline {\footnotesize 13:48--14:02}\\
+\textbf{RF-23} & El sistema debe permitir al propietario cambiar el estado de un reporte de daño entre pendiente, en proceso y resuelto, registrando la fecha de cada cambio. & PI-01: P03, P11\newline {\footnotesize 04:27--04:32; 13:22--13:36}\newline CU C13: desconocimiento del avance 5/23 (2/8), demora 10/23 (4/8). KA F4: O.\\
+\rowcolor{verdeclaro}
+\textbf{RF-24} & El sistema debe permitir al propietario registrar la programación de una reparación, indicando el reporte, el responsable, la fecha y la hora acordadas con el arrendatario. & PI-01: P12\newline {\footnotesize 13:55--14:19; 14:28}\newline CU C13: coordinación de horarios 7/23 (3/8).\\
+\textbf{RF-25} & El sistema debe permitir al propietario registrar el costo de cada reparación y consultar las reparaciones anteriores de una habitación o propiedad. & PI-01: P12\newline {\footnotesize 14:33--14:52}\\
+\rowcolor{verdeclaro}
+\textbf{RF-26} & El sistema debe permitir al propietario registrar avisos dirigidos a todos los arrendatarios de una propiedad o a un arrendatario específico. & PI-01: P10, P14\newline {\footnotesize 12:09--12:27; 16:26}\newline KA F6: I (6/16), seguida por O (5/16).\\
+\textbf{RF-27} & El sistema debe permitir al propietario registrar incidentes de convivencia relacionados con ruido, limpieza o uso de espacios comunes. & PI-01: Cierre\newline {\footnotesize 18:05--18:23}\\
+\rowcolor{verdeclaro}
+\textbf{RF-30} & Antes de confirmar un pago, el sistema debe mostrar el nombre completo y la habitación del arrendatario seleccionado y vincular el pago con su identificador único. & PI-01: P07\newline {\footnotesize 09:11--09:31}\\
+\textbf{RF-31} & El sistema debe mostrar al interesado la ubicación de cada habitación publicada, mediante una dirección o una referencia registrada por el propietario. & CU C05: ubicación 18/23 (7/8). CU C15: CU-R04 propone un mapa.\\
+\rowcolor{verdeclaro}
+\textbf{RF-32} & El sistema debe permitir al propietario publicar información descriptiva sobre las condiciones de seguridad del sector, identificando quién la registró y la fecha de actualización. & CU C05: seguridad del sector 15/23 (5/8).\\
+\textbf{RF-33} & El sistema debe mostrar en la ficha publicada un medio de contacto autorizado por el propietario para atender consultas de los interesados. & CU C07: dificultad para contactar al propietario 5/23 (2/8).\\
+\rowcolor{verdeclaro}
+\textbf{RF-34} & Cuando el propietario registre un pago como recibido, el sistema debe permitir al arrendatario consultar su confirmación y el comprobante asociado, cuando exista. & CU C10: falta de confirmación 4/23 (2/8), pérdida de comprobantes 5/23 (2/8). RC-C07.\\
+\textbf{RF-35} & El sistema debe permitir al arrendatario consultar el desglose del cargo de servicios básicos de un periodo, indicando el valor total, la modalidad de reparto y el valor que le corresponde. & CU C10: confusión en servicios básicos 5/23 (2/8). RC-C09.\\
+\rowcolor{verdeclaro}
+\textbf{RF-36} & Al guardar un reporte de daño, el sistema debe mostrar al arrendatario una confirmación con el identificador del reporte y su fecha de registro. & CU C13: falta de respuesta 7/23 (3/8), repetir reportes 5/23 (3/8). RC-C10.\\
+\textbf{RF-37} & El sistema debe permitir al arrendatario consultar el estado de los reportes de daño que haya registrado y la fecha de su última actualización. & CU C13: desconocimiento del avance 5/23 (2/8), demora 10/23 (4/8). RC-C11. KA F4: O (7/16).\\
+\rowcolor{verdeclaro}
+\textbf{RF-38} & El sistema debe permitir al arrendatario consultar sus pagos realizados, los valores pendientes y el historial de sus pagos por periodo. & CU C10: valores pendientes 4/23 (1/8). CU C14: historial de pagos. KA F2: O (10/16).\\
+\textbf{RF-39} & El sistema debe notificar al arrendatario el próximo vencimiento de su contrato según la anticipación configurada para dicho contrato. & KA F5: pregunta funcional y disfuncional, O (5/16). PI-01 P06: 07:42--08:18.\\
+\multicolumn{3}{l}{\cellcolor{verdeacento}\textbf{Calidad}}\\*
+\textbf{RNF-01} & En una prueba con cinco propietarios sin capacitación previa en la aplicación, al menos cuatro deben registrar correctamente un pago en un máximo de 60 segundos y sin ayuda del evaluador, partiendo de una sesión iniciada.$^{*}$ & PI-01: P01, P07\newline {\footnotesize 01:36--01:42; 08:57--09:04}\\
+\rowcolor{verdeclaro}
+\textbf{RNF-03} & En 30 consultas de pagos y 30 consultas de disponibilidad, al menos el 95\,\% de las consultas de cada grupo debe mostrar el resultado en un máximo de tres segundos, bajo las condiciones de prueba de la Tabla~\ref{tab:calidad}.$^{*}$ & PI-01: P13, P15\newline {\footnotesize 15:19--15:25; 17:38}\\
+\textbf{RNF-05} & El sistema debe impedir que un usuario no autenticado consulte los registros administrativos y que un arrendatario consulte datos privados de otro. En los casos de acceso no autorizado definidos para la prueba, la cantidad de accesos concedidos debe ser cero.$^{*}$ & PI-01: P02\newline {\footnotesize 02:26--02:34}\\
+\multicolumn{3}{l}{\cellcolor{verdeacento}\textbf{Restricción}}\\*
+\textbf{RES-01} & El tratamiento de los datos personales de los arrendatarios debe ajustarse a la Ley Orgánica de Protección de Datos Personales del Ecuador (Registro Oficial, Quinto Suplemento n.º 459, 26 de mayo de 2021). La revisión legal deberá precisar las obligaciones aplicables antes de aprobar el tratamiento de estos datos. & PI-01: P02\newline {\footnotesize 02:26--02:34}\\
+\rowcolor{verdeclaro}
+\textbf{RES-02} & El cálculo de los servicios básicos debe realizarse con los valores y criterios registrados por el propietario, sin requerir medidores individuales por arrendatario. & PI-01: P09\newline {\footnotesize 11:28--11:35}\\
+\textbf{RES-04} & La versión propuesta debe permitir el acceso a las funciones de pagos y disponibilidad desde un navegador móvil, sin exigir la instalación de una aplicación. Esta decisión de plataforma requiere validación con los usuarios. & PI-01: P07, P15\newline {\footnotesize 08:44--08:50; 17:31--17:38}\\
+\multicolumn{3}{l}{\cellcolor{verdeacento}\textbf{Dominio}}\\*
+\textbf{RD-01} & Cada propiedad pertenece a un propietario y agrupa las habitaciones que este administra. Un propietario puede administrar más de una propiedad. & PI-01: P01\newline {\footnotesize 01:24--01:31}\\
+\rowcolor{verdeclaro}
+\textbf{RD-02} & En el negocio de PI-01 existen acuerdos de arrendamiento verbales y escritos. El registro de un acuerdo verbal no equivale a la existencia de un contrato escrito. & PI-01: P05\newline {\footnotesize 06:39--06:51}\\
+\textbf{RD-03} & En una de las propiedades, el arriendo incluye agua y electricidad hasta un monto acordado. Cuando el gasto supera ese monto, el excedente se reparte entre los arrendatarios. & PI-01: P09\newline {\footnotesize 10:43--10:56}\\
+\rowcolor{verdeclaro}
+\textbf{RD-04} & En la práctica descrita por PI-01, ante un retraso se recuerda el pago y se puede acordar una nueva fecha. La solicitud de desocupación se ha reservado para casos extremos de reincidencia y corresponde a una decisión de la propietaria. & PI-01: P08\newline {\footnotesize 09:39--10:10}\\
+\bottomrule
+\end{longtable}
+\endgroup
+\subsection{Correspondencia con los candidatos del cuestionario}
+\begingroup\small
+\begin{longtable}{p{1.7cm}p{3.2cm}>{\raggedright\arraybackslash}p{9.7cm}}
+\caption{Consolidación de los doce candidatos del cuestionario}\label{tab:consolidacion-cu}\\
+\encabezadotabla \thd{Candidato} & \thd{ID consolidado} & \thd{Decisión}\\
+\endfirsthead
+\encabezadotabla \thd{Candidato} & \thd{ID consolidado} & \thd{Decisión}\\
+\endhead
+RC-C01 & RF-05 & Precio, servicios y condiciones se incorporan a la ficha publicada.\\
+RC-C02 & RF-31 & Se añade la ubicación. El mapa de CU-R04 queda como alternativa por validar.\\
+RC-C03 & RF-03, RF-07 & Se refuerzan los estados y la retirada de habitaciones ocupadas de la oferta disponible.\\
+RC-C04 & RF-32 & Se añade información atribuida sobre seguridad. No se garantiza la seguridad del sector.\\
+RC-C05 & RF-05 & Las normas de convivencia forman parte de la ficha, sin un requisito duplicado.\\
+RC-C06 & RF-33 & Se añade un medio de contacto autorizado.\\
+RC-C07 & RF-14, RF-15, RF-34 & Se conservan registro y comprobante, y se añade la confirmación consultable por el arrendatario.\\
+RC-C08 & RF-17 & Se mantiene una sola función de recordatorios.\\
+RC-C09 & RF-16, RF-20, RF-35 & Se distinguen valores pendientes, cálculo y consulta del desglose.\\
+RC-C10 & RF-21, RF-36 & Se añade confirmación al reporte ya registrado.\\
+RC-C11 & RF-23, RF-37 & Se distinguen actualización del estado y consulta por el arrendatario.\\
+RC-C12 & RF-24 & Se conserva la programación de reparaciones existente.\\
+\bottomrule
+\end{longtable}
+\endgroup
+\subsection{Verificación de los requisitos de calidad}
+Los criterios siguientes son propuestas del equipo. Su inclusión hace posible discutir cómo evaluar cada requisito, pero no demuestra que se hayan ejecutado pruebas ni que PI-01 haya aprobado los umbrales.
+
+\begin{table}[H]
+\centering\small
+\caption{Condiciones propuestas para verificar la calidad}\label{tab:calidad}
+\begin{tabularx}{\linewidth}{p{1.5cm} Y Y}
+\encabezadotabla\thd{ID} & \thd{Métrica y umbral} & \thd{Condiciones de verificación}\\
+RNF-01 & Al menos 4 de 5 participantes completan el registro correcto de un pago en un máximo de 60 segundos. & Cuenta iniciada y datos de prueba preparados. Se mide desde que se abre la función hasta la confirmación, sin ayuda del evaluador.\\
+\rowcolor{verdeclaro}
+RNF-03 & Al menos 29 de 30 consultas de cada función muestran el resultado en un máximo de 3 segundos. & Base de prueba con 100 habitaciones y 1\,000 pagos. Un usuario activo, teléfono Android con Chrome y conexión de al menos 10 Mb/s. Se registran dispositivo, versión y condiciones de red.\\
+RNF-05 & Cero accesos concedidos en los casos de consulta no autorizada. & Probar una sesión no autenticada y dos cuentas de arrendatarios diferentes. Comprobar tanto la interfaz como las solicitudes directas a los recursos privados.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+
 % ==================================================
 
 % ==================================================
 % 5. PRIORIZACIÓN MOSCOW
-% Pendiente de incorporación
+% Aporte integrado
+% ==================================================
+
+\section{Priorización y contraste con Kano}
+\subsection{Criterios de priorización}
+La propuesta MoSCoW \cite{moscow} distingue funciones indispensables para el alcance inicial (Must), funciones importantes con una alternativa temporal (Should), mejoras que pueden aplazarse (Could) y elementos excluidos de la versión considerada (Won't). Se conserva la justificación de cada asignación, sin interpretar la frecuencia del cuestionario como una aprobación automática del alcance.
+
+PI-01 situó primero los pagos, después la disponibilidad y los daños (P14, 16:40--16:52). Las respuestas del cuestionario y Kano permiten contrastar esa perspectiva. MoSCoW sigue siendo una propuesta de análisis que debe revisarse con el equipo y los interesados, considerando dependencias y esfuerzo. No se documenta una reunión de aprobación que no se haya realizado.
+
+La distribución es: 18 Must, 21 Should y 8 Could. No se contabilizan funciones Won't dentro del catálogo candidato.
+
+\begingroup\small
+\begin{longtable}{p{1.6cm}p{1.6cm}>{\raggedright\arraybackslash}p{11.4cm}}
+\caption{Propuesta MoSCoW y fundamento de cada requisito}\label{tab:moscow}\\
+\encabezadotabla \thd{ID} & \thd{Prioridad} & \thd{Justificación}\\
+\endfirsthead
+\encabezadotabla \thd{ID} & \thd{Prioridad} & \thd{Justificación}\\
+\endhead
+\textbf{RF-01} & Must & Base de los demás procesos: PI-01 administra dos propiedades con unas diez habitaciones.\\
+\textbf{RF-02} & Must & Son los datos que hoy anota en el cuaderno; sin ellos no hay control de pagos ni de contratos.\\
+\textbf{RF-03} & Must & Segunda necesidad expresada por PI-01; hoy recibe consultas por habitaciones ya ocupadas.\\
+\textbf{RF-04} & Should & Reduce el esfuerzo en los cambios de inquilinos al inicio de semestre; existe alternativa manual.\\
+\textbf{RF-05} & Should & Los interesados de otras ciudades piden fotos y vídeos antes de viajar.\\
+\textbf{RF-06} & Could & Mejora la difusión, pero PI-01 ya publica en esos canales.\\
+\textbf{RF-07} & Should & Evita responder por habitaciones ocupadas; depende de RF-03 y RF-05.\\
+\textbf{RF-08} & Could & Problema real (cancelaciones, cruces), pero no está entre las prioridades de PI-01.\\
+\textbf{RF-09} & Could & Permite registrar la reserva cuando el interesado no ha visitado la habitación.\\
+\textbf{RF-10} & Must & El contrato es «la garantía» para ambas partes; hoy las fechas no se actualizan.\\
+\textbf{RF-11} & Should & Hoy están en carpeta física y fotos dispersas en el celular.\\
+\textbf{RF-12} & Should & Se mantiene Should: evita vencimientos inadvertidos y F5 resulta O. La frecuencia ganadora es 5 de 16, por lo que no representa una mayoría absoluta.\\
+\textbf{RF-13} & Should & Arrendatarios de varios años siguen sin renovación formal.\\
+\textbf{RF-14} & Must & Primera necesidad declarada por PI-01 (16:40).\\
+\textbf{RF-15} & Should & Evita revisar comprobantes «uno por uno» ante reclamos.\\
+\textbf{RF-16} & Must & Es lo primero que pediría PI-01 a una herramienta.\\
+\textbf{RF-17} & Should & Se mantiene Should: PI-01 solicitó recordatorios, el cuestionario registra olvido de fechas y F3 tiene empate O/I. El empate no justifica elevar la prioridad automáticamente.\\
+\textbf{RF-18} & Could & Los retrasos ocurren dos o tres veces por semestre.\\
+\textbf{RF-19} & Should & Lo consulta para saber si un estudiante ha sido puntual.\\
+\textbf{RF-20} & Should & Actualmente lo hace «por costumbre»; existe reclamo de arrendatarios.\\
+\textbf{RF-21} & Must & Tercera prioridad de PI-01; las fotos del daño no se guardan.\\
+\textbf{RF-22} & Should & PI-01 decide primero «qué tan urgente es».\\
+\textbf{RF-23} & Must & Caso de la ducha: olvidó el reporte y el estudiante reclamó de nuevo.\\
+\textbf{RF-24} & Could & La coordinación de horarios retrasa las reparaciones. Debe contrastarse con el personal de mantenimiento.\\
+\textbf{RF-25} & Should & Sin historial repite trabajos o no sabe la última intervención.\\
+\textbf{RF-26} & Could & Se mantiene Could: PI-01 necesita avisos más ordenados, pero WhatsApp ofrece una alternativa y F6 resulta I, con O cercana. Debe distinguirse publicar avisos de construir un chat.\\
+\textbf{RF-27} & Could & Mencionado al cierre como posibilidad («tal vez [...] sería útil»), fuera del núcleo administrativo.\\
+\textbf{RF-30} & Must & Confusión real entre dos estudiantes con nombres parecidos.\\
+\textbf{RNF-01} & Must & PI-01 aprendió de forma empírica; se propone verificar que el registro no requiera asistencia.\\
+\textbf{RNF-03} & Should & Las consultas frecuentes deben evitar demoras. El umbral propuesto requiere pruebas.\\
+\textbf{RNF-05} & Must & Se almacenan cédula y teléfono de terceros.\\
+\textbf{RES-01} & Must & El sistema tratará datos personales. Se requiere revisar las obligaciones legales aplicables.\\
+\textbf{RES-02} & Must & La propietaria no ha invertido en medidores separados.\\
+\textbf{RES-04} & Must & El acceso móvil es una propuesta de plataforma derivada de la consulta desde el celular. Debe validarse, sin atribuirla como elección explícita de la participante.\\
+\textbf{RD-01} & Must & Estructura real del negocio de PI-01.\\
+\textbf{RD-02} & Should & Por confianza o apuro, a veces solo hay acuerdo verbal.\\
+\textbf{RD-03} & Should & Regla vigente en una de las propiedades; sustenta RF-20.\\
+\textbf{RD-04} & Should & Evita interpretar el retraso como una orden automática de sanción.\\
+\textbf{RF-31} & Should & La ubicación es necesaria para comparar alojamientos. El mapa interactivo es una alternativa por validar, no una obligación asumida.\\
+\textbf{RF-32} & Could & Existe interés en la seguridad. La atribución y actualización de la información son propuestas del equipo y deben acordarse antes de implementarlas.\\
+\textbf{RF-33} & Should & Permite contactar al responsable sin obligar a sustituir los canales actuales por un chat propio.\\
+\textbf{RF-34} & Should & Completa el registro administrativo con una confirmación visible para quien realizó el pago. No equivale a verificar automáticamente una transferencia bancaria.\\
+\textbf{RF-35} & Should & Hace visible el cálculo de RF-20. La fórmula debe acordarse antes de presentar importes como definitivos.\\
+\textbf{RF-36} & Must & Confirma el registro del daño y permite identificarlo sin reenviar el mismo reporte. La confirmación no representa un compromiso de fecha de reparación.\\
+\textbf{RF-37} & Must & Complementa el cambio de estado de RF-23 con la consulta del arrendatario y responde al seguimiento evaluado en F4.\\
+\textbf{RF-38} & Must & F2 presenta la mayor frecuencia unidimensional. Esta vista complementa RF-16 y RF-19, que están dirigidos al propietario.\\
+\textbf{RF-39} & Should & Complementa RF-12 con el destinatario arrendatario. La redacción genérica de F5 requiere confirmar los destinatarios y el canal con los interesados.\\
+\bottomrule
+\end{longtable}
+\endgroup
+\subsection{Resultados de Kano utilizados en el contraste}
+El contraste utiliza las categorías del modelo Kano \cite{kano1984}. La Tabla~\ref{tab:kano-contraste} resume el recálculo de los seis pares. M significa obligatoria, O unidimensional, A atractiva, I indiferente, R inversa y Q cuestionable. La categoría se obtiene por la frecuencia máxima, no por mayoría absoluta. Para F3 se conserva O como resultado del desempate usado por el equipo, pero se hace visible el empate con I.
+
+\begingroup\small
+\begin{longtable}{p{0.7cm}p{3.8cm}rrrrrrp{1.9cm}}
+\caption{Frecuencias Kano recalculadas a partir de 16 registros}\label{tab:kano-contraste}\\
+\encabezadotabla \thd{ID} & \thd{Característica} & \thd{M} & \thd{O} & \thd{A} & \thd{I} & \thd{R} & \thd{Q} & \thd{Resultado}\\
+\endfirsthead
+\encabezadotabla \thd{ID} & \thd{Característica} & \thd{M} & \thd{O} & \thd{A} & \thd{I} & \thd{R} & \thd{Q} & \thd{Resultado}\\
+\endhead
+F1 & Disponibilidad actualizada & 7 & 2 & 2 & 4 & 0 & 1 & M\\
+F2 & Estado e historial de pagos & 1 & 10 & 0 & 3 & 1 & 1 & O\\
+F3 & Recordatorios de pago & 3 & 4 & 2 & 4 & 1 & 2 & O/I\\
+F4 & Reporte y seguimiento de daños & 1 & 7 & 4 & 3 & 0 & 1 & O\\
+F5 & Aviso de vencimiento de contrato & 3 & 5 & 2 & 4 & 0 & 2 & O\\
+F6 & Canal propio de avisos & 2 & 5 & 1 & 6 & 0 & 2 & I\\
+\bottomrule
+\end{longtable}
+\endgroup
+Los coeficientes se calculan de la siguiente manera:
+\[
+CS^{+}=\frac{A+O}{A+O+M+I},\qquad
+CS^{-}=-\frac{O+M}{A+O+M+I}.
+\] R y Q no se incluyen en el denominador de estos coeficientes, aunque permanecen en la tabla de frecuencias. Los resultados son, respectivamente: F1 (0.27, $-0.60$), F2 (0.71, $-0.79$), F3 (0.46, $-0.54$), F4 (0.73, $-0.53$), F5 (0.50, $-0.57$) y F6 (0.43, $-0.50$).
+
+\subsection{Comparación y decisiones propuestas}
+MoSCoW expresa prioridad de entrega y Kano caracteriza la satisfacción ante la presencia o ausencia de una función. Sus categorías no son equivalentes. La Tabla~\ref{tab:decision-kano} relaciona las características con los requisitos consolidados y explica qué se propone mantener o revisar.
+
+\begingroup\small
+\begin{longtable}{p{1.0cm}p{3.2cm}>{\raggedright\arraybackslash}p{10.4cm}}
+\caption{Contraste entre MoSCoW y las seis características Kano}\label{tab:decision-kano}\\
+\encabezadotabla \thd{Kano} & \thd{Requisitos} & \thd{Interpretación y propuesta}\\
+\endfirsthead
+\encabezadotabla \thd{Kano} & \thd{Requisitos} & \thd{Interpretación y propuesta}\\
+\endhead
+F1 & RF-03, RF-05, RF-07 & M: 7/16. Refuerza la importancia de mostrar información vigente. Se mantiene RF-03 como Must. RF-05 y RF-07 son Should para una entrega que todavía puede gestionar la disponibilidad sin un catálogo público.\\
+F2 & RF-14, RF-16, RF-19, RF-34, RF-38 & O: 10/16. Coincide con la prioridad de pagos expresada por PI-01. Se mantienen el registro y el resumen como Must y se propone RF-38 Must para la consulta del arrendatario. RF-19 y RF-34 conservan Should.\\
+F3 & RF-17 & O e I empatan con 4/16. Se conserva Should por la solicitud de PI-01 y las seis menciones de olvido de fechas en CU C10. El resultado no permite afirmar una preferencia concluyente.\\
+F4 & RF-21, RF-23, RF-36, RF-37 & O: 7/16. Refuerza reporte y seguimiento. Se proponen Must la confirmación y la consulta del estado. La rapidez de una reparación depende también de personas y recursos, no solo del software.\\
+F5 & RF-12, RF-39 & O: 5/16, frente a I: 4/16. Se mantiene Should y se propone distinguir aviso al propietario y al arrendatario. Hay que acordar canal, anticipación y destinatarios.\\
+F6 & RF-26 & I: 6/16, seguida de O: 5/16. Se mantiene Could. Conviene validar si basta un tablón de avisos. La evidencia no justifica exigir un chat en tiempo real que reemplace WhatsApp.\\
+\bottomrule
+\end{longtable}
+\endgroup
+\subsection{Validaciones que deben coordinarse}
+El procesamiento de los archivos coincide con los resultados aportados. Queda por acordar con el responsable de Kano la interpretación del empate F3 y el alcance de F6. Esa coordinación todavía no se presenta como una reunión realizada ni como un acuerdo aprobado.
+
+Las características Kano agrupan comportamientos y no identifican de forma inequívoca el rol destinatario. RF-38 y RF-39 se proponen para completar la perspectiva del arrendatario y requieren confirmar sus permisos y notificaciones. La seguridad del sector de RF-32 exige definir quién aporta la información y cómo se mantiene actualizada, sin prometer ausencia de riesgos.
+
+Para RF-20 y RD-03 deben precisarse el periodo de cálculo, los arrendatarios incluidos en el reparto, los ingresos y salidas durante el mes y el redondeo. Los umbrales de calidad siguen siendo propuestas sin pruebas ejecutadas. También faltan las entrevistas directas de los otros roles para completar la consolidación multiactor.
+
+
 % ==================================================
 
 % ==================================================
@@ -1888,8 +2172,79 @@ habitación, aunque podrían existir habitaciones
 compartidas o daños en áreas comunes.
 
 % ==================================================
+\section{Correspondencia entre requisitos y modelo conceptual}
+Se revisaron las once clases y sus asociaciones del archivo editable aportado por Gilmar, junto con su definición en \path{modelos/generar_modelo.py}. La revisión identifica cobertura estructural, no implementación ni aprobación conjunta. No se modificó el modelo del compañero.
+
+\begingroup\small
+\begin{longtable}{>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{3.1cm}>{\raggedright\arraybackslash}p{8.8cm}}
+\caption{Correspondencia y ajustes propuestos para el modelo conceptual}\\
+\encabezadotabla\thd{Requisitos} & \thd{Conceptos} & \thd{Revisión}\\\endfirsthead
+\encabezadotabla\thd{Requisitos} & \thd{Conceptos} & \thd{Revisión}\\\endhead
+RF-01; RD-01 & {\footnotesize Propietario,\newline Propiedad,\newline Habitacion} & \textbf{Cubierto}. La estructura de propiedades y habitaciones está representada.\\
+RF-02 & {\footnotesize Arrendatario,\newline Contrato,\newline Habitacion} & \textbf{Parcial}. La habitación se obtiene mediante Contrato. Revisar fecha de ingreso y acuerdos verbales.\\
+RF-03; RF-04; RF-07 & {\footnotesize Habitacion.\allowbreak estado\-Disponibilidad} & \textbf{Parcial}. Existe el estado. Faltan reglas de transición, separación entre ocupación y publicación y tratamiento de reservas.\\
+RF-05; RF-06; RF-31; RF-32; RF-33 & {\footnotesize Propiedad.\allowbreak direccion,\newline Habitacion.\allowbreak valorArriendo,\newline Propietario.\allowbreak telefono} & \textbf{Parcial}. Faltan fotografía, vídeo, ficha publicada, normas, seguridad atribuida y autorización del contacto.\\
+RF-08; RF-09 & {\footnotesize Sin concepto específico} & \textbf{No cubierto}. Visita y reserva no están representadas. Proponer su inclusión si se mantienen en el alcance.\\
+RF-10; RF-11; RF-12; RF-13; RF-39; RD-02 & {\footnotesize Contrato} & \textbf{Parcial}. Están modalidad, fechas y estado. Revisar condiciones, adjuntos, renovaciones y destinatarios de alertas. La asociación firma debe admitir acuerdos verbales.\\
+RF-14; RF-15; RF-16; RF-17; RF-18; RF-19; RF-30; RF-34; RF-38 & {\footnotesize Pago,\newline Contrato,\newline Arrendatario} & \textbf{Parcial}. La asociación identifica al pagador mediante el contrato. Faltan comprobante, acuerdos de pago e historial de renovaciones o correcciones.\\
+RF-20; RF-35; RES-02; RD-03 & {\footnotesize CargoServicio,\newline Propiedad.\allowbreak modalidadServicios,\newline Contrato} & \textbf{Parcial}. Existen periodo, monto y formaReparto. Deben precisarse monto total, límite incluido y base para repartir el excedente.\\
+RF-21; RF-22; RF-23; RF-36; RF-37 & {\footnotesize ReporteDano,\newline Habitacion,\newline Arrendatario} & \textbf{Parcial}. El reporte incluye foto, urgencia y estado. Faltan fechas del historial de cambios. Revisar daños en zonas comunes, pues solo se vincula con Habitacion.\\
+RF-24; RF-25 & {\footnotesize Reparacion,\newline ReporteDano} & \textbf{Parcial}. Existen responsable, costo y fechas. Revisar hora programada, reprogramaciones y si responsable será persona o texto.\\
+RF-26 & {\footnotesize Aviso,\newline Propiedad} & \textbf{Parcial}. El modelo permite avisos por propiedad, pero no identifica destinatario individual ni permisos de consulta.\\
+RF-27 & {\footnotesize Incidente\-Convivencia,\newline Arrendatario,\newline Propiedad} & \textbf{Parcial}. El modelo exige uno o más arrendatarios por incidente. Revisar si se permite registrar uno sin identificar todavía a la persona involucrada.\\
+RNF-01; RNF-03; RNF-05; RES-01; RES-04 & {\footnotesize No corresponde exigir clases específicas} & \textbf{Fuera del alcance estructural}. Usabilidad, rendimiento, acceso, obligaciones legales y plataforma requieren verificaciones complementarias. Un diagrama conceptual no acredita su cumplimiento.\\
+RD-04 & {\footnotesize Pago,\newline Contrato} & \textbf{Parcial}. El contexto del retraso está representado, pero la política de acuerdos y decisiones humanas no se prueba con clases.\\
+\bottomrule\end{longtable}\endgroup
+\subsection{Decisiones que requieren coordinación}
+Las entidades Visita y Reserva, los adjuntos, las condiciones de reparto y los destinatarios individuales son los principales puntos por revisar. No todas las funciones necesitan una clase propia: una consulta, una confirmación o un recordatorio puede usar información ya representada. En cambio, la conservación de estados, comprobantes o acuerdos exige decidir cómo se representará la información que debe persistir.
+
+La asociación entre Arrendatario y Contrato se denomina firma en el modelo recibido. Dado que PI-01 describe acuerdos verbales, conviene revisar ese nombre con Gilmar para no excluirlos por definición. Tampoco debe considerarse que la presencia de once clases garantiza cobertura total de los requisitos.
+
+Esta revisión completa el contraste documental disponible. La aceptación de cambios y la actualización del modelo deben registrarse después de la coordinación real con su responsable.
+
+
+% ==================================================
 % 8. CONFLICTOS ENTRE REQUISITOS
-% Pendiente de incorporación
+% Aporte integrado
+% ==================================================
+
+\section{Análisis de conflictos entre requisitos}
+\subsection{Alcance y evidencia}
+Se analizan dos situaciones relatadas en PI-01. La propietaria informa de reclamos de arrendatarios, pero estos no fueron entrevistados directamente sobre los episodios. Se distingue la actuación que consta en el relato de la estrategia propuesta para el sistema. El análisis no acredita una sesión de negociación ni un acuerdo bilateral nuevo.
+
+\subsection{C-01. Desacuerdo sobre el reparto de servicios básicos}
+\textbf{Fuente:} PI-01, P09, 10:38--11:35. La propietaria reparte los servicios en partes iguales o incluye un valor fijo. Relata reclamos cuando alguien utiliza aire acondicionado o permanece más tiempo en la vivienda, porque otros consideran que pagan consumo ajeno. También indica que no ha instalado medidores individuales por el costo.
+
+\textbf{Clasificación:} conflicto de intereses sobre el reparto del costo. La diferencia se refiere a quién asume el consumo compartido. La falta de medición individual limita la posibilidad de comprobar el consumo real por persona.
+
+\textbf{Necesidades en tensión:} la propietaria necesita un procedimiento aplicable con la infraestructura disponible. Los reclamos que ella relata expresan interés en que el importe sea proporcional al consumo. No se presume que todos los arrendatarios compartan la misma posición.
+
+\textbf{Relación con los requisitos:} RF-20 calcula el cargo según la modalidad acordada, RF-35 permite consultar su desglose, RES-02 evita depender de medidores inexistentes y RD-03 recoge la modalidad con límite y reparto del excedente. No debe prometerse que un reparto igualitario representa una medición individual.
+
+\textbf{Actuación relatada:} PI-01 describe que intenta explicar el reparto y mantiene las modalidades existentes. La transcripción contiene una expresión dudosa en ese pasaje que debe cotejarse con el audio. No consta que el desacuerdo haya terminado ni que exista una fórmula aceptada por todas las partes.
+
+\textbf{Estrategia propuesta:} negociación por intereses y transparencia del cálculo. Presentar las modalidades que pueden aplicarse con los datos disponibles, acordar cuál corresponde a cada propiedad y hacer visible el desglose. Deben definirse participantes del reparto, periodo, límite incluido, excedente y redondeo. Cualquier recargo por un equipo particular exige un acuerdo explícito y no se incorpora por suposición.
+
+\textbf{Verificación y cierre:} contrastar la fórmula con propietario y arrendatarios utilizando el mismo ejemplo de factura. Registrar la alternativa aceptada, los desacuerdos que persistan y la fecha de validación. Este cierre queda pendiente y no se presenta como negociación ejecutada.
+
+\subsection{C-02. Reclamo por un pago atribuido a otra persona}
+\textbf{Fuente:} PI-01, P07, 09:11--09:31. La propietaria relata que dos estudiantes tenían nombres parecidos. Registró el pago a nombre de quien no había pagado y el estudiante que sí pagó reclamó. Para aclararlo revisó los comprobantes uno por uno.
+
+\textbf{Clasificación:} conflicto de datos. El registro administrativo y el pago reclamado no coincidían. La evidencia no permite atribuir mala fe ni un conflicto de valores.
+
+\textbf{Necesidades en tensión:} el estudiante necesita que su pago quede reconocido correctamente. La propietaria necesita un registro que permita identificar al pagador y comprobar el importe recibido. La posición del estudiante se conoce mediante el relato de PI-01.
+
+\textbf{Actuación relatada y resultado:} la propietaria revisó los comprobantes y señala que el caso se aclaró. El contraste documental constituye la actuación de resolución descrita. No se inventa un acta ni se afirma que el equipo haya participado en esa resolución.
+
+\textbf{Relación con los requisitos:} RF-14 identifica el arrendatario y el periodo del pago, RF-15 adjunta el comprobante, RF-30 muestra nombre y habitación antes de confirmar, RF-34 permite consultar la confirmación y RF-38 da acceso al historial propio.
+
+\textbf{Estrategia propuesta para prevenir la repetición:} conciliación de información basada en comprobantes e identificación inequívoca del arrendatario. La persona que registra debe revisar los datos antes de confirmar. La aplicación no debe interpretar que adjuntar un comprobante demuestra por sí solo el ingreso efectivo del dinero.
+
+\textbf{Verificación propuesta:} preparar dos arrendatarios de prueba con nombres similares, registrar un pago para uno y comprobar que solo se vincula a su identificador y periodo. Revisar quién puede corregir una atribución equivocada y si debe conservarse el historial de correcciones. Esa función adicional debe validarse antes de incorporarla al catálogo.
+
+\subsection{Estado del análisis}
+Los dos episodios tienen evidencia en la entrevista. En C-02 existe una resolución relatada mediante revisión de comprobantes. En C-01 no consta un acuerdo final y la estrategia se presenta como propuesta. Por ello, este apartado documenta el análisis y sus límites, pero no acredita dos negociaciones realizadas por el equipo.
+
 % ==================================================
 
 % ==================================================
@@ -1933,11 +2288,10 @@ ISBN: 978-3-662-69204-2.
 \url{https://link.springer.com/book/9783662692042}.
 
 \bibitem{moscow}
-Agile Business Consortium,
-\textit{The DSDM Agile Project Framework Handbook},
-ch. 10, ``MoSCoW Prioritisation.''
-[Online]. Available:
-\url{https://fliphtml5.com/glqi/jhlm/}.
+D. Clegg and R. Barker,
+\textit{Case Method Fast-Track: A RAD Approach}.
+Wokingham, U.K.: Addison-Wesley, 1994.
+ISBN: 978-0-201-62432-8.
 
 \bibitem{kano1984}
 N. Kano, N. Seraku, F. Takahashi, and S. Tsuji,
