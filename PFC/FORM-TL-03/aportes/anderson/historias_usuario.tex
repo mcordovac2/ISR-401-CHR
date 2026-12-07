@@ -1,0 +1,33 @@
+% Propuesta de selección de dos casos. Pendiente de acuerdo del equipo.
+\section{Historias de usuario}
+
+Se proponen dos historias vinculadas a casos ya especificados en el informe. La selección se presenta para revisión del equipo, sin atribuirle una aprobación que todavía no consta. Los criterios de aceptación describen resultados observables.
+
+\subsection{HU-AND-01 --- Registrar el pago del arrendatario correcto}
+\textbf{Caso relacionado:} Registrar pago de arriendo (CU-AND-01).\\
+\textbf{Requisitos:} RF-14 y RF-30.
+
+\textbf{Historia.} Como arrendador, quiero registrar un pago recibido y comprobar el nombre completo y la habitación del arrendatario antes de confirmarlo, para mantener el control de cobros sin atribuir el pago a otra persona.
+
+\subsubsection*{Criterios de aceptación propuestos}
+\begin{enumerate}
+\item \textbf{Registro correcto.} Dado un arrendatario registrado, cuando el arrendador proporciona periodo, fecha válida, valor mayor que cero y medio de pago, revisa nombre completo y habitación y confirma la operación, entonces el sistema registra esos datos y vincula el pago con el identificador único del arrendatario seleccionado.
+\item \textbf{Revisión de identidad.} Dado que el arrendador seleccionó a una persona, cuando solicita confirmar el pago, entonces el sistema muestra su nombre completo y habitación antes del guardado y permite corregir la selección.
+\item \textbf{Datos inválidos.} Dado que falta un dato obligatorio o el valor o fecha es inválido, cuando el arrendador intenta continuar, entonces el sistema señala el problema y no registra el pago hasta corregirlo y confirmarlo.
+\item \textbf{Guardado fallido.} Dado que ocurre un error al guardar, cuando el sistema procesa la confirmación, entonces informa del fallo y no presenta el pago como registrado correctamente.
+\end{enumerate}
+
+\subsection{HU-AND-02 --- Registrar un daño y obtener confirmación}
+\textbf{Caso relacionado:} Registrar reporte de daño, especificado en el informe del equipo.\\
+\textbf{Requisitos:} RF-21 y RF-36.
+
+\textbf{Historia.} Como estudiante arrendatario, quiero registrar un daño con su descripción, ubicación y fotografía y recibir una confirmación, para tener constancia de que mi reporte quedó registrado.
+
+\subsubsection*{Criterios de aceptación propuestos}
+\begin{enumerate}
+\item \textbf{Reporte completo.} Dado un estudiante con sesión iniciada y registrado como arrendatario, cuando envía una descripción, ubicación y fotografía del daño, entonces el sistema guarda el reporte y muestra una confirmación con su identificador y fecha de registro.
+\item \textbf{Información incompleta.} Dado un reporte sin descripción, ubicación o fotografía, cuando el estudiante lo envía, entonces el sistema indica qué dato falta y permite completarlo antes de guardar el reporte.
+\item \textbf{Error al guardar.} Dado que el sistema no puede guardar el reporte, cuando el estudiante lo envía, entonces el sistema informa que el registro no se completó y no emite una confirmación de éxito.
+\end{enumerate}
+
+La segunda historia utiliza el caso de reporte elaborado por Mayra. La historia constituye una aportación nueva de Anderson y conserva la autoría de la especificación original.
