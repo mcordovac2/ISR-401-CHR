@@ -112,31 +112,37 @@ ubicación, fotografía, identificador y fecha de registro.
 
 \noindent\begin{tabularx}{\textwidth}{@{}lX@{}}
 \rowcolor{suave}
-\textbf{Actor principal} & Arrendador \\
+\textbf{Actor principal} & Arrendador (propietario) \\
 \textbf{Requisitos de origen} & RF-05 y RF-06 del GA-PE-02 \\
 \rowcolor{suave}
-\textbf{Objetivo} & Dejar publicada la ficha con la información de una
-habitación para que los estudiantes puedan consultarla. \\
+\textbf{Objetivo} & Dejar publicada la ficha de una habitación disponible,
+con su precio, fotografías, videos, servicios incluidos y reglas de convivencia,
+y obtener un enlace compartible. \\
 \end{tabularx}
 
 \subsubsection*{Precondiciones propuestas}
 
-El arrendador tiene una sesión iniciada y está registrado como
-arrendador en el sistema.
+\begin{itemize}[leftmargin=*, itemsep=2pt]
+    \item El arrendador tiene una sesión iniciada y está registrado como
+    arrendador en el sistema.
+    \item La habitación está registrada y se encuentra disponible.
+\end{itemize}
 
 \subsubsection*{Flujo principal}
 
 \begin{enumerate}
-    \item El arrendador inicia la publicación de una ficha de habitación.
-    \item El arrendador registra los datos de la habitación.
-    \item El arrendador adjunta las fotografías de la habitación.
+    \item El arrendador inicia la publicación de la ficha de una habitación disponible.
+    \item El arrendador registra el precio, los servicios incluidos
+    y las reglas de convivencia de la habitación.
+    \item El arrendador adjunta las fotografías y los videos de la habitación.
     \item El arrendador envía la ficha para su publicación.
-    \item El sistema comprueba que la ficha tenga los datos obligatorios
-    y al menos una fotografía.
+    \item El sistema comprueba que la habitación siga disponible y que la ficha
+    tenga los datos obligatorios y al menos una fotografía.
     \item El sistema guarda la ficha y le asigna un identificador
     y una fecha de publicación.
-    \item El sistema muestra la confirmación con el identificador
-    y la fecha de publicación.
+    \item El sistema genera el enlace compartible de la ficha.
+    \item El sistema muestra la confirmación con el identificador,
+    la fecha de publicación y el enlace compartible.
 \end{enumerate}
 
 \subsubsection*{Flujo alternativo propuesto — Datos incompletos}
@@ -145,23 +151,24 @@ En el paso 5, si falta algún dato obligatorio o no hay ninguna fotografía,
 el sistema indica qué falta. El arrendador completa la información
 y vuelve al paso 4.
 
-\subsubsection*{Flujo alternativo propuesto — Servicios incluidos}
+\subsubsection*{Excepción propuesta — Habitación no disponible}
 
-Después del paso 2, si el arrendador desea indicar los servicios incluidos
-en la habitación, registra esos servicios y continúa en el paso 3.
+En el paso 5, si la habitación ya no está disponible, el sistema informa
+al arrendador que no puede publicar la ficha. El flujo termina sin publicar.
 
 \subsubsection*{Excepción propuesta — Error al guardar}
 
-En el paso 6, si ocurre un error que impide guardar la ficha,
-el sistema informa al arrendador que la publicación no pudo completarse.
-El flujo termina sin emitir una confirmación de publicación.
+En el paso 6 o en el paso 7, si ocurre un error que impide guardar la ficha
+o generar el enlace, el sistema informa al arrendador que la publicación
+no pudo completarse. El flujo termina sin emitir una confirmación de publicación.
 
 \subsubsection*{Postcondiciones}
 
-\textbf{Éxito.} La ficha queda publicada con los datos de la habitación,
-sus fotografías, identificador y fecha de publicación.
+\textbf{Éxito.} La ficha queda publicada con el precio, las fotografías,
+los videos, los servicios incluidos y las reglas de convivencia, con su
+identificador, su fecha de publicación y su enlace compartible.
 
-\textbf{Fallo de guardado.} El intento no genera una ficha publicada.
+\textbf{Fallo.} El intento no genera una ficha publicada ni un enlace compartible.
 
 % Fragmento para incorporar literalmente al main.tex del equipo.
 \subsection{Registrar pago de arriendo}
@@ -271,43 +278,47 @@ La segunda historia utiliza el caso de reporte elaborado por Mayra. La historia 
     \label{fig:casos-de-uso}
 \end{figure}
 
-\paragraph{Observación de coherencia pendiente de revisión.}
-La figura original asocia Registrar pago de arriendo al estudiante. RF-14 asigna ese registro al propietario. La especificación incorporada utiliza al Arrendador y se propone corregir esa asociación en el editable y regenerar sus exportaciones. La figura se conserva para revisión del equipo, sin presentar el ajuste como ya aplicado.
-
 \subsection{Actores y límite del sistema}
 
 \begin{itemize}[leftmargin=*, itemsep=2pt]
-    \item \textbf{Arrendador:} publica las fichas de habitación.
-    \item \textbf{Estudiante arrendatario:} consulta fichas, reporta daños
-    y registra pagos de arriendo.
+    \item \textbf{Arrendador (propietario):} publica las fichas de habitación
+    y registra los pagos de arriendo (RF-14).
+    \item \textbf{Estudiante arrendatario:} consulta fichas, consulta la
+    confirmación y el comprobante de sus pagos cuando existan (RF-34)
+    y registra reportes de daño.
     \item \textbf{Límite del sistema:} el Sistema de Gestión de Arriendos
     y Residencias Estudiantiles; los casos de uso están dentro y los actores fuera.
 \end{itemize}
 
 \subsection{Justificación de las relaciones}
 
-\begin{tabularx}{\textwidth}{@{}p{2.4cm}p{4.2cm}p{3.6cm}X@{}}
+\begin{tabularx}{\textwidth}{@{}p{3.3cm}p{2.3cm}X@{}}
 \rowcolor{suave}
-\textbf{Relación} & \textbf{Casos} & \textbf{Tipo} & \textbf{Justificación} \\
-Publicar $\rightarrow$ Registrar datos & Publicar ficha de habitación $\rightarrow$
-Registrar datos de la habitación & «include» &
-La ficha no puede publicarse sin sus datos; el paso 2 siempre ocurre. \\
+\textbf{Casos} & \textbf{Tipo} & \textbf{Justificación} \\
+Publicar ficha $\rightarrow$ Registrar datos de la habitación & «include» &
+La ficha no puede publicarse sin el precio, los servicios incluidos y las
+reglas de convivencia (RF-05); el paso 2 siempre ocurre. \\
 \rowcolor{suave}
-Publicar $\rightarrow$ Fotografías & Publicar ficha de habitación $\rightarrow$
-Adjuntar fotografías de la habitación & «include» &
-El sistema exige al menos una fotografía (paso 5); el paso 3 siempre ocurre. \\
-Servicios $\rightarrow$ Publicar & Indicar servicios incluidos $\rightarrow$
-Publicar ficha de habitación & «extend» &
-Indicar los servicios es opcional; solo ocurre si el arrendador lo desea,
-después del paso 2. \\
+Publicar ficha $\rightarrow$ Adjuntar fotografías y videos & «include» &
+La ficha incluye material multimedia (RF-05) y el sistema exige al menos
+una fotografía; el paso 3 siempre ocurre. \\
+Publicar ficha $\rightarrow$ Generar enlace compartible & «include» &
+Toda ficha publicada recibe su enlace compartible (RF-06); el paso 7
+siempre ocurre. \\
 \rowcolor{suave}
-Reporte $\rightarrow$ Fotografía del daño & Registrar reporte de daño $\rightarrow$
-Adjuntar fotografía del daño & «include» &
+Registrar reporte de daño $\rightarrow$ Adjuntar fotografía del daño & «include» &
 El reporte exige fotografía (pasos 3 y 5 de su especificación). \\
-Comprobante $\rightarrow$ Pago & Adjuntar comprobante de pago $\rightarrow$
-Registrar pago de arriendo & «extend» &
-El comprobante es opcional al registrar un pago; solo se adjunta
-cuando el estudiante lo tiene. \\
+Adjuntar comprobante de transferencia $\rightarrow$ Registrar pago de arriendo & «extend» &
+Se adjunta solo si el pago es por transferencia y el propietario dispone
+del comprobante (RF-15); en los demás pagos el caso base se completa
+sin este comportamiento. \\
 \end{tabularx}
+
+\subsubsection*{Decisión pendiente de validación}
+
+Indicar los servicios incluidos se trata como parte obligatoria de la ficha
+(RF-05) y por eso no se modela con «extend». Si el equipo valida con el
+docente que es opcional, podrá pasar a ser un caso que extiende
+«Publicar ficha de habitación».
 
 \end{document}
