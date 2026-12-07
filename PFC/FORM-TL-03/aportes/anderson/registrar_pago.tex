@@ -1,0 +1,58 @@
+% Fragmento para incorporar literalmente al main.tex del equipo.
+\subsection{Registrar pago de arriendo}
+\label{cu:registrar-pago}
+
+\begin{tabularx}{\textwidth}{@{}lX@{}}
+\rowcolor{suave}
+\textbf{Identificador} & CU-AND-01 \\
+\textbf{Actor principal} & Arrendador (propietario) \\
+\rowcolor{suave}
+\textbf{Requisitos de origen} & RF-14 y RF-30 del GA-PE-02. RF-15 respalda el adjunto opcional de comprobantes. \\
+\textbf{Objetivo} & Registrar un pago recibido y vincularlo al arrendatario correcto y al periodo correspondiente. \\
+\end{tabularx}
+
+\subsubsection*{Precondiciones propuestas}
+\begin{itemize}[leftmargin=*]
+\item El arrendador tiene una sesión iniciada y permiso para registrar pagos de la propiedad.
+\item El arrendatario y su habitación están registrados y asociados al arriendo correspondiente.
+\item El pago recibido se registra como información administrativa. El caso no procesa transferencias ni verifica automáticamente un depósito bancario.
+\end{itemize}
+
+\subsubsection*{Disparador}
+El arrendador solicita registrar un pago de arriendo recibido en efectivo o por transferencia.
+
+\subsubsection*{Flujo principal}
+\begin{enumerate}
+\item El arrendador inicia el registro de un pago de arriendo.
+\item El arrendador selecciona al arrendatario al que corresponde el pago.
+\item El sistema presenta el nombre completo y la habitación del arrendatario seleccionado.
+\item El arrendador registra el periodo, la fecha, el valor recibido y el medio de pago, efectivo o transferencia.
+\item El sistema comprueba que los datos obligatorios estén completos, que la fecha sea válida y que el valor sea numérico y mayor que cero.
+\item El sistema presenta los datos del pago y, antes de confirmarlo, vuelve a mostrar el nombre completo y la habitación del arrendatario.
+\item El arrendador revisa los datos y confirma que el pago corresponde a esa persona y habitación.
+\item El sistema guarda el pago y lo vincula con el identificador único del arrendatario seleccionado y con el arriendo y periodo correspondientes.
+\item El sistema informa al arrendador que el pago quedó registrado.
+\end{enumerate}
+
+\subsubsection*{Flujo alternativo A1 --- Arrendatario incorrecto}
+En el paso 3 o 6, si el arrendador identifica que la persona o habitación no corresponde al pago recibido, cambia la selección y vuelve al paso 2. El sistema no confirma ni guarda el pago con la selección descartada.
+
+\subsubsection*{Flujo alternativo A2 --- Datos incompletos o inválidos}
+En el paso 5, si falta un dato obligatorio, la fecha no es válida o el valor no es numérico y mayor que cero, el sistema identifica el problema. El arrendador corrige los datos y vuelve al paso 5.
+
+\subsubsection*{Flujo alternativo A3 --- Adjuntar comprobante de transferencia}
+Después del paso 4, cuando el medio de pago es transferencia y el arrendador dispone del comprobante, el arrendador lo adjunta. El sistema incorpora el documento al registro y continúa en el paso 5. Si no se adjunta, el flujo principal continúa. Esta extensión corresponde a RF-15 y no reemplaza la comprobación del arrendatario exigida por RF-30.
+
+\subsubsection*{Flujo alternativo A4 --- Cancelación}
+Antes del paso 8, si el arrendador cancela la operación, el sistema termina el registro sin crear un pago ni conservar un comprobante como pago confirmado.
+
+\subsubsection*{Excepción E1 --- Error al guardar}
+En el paso 8, si el sistema no puede completar el guardado, informa que el registro no se completó y no muestra una confirmación de éxito. El sistema conserva la integridad del registro, sin crear un pago parcial ni una asociación incompleta.
+
+\subsubsection*{Postcondiciones}
+\textbf{Éxito.} El pago queda registrado con periodo, fecha, valor y medio de pago, asociado al identificador único del arrendatario revisado y al arriendo correspondiente. Si se adjuntó un comprobante, queda asociado al mismo pago.
+
+\textbf{Cancelación o error.} No queda un nuevo pago confirmado como resultado de la operación.
+
+\subsubsection*{Aspectos pendientes de validación}
+Los permisos, la validación del importe, la cancelación y la integridad ante errores son propuestas de especificación. El equipo debe revisar las reglas para pagos parciales, excedentes, duplicados y comprobantes antes de definir su comportamiento. Este caso no presupone una pasarela de pagos ni una conciliación bancaria automática.
