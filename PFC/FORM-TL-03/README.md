@@ -21,12 +21,12 @@ El docente autorizó realizar el último commit hasta el **lunes 7 de diciembre 
 
 ### Actualización de la conformación del equipo
 
-El 5 de diciembre de 2026, Anderson Jeampiere Naranjo Flores se incorporó al equipo CHR, debido a que los otros dos integrantes de su equipo original se retiraron de la asignatura de Ingeniería de Requerimientos. Su incorporación se registró en GA-PE-02 y se aplica también a este taller.
+El 5 de diciembre de 2026, Anderson Jeampiere Naranjo Flores se incorporó al equipo CHR debido a que los otros dos integrantes de su equipo original se retiraron de la asignatura de Ingeniería de Requerimientos. Su incorporación se registró en GA-PE-02 y se aplica también a este taller.
 
 - **Usuario de GitHub:** `AnderJM`
 - **Correo institucional asociado a GitHub:** `anaranjof2@uteq.edu.ec`
 
-Jordy Fabián Rivas Bodero deja de participar en el GA-TL-03. Las actividades pendientes se redistribuyen entre Mayra, Gilmar y Anderson. Los aportes previos conservan su autoría en el historial del repositorio.
+Jordy Fabián Rivas Bodero dejó de participar en el GA-TL-03. Las actividades pendientes se redistribuyeron entre Mayra, Gilmar y Anderson. Los aportes previos conservan su autoría en el historial del repositorio.
 
 ## Objetivo
 
@@ -37,38 +37,56 @@ Modelar los casos de uso del Sistema de Gestión de Arriendos y Residencias Estu
 | Integrante | Caso de uso asignado | Responsabilidad adicional |
 |---|---|---|
 | Mayra Lucila Córdova Carreño | Registrar reporte de daño (RF-21 y RF-36). | Integrar las tres especificaciones, el diagrama y las historias de usuario en `main.tex`. Compilar y publicar `main.pdf`. |
-| Gilmar Javier Herrera Morán | Publicar ficha de habitación (RF-05 y RF-06). | Construir el diagrama en la herramienta CASE a partir de lo acordado por el equipo. Subir el modelo editable y la figura para el informe. |
-| Anderson Jeampiere Naranjo Flores | Registrar pago de arriendo (RF-14 y RF-30). | Redactar las dos historias de usuario vinculadas a los casos que acuerde el equipo. Verificar la compilación desde una copia del repositorio, documentar los pasos y preparar la carátula para el SGA. |
+| Gilmar Javier Herrera Morán | Publicar ficha de habitación (RF-05 y RF-06). | Construir el diagrama en la herramienta CASE y subir el modelo editable y las exportaciones para el informe y el repositorio. |
+| Anderson Jeampiere Naranjo Flores | Registrar pago de arriendo (RF-14 y RF-30). | Redactar las dos historias de usuario, documentar la verificación de compilación de su aporte y preparar la carátula para el SGA. |
 
-Los tres integrantes revisan los requisitos del PFC, definen los actores y el límite del sistema, acuerdan los casos del diagrama y justifican las relaciones `«include»` y `«extend»`. También acuerdan a cuáles dos especificaciones corresponderán las historias de usuario y revisan que el modelo y el informe coincidan. Cada integrante registra sus aportes mediante sus propios commits.
+El equipo revisó los requisitos del PFC, definió los actores y el límite del sistema, y justificó las relaciones `«include»` y `«extend»`. Las historias de usuario corresponden a «Registrar pago de arriendo» y «Registrar reporte de daño». Los aportes individuales se registran en el historial de commits.
 
 ## Entregables en GitHub
 
-- Modelo editable del diagrama UML con al menos seis casos de uso, actores, límite del sistema y relaciones de inclusión y extensión justificadas.
-- `main.tex` con tres especificaciones completas y dos historias de usuario vinculadas a dos de los casos especificados.
-- `main.pdf` compilado y los archivos fuente necesarios para reproducirlo.
+| Archivo | Contenido |
+|---|---|
+| [`main.tex`](main.tex) | Fuente LaTeX del informe integrado, con tres especificaciones y dos historias de usuario. |
+| [`main.pdf`](main.pdf) | Informe final compilado. |
+| [`modelo-casos-de-uso.drawio`](modelo-casos-de-uso.drawio) | Modelo UML editable en diagrams.net. |
+| [`diagrama-casos-de-uso.pdf`](diagrama-casos-de-uso.pdf) | Figura que `main.tex` incorpora al informe. |
+| [`diagrama-casos-de-uso.png`](diagrama-casos-de-uso.png) | Exportación del diagrama en formato de imagen. |
 
-Cada especificación incluye el nombre del caso, los actores, las precondiciones, el flujo principal, los flujos alternativos, las excepciones y las postcondiciones. Los pasos se redactan con sujeto y verbo, sin detalles de interfaz.
+El diagrama identifica los actores, el límite del sistema y las relaciones entre casos de uso. Cada especificación incluye el nombre del caso, los actores, las precondiciones, el flujo principal, los flujos alternativos, las excepciones y las postcondiciones.
 
 ## Compilación del informe
 
-La configuración prevista usa pdfLaTeX mediante `latexmk`, con una distribución TeX Live o MiKTeX. Desde la raíz del repositorio clonado, ejecutar:
+**Compilador:** pdfLaTeX.  
+**Archivo principal:** `main.tex`.  
+**Figura requerida:** `diagrama-casos-de-uso.pdf`, en la misma carpeta que `main.tex`.
+
+### En Overleaf
+
+1. Crear un proyecto y subir `main.tex` y `diagrama-casos-de-uso.pdf` a la raíz del proyecto.
+2. Seleccionar `main.tex` como documento principal y `pdfLaTeX` como compilador.
+3. Pulsar **Recompilar** y descargar el informe generado como `main.pdf`.
+
+### Desde una copia local del repositorio
+
+Se requiere TeX Live o MiKTeX con `latexmk` y los paquetes `inputenc`, `fontenc`, `babel` con soporte para español, `lmodern`, `geometry`, `microtype`, `xcolor` con la opción `table`, `tabularx`, `enumitem`, `fancyhdr` y `graphicx`.
+
+Desde la raíz del repositorio clonado, ejecutar:
 
 ```bash
 cd PFC/FORM-TL-03
-latexmk -pdf main.tex
+latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-El comando genera `main.pdf`. Antes de la entrega, se verificarán estos pasos y se registrarán aquí las dependencias de la versión final del informe.
+El informe se genera como `main.pdf` en `PFC/FORM-TL-03/`.
 
 ### Verificación de compilación del aporte de Anderson
 
-Los comandos, dependencias y resultados de la comprobación están en [`aportes/anderson/COMPILACION.md`](aportes/anderson/COMPILACION.md), verificada sobre el commit `d018b87a96acb51da9339a6c32a713383ff69082`.
+Los comandos, dependencias y resultados de la comprobación del aporte individual se documentaron en [`aportes/anderson/COMPILACION.md`](aportes/anderson/COMPILACION.md) sobre el commit `d018b87a96acb51da9339a6c32a713383ff69082`.
 
-La integración en `main.tex` de la especificación Registrar pago de arriendo y de las dos historias de usuario es una propuesta para revisión de Mayra, responsable de la integración. Queda pendiente el ajuste UML del actor de pagos: RF-14 asigna el registro al propietario (Arrendador), mientras el diagrama actual asocia Registrar pago de arriendo al estudiante. El modelo editable y las figuras de Gilmar se conservan sin cambios hasta que el equipo revise la corrección (ver [`aportes/anderson/REVISION_COHERENCIA.md`](aportes/anderson/REVISION_COHERENCIA.md)).
+El informe final integra la especificación «Registrar pago de arriendo» y las dos historias de usuario. La observación registrada en [`aportes/anderson/REVISION_COHERENCIA.md`](aportes/anderson/REVISION_COHERENCIA.md) se atendió en el diagrama actualizado: el arrendador registra el pago conforme a RF-14, y el estudiante consulta la confirmación y el comprobante cuando está disponible.
 
 ## Entrega en el SGA
 
-Subir un único PDF de una página con los nombres de los tres integrantes actuales, el código y nombre de la actividad, la fecha límite y la URL completa del repositorio en una sola línea.
+La entrega en el SGA se realizó mediante la carátula de una página con el enlace al repositorio. La incorporación de Anderson se documentó en GitHub después del cierre de edición de la carátula.
 
 https://github.com/mcordovac2/ISR-401-CHR
