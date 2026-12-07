@@ -61,6 +61,12 @@ latexmk -pdf main.tex
 
 El comando genera `main.pdf`. Antes de la entrega, se verificarán estos pasos y se registrarán aquí las dependencias de la versión final del informe.
 
+### Verificación de compilación del aporte de Anderson
+
+Los comandos, dependencias y resultados de la comprobación están en [`aportes/anderson/COMPILACION.md`](aportes/anderson/COMPILACION.md), verificada sobre el commit `d018b87a96acb51da9339a6c32a713383ff69082`.
+
+La integración en `main.tex` de la especificación Registrar pago de arriendo y de las dos historias de usuario es una propuesta para revisión de Mayra, responsable de la integración. Queda pendiente el ajuste UML del actor de pagos: RF-14 asigna el registro al propietario (Arrendador), mientras el diagrama actual asocia Registrar pago de arriendo al estudiante. El modelo editable y las figuras de Gilmar se conservan sin cambios hasta que el equipo revise la corrección (ver [`aportes/anderson/REVISION_COHERENCIA.md`](aportes/anderson/REVISION_COHERENCIA.md)).
+
 ## Entrega en el SGA
 
 Subir un único PDF de una página con los nombres de los tres integrantes actuales, el código y nombre de la actividad, la fecha límite y la URL completa del repositorio en una sola línea.
